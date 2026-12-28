@@ -1,0 +1,33 @@
+series,item,site,region,bin,capacity,uom,provenance
+OPC50|D01,OPC50,D01,Karachi East,Dry bag store,5000,bag,DERIVED
+OPC50|D02,OPC50,D02,Karachi East,Dry bag store,5000,bag,DERIVED
+OPC50|D03,OPC50,D03,Karachi West,Dry bag store,5000,bag,DERIVED
+OPC50|D04,OPC50,D04,Karachi West,Dry bag store,5000,bag,DERIVED
+OPC50|D05,OPC50,D05,Karachi South,Dry bag store,5000,bag,DERIVED
+OPC50|D06,OPC50,D06,Karachi South,Dry bag store,5000,bag,DERIVED
+OPC50|D07,OPC50,D07,Karachi Central,Dry bag store,5000,bag,DERIVED
+OPC50|D08,OPC50,D08,Karachi Central,Dry bag store,5000,bag,DERIVED
+OPC50|D09,OPC50,D09,Korangi,Dry bag store,5000,bag,DERIVED
+OPC50|D10,OPC50,D10,Korangi,Dry bag store,5000,bag,DERIVED
+OPC50|D11,OPC50,D11,Malir,Dry bag store,5000,bag,DERIVED
+OPC50|D12,OPC50,D12,Malir,Dry bag store,5000,bag,DERIVED
+OPC50|D13,OPC50,D13,Hyderabad,Dry bag store,3800,bag,DERIVED
+OPC50|D14,OPC50,D14,Hyderabad,Dry bag store,3800,bag,DERIVED
+OPC50|D15,OPC50,D15,Jamshoro,Dry bag store,3800,bag,DERIVED
+OPC50|D16,OPC50,D16,Jamshoro,Dry bag store,3800,bag,DERIVED
+OPC50|D17,OPC50,D17,Thatta,Dry bag store,3800,bag,DERIVED
+OPC50|D18,OPC50,D18,Thatta,Dry bag store,3800,bag,DERIVED
+OPC50|D19,OPC50,D19,Badin,Dry bag store,3800,bag,DERIVED
+OPC50|D20,OPC50,D20,Badin,Dry bag store,3800,bag,DERIVED
+OPC50|D21,OPC50,D21,Tando Allahyar,Dry bag store,3800,bag,DERIVED
+OPC50|D22,OPC50,D22,Tando Allahyar,Dry bag store,3800,bag,DERIVED
+OPC50|D23,OPC50,D23,Matiari,Dry bag store,3800,bag,DERIVED
+OPC50|D24,OPC50,D24,Matiari,Dry bag store,3800,bag,DERIVED
+LIME|KHI-PLANT,LIME,KHI-PLANT,Karachi plant,bulk mineral,6521500,kg,DERIVED
+CLAY|KHI-PLANT,CLAY,KHI-PLANT,Karachi plant,bulk mineral,1841000,kg,DERIVED
+IRON|KHI-PLANT,IRON,KHI-PLANT,Karachi plant,bulk mineral,276500,kg,DERIVED
+GYPSUM|KHI-PLANT,GYPSUM,KHI-PLANT,Karachi plant,bulk mineral,445500,kg,DERIVED
+BAG|KHI-PLANT,BAG,KHI-PLANT,Karachi plant,packaging,206600,piece,DERIVED
+FUEL|KHI-PLANT,FUEL,KHI-PLANT,Karachi plant,process consumable,1503500,kg,DERIVED
+FILTER|KHI-PLANT,FILTER,KHI-PLANT,Karachi plant,MRO cage,65,piece,DERIVED
+NOZZLE|KHI-PLANT,NOZZLE,KHI-PLANT,Karachi plant,MRO cage,65,piece,DERIVED

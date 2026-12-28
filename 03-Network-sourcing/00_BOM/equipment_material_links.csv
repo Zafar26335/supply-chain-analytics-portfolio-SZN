@@ -1,0 +1,4 @@
+equipment_id,material_id,relationship,low_base_high,provenance
+KILN,FUEL,Process consumable kg per kg clinker,0.09 / 0.11 / 0.14,ASSUMED
+FINISH-MILL,FILTER,Intermittent replacement; no fixed BOM consumption,Lead time in material master,ASSUMED
+PACKER,NOZZLE,Failure-driven replacement; no fixed BOM consumption,Lead time in material master,ASSUMED

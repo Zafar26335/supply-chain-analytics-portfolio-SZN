@@ -1,0 +1,14 @@
+{
+  "shipments": 39378,
+  "monthly_t": 7540.104166666667,
+  "baseline": 162243097.34401873,
+  "lp": 157191237.10467142,
+  "milp": 156745611.0809662,
+  "annual_gain": 65969835.15663028,
+  "footprint": "JAM / THT",
+  "base_coverage": 1.0,
+  "outage_coverage": 0.5733900962243559,
+  "bottleneck": "JAM",
+  "capex": 7300000.0,
+  "open": 41
+}

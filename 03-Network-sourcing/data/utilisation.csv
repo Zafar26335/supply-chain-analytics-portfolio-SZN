@@ -1,0 +1,562 @@
+scenario,plan,node,kind,used,capacity,unit,utilization,provenance
+Base,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Base,Baseline,PZU,Plant dispatch,1046.4199560945528,2700.0,t,0.38756294670168623,DERIVED
+Base,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Base,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Base,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+Base,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Base,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Base,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Base,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Base,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Base,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Base,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Base,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Base,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Base,Baseline,Direct,Fleet,181.57713020040308,190.0,trip equivalents,0.9556691063179109,DERIVED
+Base,Baseline,Linehaul,Fleet,72.23366238398177,170.0,trip equivalents,0.42490389637636333,DERIVED
+Base,Baseline,Final mile,Fleet,204.66204342128168,420.0,trip equivalents,0.4872905795744802,DERIVED
+Base,LP,KHI,Plant dispatch,6493.684213999999,6493.684210572113,t,1.00000000052788,DERIVED
+Base,LP,PZU,Plant dispatch,1046.4199600000002,2700.0,t,0.38756294814814823,DERIVED
+Base,LP,KWT,DC throughput,943.8869000000001,2950.0,t,0.3199616610169492,DERIVED
+Base,LP,KWT,DC storage,233.26363006921366,290.0,t,0.804357345066254,DERIVED
+Base,LP,HYD,DC throughput,1276.21727,3400.0,t,0.3753580205882353,DERIVED
+Base,LP,HYD,DC storage,340.00000024624114,340.0,t,1.0000000007242387,DERIVED
+Base,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Base,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Base,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Base,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Base,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Base,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Base,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Base,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Base,LP,Direct,Fleet,190.00000014285712,190.0,trip equivalents,1.0000000007518797,DERIVED
+Base,LP,Linehaul,Fleet,65.29718147058824,170.0,trip equivalents,0.3841010674740485,DERIVED
+Base,LP,Final mile,Fleet,185.00868083333336,420.0,trip equivalents,0.44049685912698416,DERIVED
+Base,MILP,KHI,Plant dispatch,6493.68422495,6493.684210572113,t,1.0000000022141338,DERIVED
+Base,MILP,PZU,Plant dispatch,1046.4199560000002,2700.0,t,0.38756294666666674,DERIVED
+Base,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Base,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Base,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Base,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Base,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Base,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Base,MILP,JAM,DC throughput,1444.386916,3850.0,t,0.3751654327272727,DERIVED
+Base,MILP,JAM,DC storage,385.0000010896552,385.0,t,1.0000000028302733,DERIVED
+Base,MILP,THT,DC throughput,908.44701,2450.0,t,0.3707946979591837,DERIVED
+Base,MILP,THT,DC storage,245.00000043816203,245.0,t,1.0000000017884165,DERIVED
+Base,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Base,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Base,MILP,Direct,Fleet,185.2596519625,190.0,trip equivalents,0.9750507998026315,DERIVED
+Base,MILP,Linehaul,Fleet,69.2009978235294,170.0,trip equivalents,0.40706469307958476,DERIVED
+Base,MILP,Final mile,Fleet,196.0694938333333,420.0,trip equivalents,0.46683212817460307,DERIVED
+Fuel +15%,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Fuel +15%,Baseline,PZU,Plant dispatch,1046.4199560945528,2700.0,t,0.38756294670168623,DERIVED
+Fuel +15%,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Fuel +15%,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Fuel +15%,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+Fuel +15%,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Fuel +15%,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,Baseline,Direct,Fleet,181.57713020040308,190.0,trip equivalents,0.9556691063179109,DERIVED
+Fuel +15%,Baseline,Linehaul,Fleet,72.23366238398177,170.0,trip equivalents,0.42490389637636333,DERIVED
+Fuel +15%,Baseline,Final mile,Fleet,204.66204342128168,420.0,trip equivalents,0.4872905795744802,DERIVED
+Fuel +15%,LP,KHI,Plant dispatch,6493.684213999999,6493.684210572113,t,1.00000000052788,DERIVED
+Fuel +15%,LP,PZU,Plant dispatch,1046.4199600000002,2700.0,t,0.38756294814814823,DERIVED
+Fuel +15%,LP,KWT,DC throughput,943.8869000000001,2950.0,t,0.3199616610169492,DERIVED
+Fuel +15%,LP,KWT,DC storage,233.26363006921366,290.0,t,0.804357345066254,DERIVED
+Fuel +15%,LP,HYD,DC throughput,1276.21727,3400.0,t,0.3753580205882353,DERIVED
+Fuel +15%,LP,HYD,DC storage,340.00000024624114,340.0,t,1.0000000007242387,DERIVED
+Fuel +15%,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,LP,Direct,Fleet,190.00000014285712,190.0,trip equivalents,1.0000000007518797,DERIVED
+Fuel +15%,LP,Linehaul,Fleet,65.29718147058824,170.0,trip equivalents,0.3841010674740485,DERIVED
+Fuel +15%,LP,Final mile,Fleet,185.00868083333336,420.0,trip equivalents,0.44049685912698416,DERIVED
+Fuel +15%,MILP,KHI,Plant dispatch,6493.68422495,6493.684210572113,t,1.0000000022141338,DERIVED
+Fuel +15%,MILP,PZU,Plant dispatch,1046.4199560000002,2700.0,t,0.38756294666666674,DERIVED
+Fuel +15%,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,JAM,DC throughput,1444.386916,3850.0,t,0.3751654327272727,DERIVED
+Fuel +15%,MILP,JAM,DC storage,385.0000010896552,385.0,t,1.0000000028302733,DERIVED
+Fuel +15%,MILP,THT,DC throughput,908.44701,2450.0,t,0.3707946979591837,DERIVED
+Fuel +15%,MILP,THT,DC storage,245.00000043816203,245.0,t,1.0000000017884165,DERIVED
+Fuel +15%,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Fuel +15%,MILP,Direct,Fleet,185.2596519625,190.0,trip equivalents,0.9750507998026315,DERIVED
+Fuel +15%,MILP,Linehaul,Fleet,69.2009978235294,170.0,trip equivalents,0.40706469307958476,DERIVED
+Fuel +15%,MILP,Final mile,Fleet,196.0694938333333,420.0,trip equivalents,0.46683212817460307,DERIVED
+Demand +20%,Baseline,KHI,Plant dispatch,6493.684210572113,6493.684210572113,t,1.0,DERIVED
+Demand +20%,Baseline,PZU,Plant dispatch,1285.6815223382118,2700.0,t,0.4761783416067451,DERIVED
+Demand +20%,Baseline,KWT,DC throughput,1176.3745516827732,2950.0,t,0.3987710344687367,DERIVED
+Demand +20%,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Demand +20%,Baseline,HYD,DC throughput,1282.9911812275507,3400.0,t,0.37735034741986784,DERIVED
+Demand +20%,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Demand +20%,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,Baseline,Direct,Fleet,190.00000000000003,190.0,trip equivalents,1.0000000000000002,DERIVED
+Demand +20%,Baseline,Linehaul,Fleet,72.33428626206835,170.0,trip equivalents,0.4254958015415785,DERIVED
+Demand +20%,Baseline,Final mile,Fleet,204.94714440919367,420.0,trip equivalents,0.48796939145046114,DERIVED
+Demand +20%,LP,KHI,Plant dispatch,6493.684209999999,6493.684210572113,t,0.9999999999118968,DERIVED
+Demand +20%,LP,PZU,Plant dispatch,1297.3535319999999,2700.0,t,0.4805013081481481,DERIVED
+Demand +20%,LP,KWT,DC throughput,1191.872042,2950.0,t,0.40402442101694913,DERIVED
+Demand +20%,LP,KWT,DC storage,289.99999998407907,290.0,t,0.9999999999451002,DERIVED
+Demand +20%,LP,HYD,DC throughput,1279.1657,3400.0,t,0.3762252058823529,DERIVED
+Demand +20%,LP,HYD,DC storage,340.0000014947502,340.0,t,1.0000000043963242,DERIVED
+Demand +20%,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,LP,Direct,Fleet,190.0,190.0,trip equivalents,1.0,DERIVED
+Demand +20%,LP,Linehaul,Fleet,72.67758064705883,170.0,trip equivalents,0.4275151802768167,DERIVED
+Demand +20%,LP,Final mile,Fleet,205.9198118333333,420.0,trip equivalents,0.4902852662698412,DERIVED
+Demand +20%,MILP,KHI,Plant dispatch,6493.684210900001,6493.684210572113,t,1.0000000000504934,DERIVED
+Demand +20%,MILP,PZU,Plant dispatch,2554.44079,2700.0,t,0.9460891814814815,DERIVED
+Demand +20%,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,MILP,HYD,DC throughput,1278.21649,3400.0,t,0.3759460264705882,DERIVED
+Demand +20%,MILP,HYD,DC storage,340.0000000188362,340.0,t,1.0000000000554006,DERIVED
+Demand +20%,MILP,KOR,DC throughput,1262.68962,3100.0,t,0.40731923225806455,DERIVED
+Demand +20%,MILP,KOR,DC storage,309.999999143048,310.0,t,0.9999999972356387,DERIVED
+Demand +20%,MILP,JAM,DC throughput,1440.80188,3850.0,t,0.37423425454545456,DERIVED
+Demand +20%,MILP,JAM,DC storage,385.00000022633003,385.0,t,1.0000000005878702,DERIVED
+Demand +20%,MILP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,MILP,THT,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Demand +20%,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Demand +20%,MILP,Direct,Fleet,180.943464675,190.0,trip equivalents,0.9523340246052632,DERIVED
+Demand +20%,MILP,Linehaul,Fleet,117.10905852941177,170.0,trip equivalents,0.6888768148788927,DERIVED
+Demand +20%,MILP,Final mile,Fleet,331.80899916666664,420.0,trip equivalents,0.7900214265873016,DERIVED
+Karachi outage,Baseline,KHI,Plant dispatch,1623.4210526430284,1623.4210526430284,t,1.0,DERIVED
+Karachi outage,Baseline,PZU,Plant dispatch,2700.0,2700.0,t,1.0,DERIVED
+Karachi outage,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Karachi outage,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Karachi outage,Baseline,HYD,DC throughput,0.0,3400.0,t,0.0,DERIVED
+Karachi outage,Baseline,HYD,DC storage,0.0,340.0,t,0.0,DERIVED
+Karachi outage,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,Baseline,Direct,Fleet,112.34006333596062,190.0,trip equivalents,0.591263491241898,DERIVED
+Karachi outage,Baseline,Linehaul,Fleet,34.64409644812149,170.0,trip equivalents,0.20378880263600876,DERIVED
+Karachi outage,Baseline,Final mile,Fleet,98.15827326967755,420.0,trip equivalents,0.2337101744516132,DERIVED
+Karachi outage,LP,KHI,Plant dispatch,1623.4210560000001,1623.4210526430284,t,1.0000000020678381,DERIVED
+Karachi outage,LP,PZU,Plant dispatch,2700.0000000000005,2700.0,t,1.0000000000000002,DERIVED
+Karachi outage,LP,KWT,DC throughput,1078.38467,2950.0,t,0.3655541254237288,DERIVED
+Karachi outage,LP,KWT,DC storage,289.9999998931181,290.0,t,0.9999999996314418,DERIVED
+Karachi outage,LP,HYD,DC throughput,1277.6741100000002,3400.0,t,0.3757865029411765,DERIVED
+Karachi outage,LP,HYD,DC storage,339.9999996221402,340.0,t,0.9999999988886477,DERIVED
+Karachi outage,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,LP,Direct,Fleet,70.26293842857143,190.0,trip equivalents,0.36980493909774437,DERIVED
+Karachi outage,LP,Linehaul,Fleet,69.29584647058823,170.0,trip equivalents,0.40762262629757784,DERIVED
+Karachi outage,LP,Final mile,Fleet,196.33823166666664,420.0,trip equivalents,0.4674719801587301,DERIVED
+Karachi outage,MILP,KHI,Plant dispatch,1623.4210560000001,1623.4210526430284,t,1.0000000020678381,DERIVED
+Karachi outage,MILP,PZU,Plant dispatch,2700.000007,2700.0,t,1.0000000025925926,DERIVED
+Karachi outage,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,HYD,DC throughput,1275.10059,3400.0,t,0.3750295852941177,DERIVED
+Karachi outage,MILP,HYD,DC storage,340.00000184724615,340.0,t,1.0000000054330769,DERIVED
+Karachi outage,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,JAM,DC throughput,1424.899417,3850.0,t,0.3701037446753247,DERIVED
+Karachi outage,MILP,JAM,DC storage,382.01311315633933,385.0,t,0.9922418523541281,DERIVED
+Karachi outage,MILP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,THT,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Karachi outage,MILP,Direct,Fleet,57.979323428571426,190.0,trip equivalents,0.30515433383458646,DERIVED
+Karachi outage,MILP,Linehaul,Fleet,79.4117649117647,170.0,trip equivalents,0.4671280288927336,DERIVED
+Karachi outage,MILP,Final mile,Fleet,225.0000005833333,420.0,trip equivalents,0.5357142871031745,DERIVED
+Hyderabad DC unavailable,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Hyderabad DC unavailable,Baseline,PZU,Plant dispatch,4.2150686640177355,2700.0,t,0.001561136542228791,DERIVED
+Hyderabad DC unavailable,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Hyderabad DC unavailable,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Hyderabad DC unavailable,Baseline,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,HYD,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,Baseline,Direct,Fleet,190.0,190.0,trip equivalents,1.0,DERIVED
+Hyderabad DC unavailable,Baseline,Linehaul,Fleet,34.64409644812149,170.0,trip equivalents,0.20378880263600876,DERIVED
+Hyderabad DC unavailable,Baseline,Final mile,Fleet,98.15827326967755,420.0,trip equivalents,0.2337101744516132,DERIVED
+Hyderabad DC unavailable,LP,KHI,Plant dispatch,6493.68421,6493.684210572113,t,0.999999999911897,DERIVED
+Hyderabad DC unavailable,LP,PZU,Plant dispatch,15.284931,2700.0,t,0.005661085555555555,DERIVED
+Hyderabad DC unavailable,LP,KWT,DC throughput,1188.9691409999998,2950.0,t,0.403040386779661,DERIVED
+Hyderabad DC unavailable,LP,KWT,DC storage,289.99999993652153,290.0,t,0.9999999997811088,DERIVED
+Hyderabad DC unavailable,LP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,LP,Direct,Fleet,190.0,190.0,trip equivalents,1.0,DERIVED
+Hyderabad DC unavailable,LP,Linehaul,Fleet,34.96968061764706,170.0,trip equivalents,0.20570400363321797,DERIVED
+Hyderabad DC unavailable,LP,Final mile,Fleet,99.08076175,420.0,trip equivalents,0.2359065755952381,DERIVED
+Hyderabad DC unavailable,MILP,KHI,Plant dispatch,6493.68422495,6493.684210572113,t,1.0000000022141338,DERIVED
+Hyderabad DC unavailable,MILP,PZU,Plant dispatch,1046.4199560000002,2700.0,t,0.38756294666666674,DERIVED
+Hyderabad DC unavailable,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,JAM,DC throughput,1444.386916,3850.0,t,0.3751654327272727,DERIVED
+Hyderabad DC unavailable,MILP,JAM,DC storage,385.0000010896552,385.0,t,1.0000000028302733,DERIVED
+Hyderabad DC unavailable,MILP,THT,DC throughput,908.44701,2450.0,t,0.3707946979591837,DERIVED
+Hyderabad DC unavailable,MILP,THT,DC storage,245.00000043816203,245.0,t,1.0000000017884165,DERIVED
+Hyderabad DC unavailable,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Hyderabad DC unavailable,MILP,Direct,Fleet,185.2596519625,190.0,trip equivalents,0.9750507998026315,DERIVED
+Hyderabad DC unavailable,MILP,Linehaul,Fleet,69.2009978235294,170.0,trip equivalents,0.40706469307958476,DERIVED
+Hyderabad DC unavailable,MILP,Final mile,Fleet,196.0694938333333,420.0,trip equivalents,0.46683212817460307,DERIVED
+Volume freight discount,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Volume freight discount,Baseline,PZU,Plant dispatch,1046.4199560945528,2700.0,t,0.38756294670168623,DERIVED
+Volume freight discount,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Volume freight discount,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Volume freight discount,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+Volume freight discount,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Volume freight discount,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,Baseline,Direct,Fleet,181.57713020040308,190.0,trip equivalents,0.9556691063179109,DERIVED
+Volume freight discount,Baseline,Linehaul,Fleet,72.23366238398177,170.0,trip equivalents,0.42490389637636333,DERIVED
+Volume freight discount,Baseline,Final mile,Fleet,204.66204342128168,420.0,trip equivalents,0.4872905795744802,DERIVED
+Volume freight discount,LP,KHI,Plant dispatch,6493.684223999999,6493.684210572113,t,1.0000000020678377,DERIVED
+Volume freight discount,LP,PZU,Plant dispatch,1046.4199600000002,2700.0,t,0.38756294814814823,DERIVED
+Volume freight discount,LP,KWT,DC throughput,1172.20343,2950.0,t,0.3973570949152542,DERIVED
+Volume freight discount,LP,KWT,DC storage,290.0000013103989,290.0,t,1.0000000045186168,DERIVED
+Volume freight discount,LP,HYD,DC throughput,1276.21727,3400.0,t,0.3753580205882353,DERIVED
+Volume freight discount,LP,HYD,DC storage,340.00000024624114,340.0,t,1.0000000007242387,DERIVED
+Volume freight discount,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,LP,Direct,Fleet,181.84583871428572,190.0,trip equivalents,0.9570833616541353,DERIVED
+Volume freight discount,LP,Linehaul,Fleet,72.01237352941176,170.0,trip equivalents,0.4236021972318339,DERIVED
+Volume freight discount,LP,Final mile,Fleet,204.03505833333332,420.0,trip equivalents,0.4857977579365079,DERIVED
+Volume freight discount,MILP,KHI,Plant dispatch,6493.68422495,6493.684210572113,t,1.0000000022141338,DERIVED
+Volume freight discount,MILP,PZU,Plant dispatch,1046.4199560000002,2700.0,t,0.38756294666666674,DERIVED
+Volume freight discount,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,JAM,DC throughput,1444.386916,3850.0,t,0.3751654327272727,DERIVED
+Volume freight discount,MILP,JAM,DC storage,385.0000010896552,385.0,t,1.0000000028302733,DERIVED
+Volume freight discount,MILP,THT,DC throughput,908.44701,2450.0,t,0.3707946979591837,DERIVED
+Volume freight discount,MILP,THT,DC storage,245.00000043816203,245.0,t,1.0000000017884165,DERIVED
+Volume freight discount,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Volume freight discount,MILP,Direct,Fleet,185.2596519625,190.0,trip equivalents,0.9750507998026315,DERIVED
+Volume freight discount,MILP,Linehaul,Fleet,69.2009978235294,170.0,trip equivalents,0.40706469307958476,DERIVED
+Volume freight discount,MILP,Final mile,Fleet,196.0694938333333,420.0,trip equivalents,0.46683212817460307,DERIVED
+DC fixed cost +30%,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+DC fixed cost +30%,Baseline,PZU,Plant dispatch,1046.4199560945528,2700.0,t,0.38756294670168623,DERIVED
+DC fixed cost +30%,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+DC fixed cost +30%,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+DC fixed cost +30%,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+DC fixed cost +30%,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+DC fixed cost +30%,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,Baseline,Direct,Fleet,181.57713020040308,190.0,trip equivalents,0.9556691063179109,DERIVED
+DC fixed cost +30%,Baseline,Linehaul,Fleet,72.23366238398177,170.0,trip equivalents,0.42490389637636333,DERIVED
+DC fixed cost +30%,Baseline,Final mile,Fleet,204.66204342128168,420.0,trip equivalents,0.4872905795744802,DERIVED
+DC fixed cost +30%,LP,KHI,Plant dispatch,6493.684213999999,6493.684210572113,t,1.00000000052788,DERIVED
+DC fixed cost +30%,LP,PZU,Plant dispatch,1046.4199600000002,2700.0,t,0.38756294814814823,DERIVED
+DC fixed cost +30%,LP,KWT,DC throughput,943.8869000000001,2950.0,t,0.3199616610169492,DERIVED
+DC fixed cost +30%,LP,KWT,DC storage,233.26363006921366,290.0,t,0.804357345066254,DERIVED
+DC fixed cost +30%,LP,HYD,DC throughput,1276.21727,3400.0,t,0.3753580205882353,DERIVED
+DC fixed cost +30%,LP,HYD,DC storage,340.00000024624114,340.0,t,1.0000000007242387,DERIVED
+DC fixed cost +30%,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,LP,Direct,Fleet,190.00000014285712,190.0,trip equivalents,1.0000000007518797,DERIVED
+DC fixed cost +30%,LP,Linehaul,Fleet,65.29718147058824,170.0,trip equivalents,0.3841010674740485,DERIVED
+DC fixed cost +30%,LP,Final mile,Fleet,185.00868083333336,420.0,trip equivalents,0.44049685912698416,DERIVED
+DC fixed cost +30%,MILP,KHI,Plant dispatch,6493.68422495,6493.684210572113,t,1.0000000022141338,DERIVED
+DC fixed cost +30%,MILP,PZU,Plant dispatch,1046.4199560000002,2700.0,t,0.38756294666666674,DERIVED
+DC fixed cost +30%,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,JAM,DC throughput,1444.386916,3850.0,t,0.3751654327272727,DERIVED
+DC fixed cost +30%,MILP,JAM,DC storage,385.0000010896552,385.0,t,1.0000000028302733,DERIVED
+DC fixed cost +30%,MILP,THT,DC throughput,908.44701,2450.0,t,0.3707946979591837,DERIVED
+DC fixed cost +30%,MILP,THT,DC storage,245.00000043816203,245.0,t,1.0000000017884165,DERIVED
+DC fixed cost +30%,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+DC fixed cost +30%,MILP,Direct,Fleet,185.2596519625,190.0,trip equivalents,0.9750507998026315,DERIVED
+DC fixed cost +30%,MILP,Linehaul,Fleet,69.2009978235294,170.0,trip equivalents,0.40706469307958476,DERIVED
+DC fixed cost +30%,MILP,Final mile,Fleet,196.0694938333333,420.0,trip equivalents,0.46683212817460307,DERIVED
+Fleet availability −20%,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Fleet availability −20%,Baseline,PZU,Plant dispatch,218.2603104832661,2700.0,t,0.0808371520308393,DERIVED
+Fleet availability −20%,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Fleet availability −20%,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Fleet availability −20%,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+Fleet availability −20%,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Fleet availability −20%,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,Baseline,Direct,Fleet,151.99999999999997,152.0,trip equivalents,0.9999999999999998,DERIVED
+Fleet availability −20%,Baseline,Linehaul,Fleet,72.23366238398177,136.0,trip equivalents,0.5311298704704541,DERIVED
+Fleet availability −20%,Baseline,Final mile,Fleet,204.66204342128168,336.0,trip equivalents,0.6091132244681002,DERIVED
+Fleet availability −20%,LP,KHI,Plant dispatch,6493.684211000001,6493.684210572113,t,1.0000000000658928,DERIVED
+Fleet availability −20%,LP,PZU,Plant dispatch,233.26594,2700.0,t,0.0863947925925926,DERIVED
+Fleet availability −20%,LP,KWT,DC throughput,1190.10555,2950.0,t,0.4034256101694915,DERIVED
+Fleet availability −20%,LP,KWT,DC storage,290.0000002204563,290.0,t,1.0000000007601941,DERIVED
+Fleet availability −20%,LP,HYD,DC throughput,1280.844601,3400.0,t,0.37671900029411765,DERIVED
+Fleet availability −20%,LP,HYD,DC storage,340.0000007459345,340.0,t,1.000000002193925,DERIVED
+Fleet availability −20%,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,LP,Direct,Fleet,152.0,152.0,trip equivalents,1.0,DERIVED
+Fleet availability −20%,LP,Linehaul,Fleet,72.67500444117647,136.0,trip equivalents,0.5343750326557093,DERIVED
+Fleet availability −20%,LP,Final mile,Fleet,205.91251258333332,336.0,trip equivalents,0.6128348588789683,DERIVED
+Fleet availability −20%,MILP,KHI,Plant dispatch,6493.684219999999,6493.684210572113,t,1.0000000014518546,DERIVED
+Fleet availability −20%,MILP,PZU,Plant dispatch,1046.4199589999998,2700.0,t,0.3875629477777777,DERIVED
+Fleet availability −20%,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,MILP,KOR,DC throughput,1260.15656,3100.0,t,0.4065021161290322,DERIVED
+Fleet availability −20%,MILP,KOR,DC storage,310.00000142455053,310.0,t,1.0000000045953243,DERIVED
+Fleet availability −20%,MILP,JAM,DC throughput,1443.099949,3850.0,t,0.37483115558441554,DERIVED
+Fleet availability −20%,MILP,JAM,DC storage,384.99999963664726,385.0,t,0.9999999990562266,DERIVED
+Fleet availability −20%,MILP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Fleet availability −20%,MILP,THT,DC storage,0.0,0.0,t,,DERIVED
+Fleet availability −20%,MILP,BDN,DC throughput,580.84766,2300.0,t,0.2525424608695652,DERIVED
+Fleet availability −20%,MILP,BDN,DC storage,155.01696818148375,230.0,t,0.6739868181803641,DERIVED
+Fleet availability −20%,MILP,Direct,Fleet,152.00000035714282,152.0,trip equivalents,1.0000000023496238,DERIVED
+Fleet availability −20%,MILP,Linehaul,Fleet,96.59129908823529,136.0,trip equivalents,0.7102301403546712,DERIVED
+Fleet availability −20%,MILP,Final mile,Fleet,273.6753474166666,336.0,trip equivalents,0.8145099625496031,DERIVED
+Service window −20%,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Service window −20%,Baseline,PZU,Plant dispatch,1046.4199560945528,2700.0,t,0.38756294670168623,DERIVED
+Service window −20%,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Service window −20%,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Service window −20%,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+Service window −20%,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Service window −20%,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,Baseline,Direct,Fleet,181.57713020040308,190.0,trip equivalents,0.9556691063179109,DERIVED
+Service window −20%,Baseline,Linehaul,Fleet,72.23366238398177,170.0,trip equivalents,0.42490389637636333,DERIVED
+Service window −20%,Baseline,Final mile,Fleet,204.66204342128168,420.0,trip equivalents,0.4872905795744802,DERIVED
+Service window −20%,LP,KHI,Plant dispatch,6493.684214000001,6493.684210572113,t,1.0000000005278802,DERIVED
+Service window −20%,LP,PZU,Plant dispatch,1046.41996,2700.0,t,0.3875629481481481,DERIVED
+Service window −20%,LP,KWT,DC throughput,943.23379,2950.0,t,0.3197402677966102,DERIVED
+Service window −20%,LP,KWT,DC storage,233.10133305365667,290.0,t,0.8037977001850231,DERIVED
+Service window −20%,LP,HYD,DC throughput,1276.870374,3400.0,t,0.37555011000000005,DERIVED
+Service window −20%,LP,HYD,DC storage,339.9999990123944,340.0,t,0.9999999970952778,DERIVED
+Service window −20%,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,LP,Direct,Fleet,190.00000035714285,190.0,trip equivalents,1.0000000018796993,DERIVED
+Service window −20%,LP,Linehaul,Fleet,65.29718129411765,170.0,trip equivalents,0.3841010664359862,DERIVED
+Service window −20%,LP,Final mile,Fleet,185.0086803333333,420.0,trip equivalents,0.44049685793650784,DERIVED
+Service window −20%,MILP,KHI,Plant dispatch,6493.684214950001,6493.684210572113,t,1.0000000006741763,DERIVED
+Service window −20%,MILP,PZU,Plant dispatch,1046.41996,2700.0,t,0.3875629481481481,DERIVED
+Service window −20%,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,JAM,DC throughput,1445.07852,3850.0,t,0.3753450701298701,DERIVED
+Service window −20%,MILP,JAM,DC storage,385.0000000193505,385.0,t,1.0000000000502611,DERIVED
+Service window −20%,MILP,THT,DC throughput,908.44701,2450.0,t,0.3707946979591837,DERIVED
+Service window −20%,MILP,THT,DC storage,245.00000043816203,245.0,t,1.0000000017884165,DERIVED
+Service window −20%,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Service window −20%,MILP,Direct,Fleet,185.23495160535714,190.0,trip equivalents,0.9749207979229323,DERIVED
+Service window −20%,MILP,Linehaul,Fleet,69.22133911764706,170.0,trip equivalents,0.4071843477508651,DERIVED
+Service window −20%,MILP,Final mile,Fleet,196.12712749999997,420.0,trip equivalents,0.4669693511904761,DERIVED
+Shortage penalty −50%,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Shortage penalty −50%,Baseline,PZU,Plant dispatch,1046.4199560945528,2700.0,t,0.38756294670168623,DERIVED
+Shortage penalty −50%,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Shortage penalty −50%,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Shortage penalty −50%,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+Shortage penalty −50%,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Shortage penalty −50%,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,Baseline,Direct,Fleet,181.57713020040308,190.0,trip equivalents,0.9556691063179109,DERIVED
+Shortage penalty −50%,Baseline,Linehaul,Fleet,72.23366238398177,170.0,trip equivalents,0.42490389637636333,DERIVED
+Shortage penalty −50%,Baseline,Final mile,Fleet,204.66204342128168,420.0,trip equivalents,0.4872905795744802,DERIVED
+Shortage penalty −50%,LP,KHI,Plant dispatch,600.0,6493.684210572113,t,0.09239747122645162,DERIVED
+Shortage penalty −50%,LP,PZU,Plant dispatch,0.0,2700.0,t,0.0,DERIVED
+Shortage penalty −50%,LP,KWT,DC throughput,0.0,2950.0,t,0.0,DERIVED
+Shortage penalty −50%,LP,KWT,DC storage,0.0,290.0,t,0.0,DERIVED
+Shortage penalty −50%,LP,HYD,DC throughput,0.0,3400.0,t,0.0,DERIVED
+Shortage penalty −50%,LP,HYD,DC storage,0.0,340.0,t,0.0,DERIVED
+Shortage penalty −50%,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,LP,Direct,Fleet,21.428571428571427,190.0,trip equivalents,0.11278195488721804,DERIVED
+Shortage penalty −50%,LP,Linehaul,Fleet,0.0,170.0,trip equivalents,0.0,DERIVED
+Shortage penalty −50%,LP,Final mile,Fleet,0.0,420.0,trip equivalents,0.0,DERIVED
+Shortage penalty −50%,MILP,KHI,Plant dispatch,600.0,6493.684210572113,t,0.09239747122645162,DERIVED
+Shortage penalty −50%,MILP,PZU,Plant dispatch,0.0,2700.0,t,0.0,DERIVED
+Shortage penalty −50%,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,THT,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Shortage penalty −50%,MILP,Direct,Fleet,21.428571428571427,190.0,trip equivalents,0.11278195488721804,DERIVED
+Shortage penalty −50%,MILP,Linehaul,Fleet,0.0,170.0,trip equivalents,0.0,DERIVED
+Shortage penalty −50%,MILP,Final mile,Fleet,0.0,420.0,trip equivalents,0.0,DERIVED
+Karachi road rates −20%,Baseline,KHI,Plant dispatch,6493.684210572114,6493.684210572113,t,1.0000000000000002,DERIVED
+Karachi road rates −20%,Baseline,PZU,Plant dispatch,1046.4199560945528,2700.0,t,0.38756294670168623,DERIVED
+Karachi road rates −20%,Baseline,KWT,DC throughput,1177.8992792361307,2950.0,t,0.399287891266485,DERIVED
+Karachi road rates −20%,Baseline,KWT,DC storage,290.0,290.0,t,1.0,DERIVED
+Karachi road rates −20%,Baseline,HYD,DC throughput,1278.0452418192494,3400.0,t,0.37589565935860275,DERIVED
+Karachi road rates −20%,Baseline,HYD,DC storage,340.0,340.0,t,1.0,DERIVED
+Karachi road rates −20%,Baseline,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,KOR,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,JAM,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,THT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,THT,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,BDN,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,Baseline,Direct,Fleet,181.57713020040308,190.0,trip equivalents,0.9556691063179109,DERIVED
+Karachi road rates −20%,Baseline,Linehaul,Fleet,72.23366238398177,170.0,trip equivalents,0.42490389637636333,DERIVED
+Karachi road rates −20%,Baseline,Final mile,Fleet,204.66204342128168,420.0,trip equivalents,0.4872905795744802,DERIVED
+Karachi road rates −20%,LP,KHI,Plant dispatch,6493.684216,6493.684210572113,t,1.0000000008358716,DERIVED
+Karachi road rates −20%,LP,PZU,Plant dispatch,1046.41995,2700.0,t,0.38756294444444445,DERIVED
+Karachi road rates −20%,LP,KWT,DC throughput,944.61339,2950.0,t,0.3202079288135593,DERIVED
+Karachi road rates −20%,LP,KWT,DC storage,233.44416192270236,290.0,t,0.8049798686989736,DERIVED
+Karachi road rates −20%,LP,HYD,DC throughput,1275.49077,3400.0,t,0.3751443441176471,DERIVED
+Karachi road rates −20%,LP,HYD,DC storage,339.9999979824008,340.0,t,0.9999999940658848,DERIVED
+Karachi road rates −20%,LP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,JAM,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,JAM,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,THT,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,BDN,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,BDN,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,LP,Direct,Fleet,190.00000021428568,190.0,trip equivalents,1.0000000011278194,DERIVED
+Karachi road rates −20%,LP,Linehaul,Fleet,65.2971811764706,170.0,trip equivalents,0.3841010657439447,DERIVED
+Karachi road rates −20%,LP,Final mile,Fleet,185.00868,420.0,trip equivalents,0.44049685714285713,DERIVED
+Karachi road rates −20%,MILP,KHI,Plant dispatch,6493.6842129999995,6493.684210572113,t,1.0000000003738843,DERIVED
+Karachi road rates −20%,MILP,PZU,Plant dispatch,1046.4199600000002,2700.0,t,0.38756294814814823,DERIVED
+Karachi road rates −20%,MILP,KWT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,KWT,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,HYD,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,HYD,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,KOR,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,KOR,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,JAM,DC throughput,1440.57733,3850.0,t,0.3741759298701299,DERIVED
+Karachi road rates −20%,MILP,JAM,DC storage,385.00000033391336,385.0,t,1.0000000008673073,DERIVED
+Karachi road rates −20%,MILP,THT,DC throughput,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,THT,DC storage,0.0,0.0,t,,DERIVED
+Karachi road rates −20%,MILP,BDN,DC throughput,779.52684,2300.0,t,0.33892471304347827,DERIVED
+Karachi road rates −20%,MILP,BDN,DC storage,207.19095173949506,230.0,t,0.9008302249543264,DERIVED
+Karachi road rates −20%,MILP,Direct,Fleet,190.00000010714285,190.0,trip equivalents,1.0000000005639098,DERIVED
+Karachi road rates −20%,MILP,Linehaul,Fleet,65.29718147058824,170.0,trip equivalents,0.3841010674740485,DERIVED
+Karachi road rates −20%,MILP,Final mile,Fleet,185.00868083333336,420.0,trip equivalents,0.44049685912698416,DERIVED

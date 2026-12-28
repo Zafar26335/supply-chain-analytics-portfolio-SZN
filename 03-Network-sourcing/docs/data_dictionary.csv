@@ -1,0 +1,212 @@
+table,key,grain,field,inferred_csv_type,definition_or_unit
+nodes,node,One node,node,object,Node
+nodes,node,One node,name,object,Name
+nodes,node,One node,kind,object,Kind
+nodes,node,One node,lat,float64,Lat
+nodes,node,One node,lon,float64,Lon
+nodes,node,One node,monthly_capacity_t,int64,Metric tonnes
+nodes,node,One node,status,object,Operational status or optimisation status
+nodes,node,One node,provenance,object,Evidence classification
+demand_monthly,month + zone + sku,One month/zone/SKU,month,object,Month
+demand_monthly,month + zone + sku,One month/zone/SKU,region,object,Region
+demand_monthly,month + zone + sku,One month/zone/SKU,gross_bags,int64,Gross bags
+demand_monthly,month + zone + sku,One month/zone/SKU,fulfilled_bags,int64,Fulfilled bags
+demand_monthly,month + zone + sku,One month/zone/SKU,promo_days,int64,Promo days
+demand_monthly,month + zone + sku,One month/zone/SKU,zone,object,Zone
+demand_monthly,month + zone + sku,One month/zone/SKU,year,int64,Year
+demand_monthly,month + zone + sku,One month/zone/SKU,seasonal_index,float64,Seasonal index
+demand_monthly,month + zone + sku,One month/zone/SKU,event_flag,object,Event flag
+demand_monthly,month + zone + sku,One month/zone/SKU,gross_t,float64,Metric tonnes
+demand_monthly,month + zone + sku,One month/zone/SKU,fulfilled_t,float64,Metric tonnes
+demand_monthly,month + zone + sku,One month/zone/SKU,sku,object,Sku
+demand_monthly,month + zone + sku,One month/zone/SKU,bom_version,float64,Bom version
+demand_monthly,month + zone + sku,One month/zone/SKU,provenance,object,Evidence classification
+supply,plant,One plant,plant,object,Plant
+supply,plant,One plant,dispatch_cap_t,int64,Metric tonnes
+supply,plant,One plant,clinker_allocation_t,int64,Metric tonnes
+supply,plant,One plant,production_pkr_t,int64,PKR per metric tonne
+supply,plant,One plant,plant_min_t,int64,Metric tonnes
+supply,plant,One plant,direct_contract_min_t,int64,Metric tonnes
+supply,plant,One plant,provenance,object,Evidence classification
+lanes_and_distances,lane,One directional road leg,lane,object,Directional leg code; final leg on shipment header
+lanes_and_distances,lane,One directional road leg,origin,object,Origin
+lanes_and_distances,lane,One directional road leg,destination,object,Destination
+lanes_and_distances,lane,One directional road leg,mode,object,Mode
+lanes_and_distances,lane,One directional road leg,road_km,float64,Estimated road kilometres
+lanes_and_distances,lane,One directional road leg,hours,float64,Hours
+lanes_and_distances,lane,One directional road leg,feasible,int64,Feasible
+lanes_and_distances,lane,One directional road leg,service_limit_h,float64,Hours
+lanes_and_distances,lane,One directional road leg,distance_basis,object,Distance basis
+lanes_and_distances,lane,One directional road leg,provenance,object,Evidence classification
+freight_rates,lane,One base tariff per leg,lane,object,Directional leg code; final leg on shipment header
+freight_rates,lane,One base tariff per leg,currency,object,Currency
+freight_rates,lane,One base tariff per leg,pkr_t,float64,Metric tonnes
+freight_rates,lane,One base tariff per leg,pkr_t_km,float64,Pkr t km
+freight_rates,lane,One base tariff per leg,fuel_share,float64,Fuel share
+freight_rates,lane,One base tariff per leg,fuel_index,int64,Fuel index
+freight_rates,lane,One base tariff per leg,truck_payload_t,int64,Metric tonnes
+freight_rates,lane,One base tariff per leg,min_charge_pkr,int64,Pakistani rupees
+freight_rates,lane,One base tariff per leg,commitment_discount,float64,Commitment discount
+freight_rates,lane,One base tariff per leg,provenance,object,Evidence classification
+dc_costs,dc,One modeled existing or candidate DC,dc,object,Dc
+dc_costs,dc,One modeled existing or candidate DC,name,object,Name
+dc_costs,dc,One modeled existing or candidate DC,lat,float64,Lat
+dc_costs,dc,One modeled existing or candidate DC,lon,float64,Lon
+dc_costs,dc,One modeled existing or candidate DC,throughput_t,int64,Metric tonnes
+dc_costs,dc,One modeled existing or candidate DC,fixed_monthly_pkr,int64,Pakistani rupees
+dc_costs,dc,One modeled existing or candidate DC,handling_pkr_t,int64,PKR per metric tonne
+dc_costs,dc,One modeled existing or candidate DC,storage_t,int64,Metric tonnes
+dc_costs,dc,One modeled existing or candidate DC,capex_pkr,int64,Pakistani rupees
+dc_costs,dc,One modeled existing or candidate DC,baseline_open,int64,Baseline open
+dc_costs,dc,One modeled existing or candidate DC,holding_annual,float64,Decimal fraction
+dc_costs,dc,One modeled existing or candidate DC,capex_months,int64,Straight-line economic allocation horizon in months
+dc_costs,dc,One modeled existing or candidate DC,provenance,object,Evidence classification
+shipments,shipment_id,One dealer consignment,shipment_id,object,Shipment id
+shipments,shipment_id,One dealer consignment,order_id,object,Order id
+shipments,shipment_id,One dealer consignment,month,object,Month
+shipments,shipment_id,One dealer consignment,zone,object,Zone
+shipments,shipment_id,One dealer consignment,sku,object,Sku
+shipments,shipment_id,One dealer consignment,bom_version,float64,Bom version
+shipments,shipment_id,One dealer consignment,path_id,object,Path id
+shipments,shipment_id,One dealer consignment,lane,object,Directional leg code; final leg on shipment header
+shipments,shipment_id,One dealer consignment,origin,object,Origin
+shipments,shipment_id,One dealer consignment,dc,object,Dc
+shipments,shipment_id,One dealer consignment,dispatch,object,Dispatch
+shipments,shipment_id,One dealer consignment,promised,object,Promised
+shipments,shipment_id,One dealer consignment,delivered,object,Delivery timestamp; blank when open at observation cut-off
+shipments,shipment_id,One dealer consignment,bags,int64,Bags
+shipments,shipment_id,One dealer consignment,tonnes,float64,Metric tonnes
+shipments,shipment_id,One dealer consignment,tonne_km,float64,"Leg tonnes multiplied by road km, summed over legs"
+shipments,shipment_id,One dealer consignment,freight_pkr,float64,Pakistani rupees
+shipments,shipment_id,One dealer consignment,damage_bags,float64,"Damaged bags at delivery, blank when open"
+shipments,shipment_id,One dealer consignment,otif,float64,Completed consignment count or flag for on-time and damage-free delivery
+shipments,shipment_id,One dealer consignment,status,object,Operational status or optimisation status
+shipments,shipment_id,One dealer consignment,exception,object,Exception
+shipments,shipment_id,One dealer consignment,provenance,object,Evidence classification
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,shipment_id,object,Shipment id
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,leg_number,int64,Leg number
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,lane,object,Directional leg code; final leg on shipment header
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,tonnes,float64,Metric tonnes
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,tonne_km,float64,"Leg tonnes multiplied by road km, summed over legs"
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,allocated_trip_equivalents,float64,Allocated trip equivalents
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,freight_pkr,float64,Pakistani rupees
+shipment_legs,shipment_id + leg_number,One transport leg; do not sum leg tonnes as delivered volume,provenance,object,Evidence classification
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,region,object,Region
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,service_target,float64,Service target
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,lead_days,float64,Lead days
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,safety_stock_bags,float64,Safety stock bags
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,rop_bags,int64,Rop bags
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,hold_rate,float64,Hold rate
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,storage_rate,float64,Storage rate
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,unit_pkr_bag,float64,Unit pkr bag
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,zone,object,Zone
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,safety_stock_t,float64,Metric tonnes
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,rop_t,float64,Metric tonnes
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,annual_holding_rate,float64,Decimal fraction
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,inventory_value_pkr_t,float64,PKR per metric tonne
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,sku,object,Sku
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,bom_version,float64,Bom version
+inventory_params,zone + sku,One zone level inventory policy rolled up from Milestone 2,provenance,object,Evidence classification
+constraints,rule,One modeled constraint,rule,object,Rule
+constraints,rule,One modeled constraint,limit,float64,Limit
+constraints,rule,One modeled constraint,unit,object,Unit
+constraints,rule,One modeled constraint,basis,object,Basis
+constraints,rule,One modeled constraint,provenance,object,Evidence classification
+scenarios,scenario,One case with sparse overrides,scenario,object,Scenario
+scenarios,scenario,One case with sparse overrides,fuel,float64,Fuel
+scenarios,scenario,One case with sparse overrides,demand_mult,float64,Demand mult
+scenarios,scenario,One case with sparse overrides,outage,float64,Outage
+scenarios,scenario,One case with sparse overrides,closed,object,Closed
+scenarios,scenario,One case with sparse overrides,discount,object,Discount
+scenarios,scenario,One case with sparse overrides,fixed_mult,float64,Fixed mult
+scenarios,scenario,One case with sparse overrides,fleet_mult,float64,Fleet mult
+scenarios,scenario,One case with sparse overrides,service_mult,float64,Service mult
+scenarios,scenario,One case with sparse overrides,penalty_mult,float64,Penalty mult
+scenarios,scenario,One case with sparse overrides,road_mult,float64,Road mult
+scenarios,scenario,One case with sparse overrides,provenance,object,Evidence classification
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,path_id,object,Path id
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,plant,object,Plant
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,dc,object,Dc
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,zone,object,Zone
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,legs,object,Legs
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,hours,float64,Hours
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,km,float64,Km
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,production,int64,Production
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,freight,float64,Freight
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,handling,int64,Handling
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,holding,float64,Holding
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,stock_factor,float64,Modeled DC tonne of stock per monthly routed tonne
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,dealer_buffer_monthly_pkr,float64,Pakistani rupees
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,Direct,float64,Direct
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,Linehaul,float64,Linehaul
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,Final mile,float64,Final mile
+paths,path_id,One feasible plant-direct-zone or plant-DC-zone path,provenance,object,Evidence classification
+plan_summary,scenario + plan,One network solution,scenario,object,Scenario
+plan_summary,scenario + plan,One network solution,plan,object,Plan
+plan_summary,scenario + plan,One network solution,status,object,Operational status or optimisation status
+plan_summary,scenario + plan,One network solution,demand_t,float64,Metric tonnes
+plan_summary,scenario + plan,One network solution,served_t,float64,Metric tonnes
+plan_summary,scenario + plan,One network solution,unserved_t,float64,Metric tonnes
+plan_summary,scenario + plan,One network solution,coverage,float64,Decimal fraction
+plan_summary,scenario + plan,One network solution,production_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,freight_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,handling_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,dc_holding_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,fixed_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,capex_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,monthly_capex_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,dealer_holding_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,landed_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,shortage_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,total_pkr,float64,Pakistani rupees
+plan_summary,scenario + plan,One network solution,landed_pkr_t,float64,PKR per metric tonne
+plan_summary,scenario + plan,One network solution,footprint,object,Footprint
+plan_summary,scenario + plan,One network solution,provenance,object,Evidence classification
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,scenario,object,Scenario
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,plan,object,Plan
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,path_id,object,Path id
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,plant,object,Plant
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,dc,object,Dc
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,zone,object,Zone
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,tonnes,float64,Metric tonnes
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,hours,float64,Hours
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,km,float64,Km
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,production_pkr,float64,Pakistani rupees
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,freight_pkr,float64,Pakistani rupees
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,handling_pkr,float64,Pakistani rupees
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,dc_holding_pkr,float64,Pakistani rupees
+plan_flows,scenario + plan + path_id,One nonzero modeled flow,provenance,object,Evidence classification
+utilisation,scenario + plan + node + kind,One capacity resource,scenario,object,Scenario
+utilisation,scenario + plan + node + kind,One capacity resource,plan,object,Plan
+utilisation,scenario + plan + node + kind,One capacity resource,node,object,Node
+utilisation,scenario + plan + node + kind,One capacity resource,kind,object,Kind
+utilisation,scenario + plan + node + kind,One capacity resource,used,float64,Used
+utilisation,scenario + plan + node + kind,One capacity resource,capacity,float64,Capacity
+utilisation,scenario + plan + node + kind,One capacity resource,unit,object,Unit
+utilisation,scenario + plan + node + kind,One capacity resource,utilization,float64,Decimal fraction
+utilisation,scenario + plan + node + kind,One capacity resource,provenance,object,Evidence classification
+zone_coverage,scenario + plan + zone,One zone service outcome,scenario,object,Scenario
+zone_coverage,scenario + plan + zone,One zone service outcome,plan,object,Plan
+zone_coverage,scenario + plan + zone,One zone service outcome,zone,object,Zone
+zone_coverage,scenario + plan + zone,One zone service outcome,demand_t,float64,Metric tonnes
+zone_coverage,scenario + plan + zone,One zone service outcome,unserved_t,float64,Metric tonnes
+zone_coverage,scenario + plan + zone,One zone service outcome,served_t,float64,Metric tonnes
+zone_coverage,scenario + plan + zone,One zone service outcome,coverage,float64,Decimal fraction
+zone_coverage,scenario + plan + zone,One zone service outcome,provenance,object,Evidence classification
+dashboard_shipments,month + zone + lane,One historical fact roll-up,month,object,Month
+dashboard_shipments,month + zone + lane,One historical fact roll-up,zone,object,Zone
+dashboard_shipments,month + zone + lane,One historical fact roll-up,lane,object,Directional leg code; final leg on shipment header
+dashboard_shipments,month + zone + lane,One historical fact roll-up,shipments,int64,Shipments
+dashboard_shipments,month + zone + lane,One historical fact roll-up,tonnes,float64,Metric tonnes
+dashboard_shipments,month + zone + lane,One historical fact roll-up,tonne_km,float64,"Leg tonnes multiplied by road km, summed over legs"
+dashboard_shipments,month + zone + lane,One historical fact roll-up,freight,float64,Freight
+dashboard_shipments,month + zone + lane,One historical fact roll-up,completed,int64,Completed
+dashboard_shipments,month + zone + lane,One historical fact roll-up,on_time,int64,On time
+dashboard_shipments,month + zone + lane,One historical fact roll-up,otif,float64,Completed consignment count or flag for on-time and damage-free delivery
+dashboard_shipments,month + zone + lane,One historical fact roll-up,damage,float64,Damage
+dashboard_shipments,month + zone + lane,One historical fact roll-up,provenance,object,Evidence classification
+dashboard_exceptions,month + zone + exception,One historical exception roll-up,month,object,Month
+dashboard_exceptions,month + zone + exception,One historical exception roll-up,zone,object,Zone
+dashboard_exceptions,month + zone + exception,One historical exception roll-up,exception,object,Exception
+dashboard_exceptions,month + zone + exception,One historical exception roll-up,size,int64,Size
+dashboard_exceptions,month + zone + exception,One historical exception roll-up,provenance,object,Evidence classification

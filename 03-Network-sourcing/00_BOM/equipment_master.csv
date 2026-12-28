@@ -1,0 +1,8 @@
+equipment_id,equipment_description,provenance
+CRUSHER,Quarry and crush,ASSUMED equipment role; installation and specifications unverified
+RAW-MILL,Proportion and grind raw meal,ASSUMED equipment role; installation and specifications unverified
+KILN,"Preheat, calcine and sinter",ASSUMED equipment role; installation and specifications unverified
+COOLER,Cool and store,ASSUMED equipment role; installation and specifications unverified
+FINISH-MILL,Finish-grind and store,ASSUMED equipment role; installation and specifications unverified
+PACKER,"Pack, weigh and palletise",ASSUMED equipment role; installation and specifications unverified
+DISPATCH,Store and dispatch FIFO,ASSUMED equipment role; installation and specifications unverified

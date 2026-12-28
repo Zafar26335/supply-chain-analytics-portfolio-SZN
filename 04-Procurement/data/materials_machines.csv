@@ -1,0 +1,10 @@
+item,category,equipment,uom,reference_price,nominal_days,bom_version,provenance
+LIME,bulk mineral,CRUSHER,kg,1.8,2,1.0,SYNTHETIC
+CLAY,bulk mineral,RAW-MILL,kg,2.4,4,1.0,SYNTHETIC
+IRON,bulk mineral,RAW-MILL,kg,8.0,8,1.0,SYNTHETIC
+BAG,packaging,PACKER,piece,35.0,9,1.0,SYNTHETIC
+GYPSUM,bulk mineral,FINISH-MILL,kg,12.0,7,1.0,SYNTHETIC
+FUEL,process consumable,KILN,kg,50.0,15,1.0,SYNTHETIC
+FILTER,MRO spare,FINISH-MILL,piece,3500.0,20,1.0,SYNTHETIC
+NOZZLE,MRO spare,PACKER,piece,8000.0,14,1.0,SYNTHETIC
+HAUL,Haulage service,CRUSHER,tonne hauled,420.0,4,1.0,SYNTHETIC

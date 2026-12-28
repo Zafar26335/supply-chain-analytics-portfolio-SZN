@@ -1,0 +1,4 @@
+site,department,owner_role,plant,product,provenance
+KHI,Production,Materials planner,Karachi modeled procurement scope,OPC50,SYNTHETIC
+KHI,Maintenance,Reliability planner,Karachi modeled procurement scope,OPC50,SYNTHETIC
+KHI,Logistics,Quarry dispatcher,Karachi modeled procurement scope,OPC50,SYNTHETIC

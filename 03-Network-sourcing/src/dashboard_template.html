@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucky Cement | Distribution network</title>
+<style>
+:root{font:16px system-ui;color:#12333e;background:#f1f6f6}body{margin:0}header{background:#12333e;color:white;padding:32px max(22px,calc((100% - 1100px)/2))}header h1{font-size:clamp(28px,4vw,47px);margin:6px 0}header p{margin:6px 0;color:#deeeee}main{max-width:1100px;margin:auto;padding:24px}nav{display:flex;gap:8px;flex-wrap:wrap}button,select{font:inherit;padding:9px;background:white;border:1px solid #adc1c4;border-radius:7px;color:#12333e}button[aria-pressed=true]{background:#007f73;color:white}label{display:inline-flex;flex-direction:column;margin:12px 14px 0 0;gap:4px;font-size:.86rem}article{margin:16px 0;background:white;padding:20px;border-radius:12px;overflow:auto}article h2{margin:0 0 10px}.story{border-left:4px solid #007f73}.story p:last-child{font-weight:650;margin-bottom:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}section div{border-radius:8px;padding:14px;background:#e3f0ef}strong{display:block;font-size:1.36rem;color:#00665c}table{width:100%;border-collapse:collapse;text-align:left;font-size:.88rem}td,th{padding:8px;border-bottom:1px solid #dce8e8}th{background:#edf5f5}.bars{display:grid;gap:9px}.bar{display:grid;grid-template-columns:minmax(125px,1.3fr) 2fr minmax(60px,.65fr);align-items:center;gap:10px;font-size:.87rem}.track{background:#ecf3f3;height:12px;border-radius:3px}.track i{display:block;height:100%;border-radius:3px}svg{width:100%;max-height:245px}small,.legend{color:#456371}
+[hidden]{display:none!important}</style>
+<header><p>LUCKY CEMENT · PORTFOLIO MILESTONE 3</p><h1>Distribution network optimisation</h1><p>Ordinary Portland Cement · 50 kg · Karachi/Sindh</p><p>Illustrative model built from public information and synthetic data. Not company internal data.</p></header>
+<main><nav><button data-role="dm">Distribution Manager</button><button data-role="coo">COO</button><button data-role="ceo">CEO</button></nav>
+<label id="zoneLabel">Demand zone<select id="zone"><option value="">All zones</option></select></label><label id="yearLabel">Dispatch year<select id="year"><option value="">All years</option></select></label><label id="scenarioLabel">Planning scenario<select id="scenario"></select></label>
+<article class="story" aria-live="polite"><h2 id="title"></h2><p id="evidence"></p><p id="decision"></p></article><section id="cards"></section>
+<article><h2 id="chartTitle"></h2><div id="charts"></div></article><article><h2 id="detailTitle"></h2><div id="details"></div></article></main>
+<script>
+const facts=__FACTS__;
+const $=id=>document.getElementById(id),uniq=a=>[...new Set(a)],sum=(a,k)=>a.reduce((s,x)=>s+(x[k]??0),0);
+const name=code=>facts.nodes.find(x=>x.node===code)?.name??code;
+const fmt=x=>Number.isFinite(x)?new Intl.NumberFormat("en",{maximumFractionDigits:0}).format(x):"—";
+const pct=x=>Number.isFinite(x)?(100*x).toFixed(1)+"%":"—";
+const cash=x=>Number.isFinite(x)?"PKR "+(x/1e6).toFixed(2)+"m":"—";
+const group=(a,k)=>uniq(a.map(x=>x[k])).map(key=>[key,a.filter(x=>x[k]===key)]);
+const table=(h,r)=>"<table><thead><tr>"+h.map(x=>"<th scope='col'>"+x+"</th>").join("")+"</tr></thead><tbody>"+r.map(x=>"<tr>"+x.map(y=>"<td>"+y+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+let role="dm";
+for(const [key,values] of [["zone",uniq(facts.ship.map(x=>x.zone))],["year",uniq(facts.ship.map(x=>x.month.slice(0,4)))],["scenario",uniq(facts.summary.map(x=>x.scenario))]]){
+ for(const v of values)$(key).add(new Option(key==="zone"?name(v):v,v));$(key).addEventListener("change",render);
+}
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{role=b.dataset.role;render()}));
+function story(t,e,d){$("title").textContent=t;$("evidence").textContent=e;$("decision").textContent=d}
+function cards(rows){$("cards").innerHTML=rows.map(([k,v])=>"<div>"+k+"<strong>"+v+"</strong></div>").join("")}
+function bars(rows,format){
+ const max=Math.max(1e-6,...rows.map(x=>Math.abs(x[1])));
+ return '<div class="bars">'+rows.map(([label,value,c])=>'<div class="bar"><span>'+label+'</span><span class="track"><i style="width:'+100*Math.abs(value)/max+'%;background:'+(c||'#007f73')+'"></i></span><b>'+format(value)+'</b></div>').join("")+'</div>';
+}
+function trend(months,series){
+ const paths=series.map(([label,values,color])=>{
+  const points=values.map((v,i)=>[50+i*690/Math.max(1,months.length-1),147-120*v]);
+  return '<polyline points="'+points.map(x=>x.join(",")).join(" ")+'" fill="none" stroke="'+color+'" stroke-width="3"/>'+
+   points.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="2.7" fill="'+color+'"><title>'+months[i]+': '+label+' '+pct(values[i])+'</title></circle>').join("");
+ });
+ return '<p class="legend">On-time delivery (teal), on time and damage-free (orange)</p><svg role="img" aria-label="Monthly service trend" viewBox="0 0 790 178"><path d="M50 27V147H740" fill="none" stroke="#aec2c3"/><text x="3" y="31">100%</text><text x="13" y="148">0%</text>'+paths.join("")+'<text x="50" y="171">'+months[0]+'</text><text x="688" y="171">'+months.at(-1)+'</text></svg>';
+}
+function render(){
+ document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.role===role));
+ $("zoneLabel").hidden=role!=="dm";$("yearLabel").hidden=role!=="dm";$("scenarioLabel").hidden=role==="dm";
+ const sc=$("scenario").value||"Base";
+ const p=facts.summary.find(x=>x.scenario===sc&&x.plan==="MILP"),b=facts.summary.find(x=>x.scenario===sc&&x.plan==="Baseline"),l=facts.summary.find(x=>x.scenario===sc&&x.plan==="LP");
+ if(role==="dm"){
+  const match=x=>(!$("zone").value||x.zone===$("zone").value)&&(!$("year").value||x.month.startsWith($("year").value));
+  const sh=facts.ship.filter(match),ex=facts.exceptions.filter(match),m=group(sh,"month").sort((a,b)=>a[0].localeCompare(b[0]));
+  const late=group(ex.filter(x=>x.exception?.startsWith("Late")),"zone").map(([z,x])=>[name(z),sum(x,"size")]).sort((a,b)=>b[1]-a[1]);
+  story("Identify the next delivery exception to investigate",late.length?late[0][0]+" has "+fmt(late[0][1])+" late consignments in this selection.":"There are no late consignments in this selection.","Check the lane tariff, dispatch timing and damage record before changing the route.");
+  cards([["Consignments",fmt(sum(sh,"shipments"))],["On time",pct(sum(sh,"on_time")/sum(sh,"completed"))],["OTIF",pct(sum(sh,"otif")/sum(sh,"completed"))],["Freight / tonne-km","PKR "+(sum(sh,"freight")/sum(sh,"tonne_km")).toFixed(2)]]);
+  $("chartTitle").textContent="When service slips and where it happens";
+  $("charts").innerHTML=(m.length?trend(m.map(x=>x[0]),[["On time",m.map(x=>sum(x[1],"on_time")/Math.max(1,sum(x[1],"completed"))),"#007f73"],["OTIF",m.map(x=>sum(x[1],"otif")/Math.max(1,sum(x[1],"completed"))),"#bf6339"]]):"")+'<h3>Late consignments by zone</h3>'+bars(late.slice(0,6),fmt);
+  $("detailTitle").textContent="Lane costs and service";
+  $("details").innerHTML=table(["Final lane","Consignments","Consignment tonnes¹","PKR/t-km²","On time","Damage · bags"],group(sh,"lane").map(([k,x])=>[k,fmt(sum(x,"shipments")),fmt(sum(x,"tonnes")),fmt(sum(x,"freight")/sum(x,"tonne_km")),pct(sum(x,"on_time")/sum(x,"completed")),fmt(sum(x,"damage"))]))+'<small>¹ Allocated consignment tonnes include open shipments. ² Freight and tonne-km include all legs per consignment.</small>';
+ }else if(role==="coo"){
+  const resources=facts.util.filter(x=>x.scenario===sc&&x.plan==="MILP"&&x.capacity>0).sort((a,b)=>b.utilization-a.utilization);
+  const misses=facts.zone.filter(x=>x.scenario===sc&&x.plan==="MILP"&&x.unserved_t>.01).sort((a,b)=>b.unserved_t-a.unserved_t);
+  const bottleneck=resources[0];
+  story(p.unserved_t>.01?"Rerouting leaves some demand uncovered":"Selected routes cover modeled demand",fmt(p.served_t)+" tonnes served. "+(bottleneck?bottleneck.node+" "+bottleneck.kind.toLowerCase()+" reaches "+pct(bottleneck.utilization)+".":""),
+  misses.length?"Escalate "+name(misses[0].zone)+" and reserve backup transport or supply.":"Monitor the tightest modeled resource and test the Karachi outage.");
+  cards([["Coverage",pct(p.coverage)],["Unserved",fmt(p.unserved_t)+" t"],["Landed cost",cash(p.landed_pkr)],["Active DCs",p.footprint]]);
+  $("chartTitle").textContent="Capacity pressure and uncovered demand";
+  $("charts").innerHTML='<h3>Capacity utilisation</h3>'+bars(resources.slice(0,7).map(x=>[x.node+" · "+x.kind,x.utilization,x.utilization>.99?"#bf6339":"#007f73"]),pct)+(misses.length?'<h3>Unserved tonnes by zone</h3>'+bars(misses.map(x=>[name(x.zone),x.unserved_t,"#bf6339"]),fmt):'<p>No uncovered zone demand in this modeled scenario.</p>');
+  $("detailTitle").textContent="Recommended routes and attributable cost";
+  $("details").innerHTML=table(["Plant","DC","Zone","Tonnes","Transit h","Freight PKR"],facts.flow.filter(x=>x.scenario===sc&&x.plan==="MILP").sort((a,b)=>b.tonnes-a.tonnes).map(x=>[x.plant,x.dc||"Direct",name(x.zone),fmt(x.tonnes),x.hours.toFixed(1),fmt(x.freight_pkr)]));
+ }else{
+  const gain=b.total_pkr-p.total_pkr,increment=l.total_pkr-p.total_pkr;
+  story("Decide whether the DC footprint is worth changing",cash(gain)+" lower modeled decision cost per representative month. "+cash(increment)+" of that is incremental to allocation within the existing footprint.","Pilot the allocation changes and confirm recurring site and carrier costs before changing the footprint.");
+  cards([["Annualised decision savings",cash(gain*12)],["Candidate capex",cash(p.capex_pkr)],["Monthly site fixed cost",cash(p.fixed_pkr)],["Coverage",pct(p.coverage)]]);
+  $("chartTitle").textContent="Economics of routing and site changes";
+  $("charts").innerHTML='<h3>Monthly decision savings versus existing style</h3>'+bars([["Allocation LP",b.total_pkr-l.total_pkr],["Location MILP",gain]],cash)+'<h3>Coverage after reoptimising each stress case</h3>'+bars(facts.summary.filter(x=>x.plan==="MILP"&&x.scenario!=="Base").map(x=>[x.scenario,x.coverage,x.coverage<.99?"#bf6339":"#007f73"]),pct);
+  $("detailTitle").textContent="Model comparison for the selected scenario";
+  $("details").innerHTML=table(["Plan","Footprint","Coverage","Landed PKR/t","Unserved tonnes","Monthly decision cost"],[b,l,p].map(x=>[x.plan,x.footprint,pct(x.coverage),fmt(x.landed_pkr_t),fmt(x.unserved_t),cash(x.total_pkr)]));
+ }
+}
+render();
+</script></html>

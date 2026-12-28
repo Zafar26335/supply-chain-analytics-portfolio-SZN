@@ -1,0 +1,18 @@
+check,passed
+Demand minimum and unique series-date,True
+At least 24 months,True
+One day per item-location over the entire period,True
+Stock roll-forward,True
+Opening stock ties to prior closing,True
+Open order roll-forward,True
+Demand splits into fulfilled and lost,True
+Issues tie to fulfilled demand,True
+Inventory position equation,True
+No negative stock and no capacity breach,True
+Receipt and inventory quantities reconcile,True
+Receipts have known order IDs,True
+Completed order quantities reconcile,True
+Receipt date after ordering,True
+No order assessed with future completion in training,True
+Operational quantities generated from approved BOM,True
+95% and base scenarios reproduce identically,True

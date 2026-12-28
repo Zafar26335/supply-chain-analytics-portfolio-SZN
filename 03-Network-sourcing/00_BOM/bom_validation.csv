@@ -1,0 +1,10 @@
+check,result
+50 kg net pack,PASS
+20 packs per metric tonne,PASS
+Unique component within parent and version,PASS
+All component and parent keys exist,PASS
+No cycle; clinker children are leaves,PASS
+Positive inputs and valid recoveries,PASS
+Raw meal mass exceeds clinker output,PASS
+Clinker explosion links to gross finish-grind issue,PASS
+Holding-cost classes exclude machinery and MRO from product BOM,PASS

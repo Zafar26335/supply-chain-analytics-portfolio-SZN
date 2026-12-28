@@ -1,0 +1,5 @@
+# AI assistance and verification
+
+The user requested execution and a final ZIP for Milestone 4. AI carried forward the previously approved 50 kg OPC BOM, designed a seeded relational dataset, wrote Python and Excel calculations, and drafted the dashboards and recommendation. Public evidence and prior approval are recorded in the BOM package. No confidential supplier or company transaction data were used.
+
+The working prompt was to model 10,000 material-specific PO releases, preserve normalised source-to-payment events and open cases, compare agreed and actual financial values without duplicating spend, and stress test sourcing and invoice controls. The realised-savings calculation was revised to use accepted billed volume. Each invoice is allocated to its receipt before payments are rolled up. Independent computations use raw tables, and the model asserts key relationships, volume and cash reconciliation. Excel formula checks cover scenario costs and PO commitments. The student should review the assumptions and be able to explain the worked reconciliation.

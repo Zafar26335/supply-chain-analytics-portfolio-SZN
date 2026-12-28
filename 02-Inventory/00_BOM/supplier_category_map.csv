@@ -1,0 +1,11 @@
+material_id,category,synthetic_source_id,candidate_alternate_subject_to_approval
+OPC50,Internal transfer,SRC-OPC50,Alternate subject to engineering qualification
+CLINKER,Internal production,SRC-CLINKER,Alternate subject to engineering qualification
+GYPSUM,Local bulk,SRC-GYPSUM,"Natural anhydrite, subject to setting and quality tests"
+BAG,Local packaging,SRC-BAG,Qualified alternate bag source
+LIME,Quarry transfer,SRC-LIME,Alternate subject to engineering qualification
+CLAY,Local bulk,SRC-CLAY,Qualified shale after chemistry testing
+IRON,Local bulk,SRC-IRON,Qualified alternative ferriferous corrective
+FUEL,Fuel supplier,SRC-FUEL,Qualified blend subject to kiln and emissions limits
+FILTER,MRO supplier,SRC-FILTER,Alternate subject to engineering qualification
+NOZZLE,MRO supplier,SRC-NOZZLE,Alternate subject to engineering qualification

@@ -1,0 +1,455 @@
+ncr,inspection,supplier,defect,raised,notified,acknowledged,corrective_action,closed,resolution_days,provenance
+NL000531,QIL000531,LIME-S1,Moisture or composition outside modeled tolerance,2023-10-07,2023-10-07,2023-10-11,Supplier corrective review and replacement agreement,2023-10-15,8.0,SYNTHETIC
+NL000601,QIL000601,LIME-S1,Moisture or composition outside modeled tolerance,2023-10-12,2023-10-12,2023-10-15,Supplier corrective review and replacement agreement,2023-10-21,9.0,SYNTHETIC
+NL001440,QIL001440,BAG-S3,Seam integrity below assumed tolerance,2023-11-08,2023-11-08,2023-11-09,Supplier corrective review and replacement agreement,2023-11-18,10.0,SYNTHETIC
+NL001730,QIL001730,FUEL-S1,Calorific value below specification,2023-11-11,2023-11-11,2023-11-13,Supplier corrective review and replacement agreement,2023-11-19,8.0,SYNTHETIC
+NL002261,QIL002261,HAUL-S1,Load documentation mismatch,2023-10-09,2023-10-09,2023-10-10,Supplier corrective review and replacement agreement,2023-10-14,5.0,SYNTHETIC
+NL002501,QIL002501,HAUL-S3,Load documentation mismatch,2023-10-31,2023-10-31,2023-11-04,Supplier corrective review and replacement agreement,2023-11-18,18.0,SYNTHETIC
+NL002630,QIL002630,LIME-S1,Moisture or composition outside modeled tolerance,2023-11-10,2023-11-10,2023-11-11,Supplier corrective review and replacement agreement,2023-11-22,12.0,SYNTHETIC
+NL002780,QIL002780,LIME-S1,Moisture or composition outside modeled tolerance,2023-12-04,2023-12-04,2023-12-08,Supplier corrective review and replacement agreement,2023-12-15,11.0,SYNTHETIC
+NL002900,QIL002900,LIME-S1,Moisture or composition outside modeled tolerance,2023-11-09,2023-11-09,2023-11-10,Supplier corrective review and replacement agreement,2023-11-21,12.0,SYNTHETIC
+NL002960,QIL002960,LIME-S2,Moisture or composition outside modeled tolerance,2023-11-13,2023-11-13,2023-11-17,Supplier corrective review and replacement agreement,2023-11-23,10.0,SYNTHETIC
+NL003170,QIL003170,CLAY-S1,Moisture or composition outside modeled tolerance,2023-11-09,2023-11-09,2023-11-10,Supplier corrective review and replacement agreement,2023-11-19,10.0,SYNTHETIC
+NL003680,QIL003680,BAG-S1,Seam integrity below assumed tolerance,2023-11-13,2023-11-13,2023-11-16,Supplier corrective review and replacement agreement,2023-11-23,10.0,SYNTHETIC
+NL004150,QIL004150,GYPSUM-S1,Moisture or composition outside modeled tolerance,2023-11-20,2023-11-20,2023-11-21,Supplier corrective review and replacement agreement,2023-11-27,7.0,SYNTHETIC
+NL004540,QIL004540,FUEL-S2,Calorific value below specification,2023-11-28,2023-11-28,2023-11-30,Supplier corrective review and replacement agreement,2023-12-08,10.0,SYNTHETIC
+NL004561,QIL004561,FUEL-S2,Calorific value below specification,2023-12-13,2023-12-13,2023-12-15,Supplier corrective review and replacement agreement,2023-12-29,16.0,SYNTHETIC
+NL004750,QIL004750,HAUL-S1,Load documentation mismatch,2023-11-22,2023-11-22,2023-11-23,Supplier corrective review and replacement agreement,2023-11-30,8.0,SYNTHETIC
+NL005551,QIL005551,LIME-S1,Moisture or composition outside modeled tolerance,2023-12-17,2023-12-17,2023-12-18,Supplier corrective review and replacement agreement,2023-12-22,5.0,SYNTHETIC
+NL005780,QIL005780,LIME-S1,Moisture or composition outside modeled tolerance,2023-12-04,2023-12-04,2023-12-08,Supplier corrective review and replacement agreement,2023-12-19,15.0,SYNTHETIC
+NL005860,QIL005860,LIME-S1,Moisture or composition outside modeled tolerance,2023-12-11,2023-12-11,2023-12-15,Supplier corrective review and replacement agreement,2023-12-29,18.0,SYNTHETIC
+NL005960,QIL005960,LIME-S1,Moisture or composition outside modeled tolerance,2023-12-22,2023-12-22,2023-12-23,Supplier corrective review and replacement agreement,2023-12-30,8.0,SYNTHETIC
+NL006440,QIL006440,CLAY-S1,Moisture or composition outside modeled tolerance,2023-12-30,2023-12-30,2024-01-02,Supplier corrective review and replacement agreement,2024-01-11,12.0,SYNTHETIC
+NL006821,QIL006821,BAG-S2,Seam integrity below assumed tolerance,2024-01-07,2024-01-07,2024-01-09,Supplier corrective review and replacement agreement,2024-01-13,6.0,SYNTHETIC
+NL006910,QIL006910,BAG-S2,Seam integrity below assumed tolerance,2023-12-16,2023-12-16,2023-12-18,Supplier corrective review and replacement agreement,2023-12-23,7.0,SYNTHETIC
+NL007071,QIL007071,BAG-S1,Seam integrity below assumed tolerance,2023-12-16,2023-12-16,2023-12-20,Supplier corrective review and replacement agreement,2023-12-24,8.0,SYNTHETIC
+NL007300,QIL007300,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-01-06,2024-01-06,2024-01-10,Supplier corrective review and replacement agreement,2024-01-22,16.0,SYNTHETIC
+NL007500,QIL007500,GYPSUM-S1,Moisture or composition outside modeled tolerance,2023-12-11,2023-12-11,2023-12-13,Supplier corrective review and replacement agreement,2023-12-26,15.0,SYNTHETIC
+NL007820,QIL007820,FUEL-S3,Calorific value below specification,2024-01-09,2024-01-09,2024-01-13,Supplier corrective review and replacement agreement,2024-01-24,15.0,SYNTHETIC
+NL008331,QIL008331,HAUL-S1,Load documentation mismatch,2023-12-10,2023-12-10,2023-12-14,Supplier corrective review and replacement agreement,2023-12-24,14.0,SYNTHETIC
+NL008470,QIL008470,HAUL-S2,Load documentation mismatch,2023-12-31,2023-12-31,2024-01-03,Supplier corrective review and replacement agreement,2024-01-17,17.0,SYNTHETIC
+NL008510,QIL008510,HAUL-S3,Load documentation mismatch,2024-01-02,2024-01-02,2024-01-06,Supplier corrective review and replacement agreement,2024-01-15,13.0,SYNTHETIC
+NL008630,QIL008630,HAUL-S2,Load documentation mismatch,2023-12-14,2023-12-14,2023-12-18,Supplier corrective review and replacement agreement,2023-12-26,12.0,SYNTHETIC
+NL008741,QIL008741,HAUL-S1,Load documentation mismatch,2023-12-28,2023-12-28,2023-12-30,Supplier corrective review and replacement agreement,2024-01-08,11.0,SYNTHETIC
+NL009390,QIL009390,LIME-S1,Moisture or composition outside modeled tolerance,2024-02-01,2024-02-01,2024-02-05,Supplier corrective review and replacement agreement,2024-02-13,12.0,SYNTHETIC
+NL009420,QIL009420,LIME-S1,Moisture or composition outside modeled tolerance,2024-01-24,2024-01-24,2024-01-28,Supplier corrective review and replacement agreement,2024-02-10,17.0,SYNTHETIC
+NL009640,QIL009640,LIME-S1,Moisture or composition outside modeled tolerance,2024-01-22,2024-01-22,2024-01-24,Supplier corrective review and replacement agreement,2024-02-07,16.0,SYNTHETIC
+NL010040,QIL010040,CLAY-S1,Moisture or composition outside modeled tolerance,2024-02-03,2024-02-03,2024-02-06,Supplier corrective review and replacement agreement,2024-02-09,6.0,SYNTHETIC
+NL010150,QIL010150,IRON-S1,Moisture or composition outside modeled tolerance,2024-01-24,2024-01-24,2024-01-27,Supplier corrective review and replacement agreement,2024-02-03,10.0,SYNTHETIC
+NL010320,QIL010320,BAG-S1,Seam integrity below assumed tolerance,2024-01-25,2024-01-25,2024-01-28,Supplier corrective review and replacement agreement,2024-02-09,15.0,SYNTHETIC
+NL010410,QIL010410,BAG-S1,Seam integrity below assumed tolerance,2024-01-08,2024-01-08,2024-01-11,Supplier corrective review and replacement agreement,2024-01-21,13.0,SYNTHETIC
+NL010690,QIL010690,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-01-31,2024-01-31,2024-02-04,Supplier corrective review and replacement agreement,2024-02-13,13.0,SYNTHETIC
+NL010760,QIL010760,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-01-16,2024-01-16,2024-01-18,Supplier corrective review and replacement agreement,2024-01-29,13.0,SYNTHETIC
+NL010791,QIL010791,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-02-03,2024-02-03,2024-02-05,Supplier corrective review and replacement agreement,2024-02-12,9.0,SYNTHETIC
+NL010920,QIL010920,GYPSUM-S2,Moisture or composition outside modeled tolerance,2024-01-06,2024-01-06,2024-01-07,Supplier corrective review and replacement agreement,2024-01-18,12.0,SYNTHETIC
+NL010940,QIL010940,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-01-15,2024-01-15,2024-01-17,Supplier corrective review and replacement agreement,2024-01-20,5.0,SYNTHETIC
+NL011010,QIL011010,FUEL-S1,Calorific value below specification,2024-02-11,2024-02-11,2024-02-13,Supplier corrective review and replacement agreement,2024-02-19,8.0,SYNTHETIC
+NL011020,QIL011020,FUEL-S1,Calorific value below specification,2024-02-10,2024-02-10,2024-02-11,Supplier corrective review and replacement agreement,2024-02-24,14.0,SYNTHETIC
+NL011440,QIL011440,HAUL-S1,Load documentation mismatch,2024-01-18,2024-01-18,2024-01-20,Supplier corrective review and replacement agreement,2024-01-28,10.0,SYNTHETIC
+NL011450,QIL011450,HAUL-S1,Load documentation mismatch,2024-01-22,2024-01-22,2024-01-23,Supplier corrective review and replacement agreement,2024-01-29,7.0,SYNTHETIC
+NL011620,QIL011620,HAUL-S1,Load documentation mismatch,2024-02-06,2024-02-06,2024-02-10,Supplier corrective review and replacement agreement,2024-02-18,12.0,SYNTHETIC
+NL011750,QIL011750,HAUL-S1,Load documentation mismatch,2024-02-05,2024-02-05,2024-02-09,Supplier corrective review and replacement agreement,2024-02-15,10.0,SYNTHETIC
+NL011771,QIL011771,HAUL-S1,Load documentation mismatch,2024-02-02,2024-02-02,2024-02-06,Supplier corrective review and replacement agreement,2024-02-18,16.0,SYNTHETIC
+NL012511,QIL012511,CLAY-S1,Moisture or composition outside modeled tolerance,2024-02-18,2024-02-18,2024-02-21,Supplier corrective review and replacement agreement,2024-03-01,12.0,SYNTHETIC
+NL012720,QIL012720,CLAY-S1,Moisture or composition outside modeled tolerance,2024-02-26,2024-02-26,2024-02-29,Supplier corrective review and replacement agreement,2024-03-14,17.0,SYNTHETIC
+NL012950,QIL012950,IRON-S1,Moisture or composition outside modeled tolerance,2024-02-29,2024-02-29,2024-03-04,Supplier corrective review and replacement agreement,2024-03-16,16.0,SYNTHETIC
+NL012970,QIL012970,IRON-S1,Moisture or composition outside modeled tolerance,2024-03-05,2024-03-05,2024-03-06,Supplier corrective review and replacement agreement,2024-03-11,6.0,SYNTHETIC
+NL013040,QIL013040,IRON-S1,Moisture or composition outside modeled tolerance,2024-02-19,2024-02-19,2024-02-21,Supplier corrective review and replacement agreement,2024-02-27,8.0,SYNTHETIC
+NL013290,QIL013290,BAG-S1,Seam integrity below assumed tolerance,2024-02-22,2024-02-22,2024-02-25,Supplier corrective review and replacement agreement,2024-03-09,16.0,SYNTHETIC
+NL013360,QIL013360,BAG-S1,Seam integrity below assumed tolerance,2024-03-10,2024-03-10,2024-03-14,Supplier corrective review and replacement agreement,2024-03-27,17.0,SYNTHETIC
+NL013500,QIL013500,BAG-S3,Seam integrity below assumed tolerance,2024-02-14,2024-02-14,2024-02-17,Supplier corrective review and replacement agreement,2024-02-25,11.0,SYNTHETIC
+NL013980,QIL013980,FUEL-S1,Calorific value below specification,2024-03-02,2024-03-02,2024-03-05,Supplier corrective review and replacement agreement,2024-03-09,7.0,SYNTHETIC
+NL014280,QIL014280,HAUL-S2,Load documentation mismatch,2024-02-07,2024-02-07,2024-02-10,Supplier corrective review and replacement agreement,2024-02-14,7.0,SYNTHETIC
+NL014640,QIL014640,HAUL-S1,Load documentation mismatch,2024-02-10,2024-02-10,2024-02-14,Supplier corrective review and replacement agreement,2024-02-23,13.0,SYNTHETIC
+NL014751,QIL014751,HAUL-S2,Load documentation mismatch,2024-02-18,2024-02-18,2024-02-20,Supplier corrective review and replacement agreement,2024-02-23,5.0,SYNTHETIC
+NL014940,QIL014940,LIME-S1,Moisture or composition outside modeled tolerance,2024-03-09,2024-03-09,2024-03-13,Supplier corrective review and replacement agreement,2024-03-17,8.0,SYNTHETIC
+NL015210,QIL015210,LIME-S1,Moisture or composition outside modeled tolerance,2024-03-05,2024-03-05,2024-03-08,Supplier corrective review and replacement agreement,2024-03-19,14.0,SYNTHETIC
+NL015471,QIL015471,CLAY-S1,Moisture or composition outside modeled tolerance,2024-03-24,2024-03-24,2024-03-28,Supplier corrective review and replacement agreement,2024-04-04,11.0,SYNTHETIC
+NL015540,QIL015540,CLAY-S1,Moisture or composition outside modeled tolerance,2024-03-06,2024-03-06,2024-03-09,Supplier corrective review and replacement agreement,2024-03-22,16.0,SYNTHETIC
+NL015570,QIL015570,CLAY-S1,Moisture or composition outside modeled tolerance,2024-03-23,2024-03-23,2024-03-26,Supplier corrective review and replacement agreement,2024-03-29,6.0,SYNTHETIC
+NL015720,QIL015720,CLAY-S1,Moisture or composition outside modeled tolerance,2024-03-30,2024-03-30,2024-04-02,Supplier corrective review and replacement agreement,2024-04-09,10.0,SYNTHETIC
+NL015791,QIL015791,IRON-S1,Moisture or composition outside modeled tolerance,2024-03-27,2024-03-27,2024-03-28,Supplier corrective review and replacement agreement,2024-04-08,12.0,SYNTHETIC
+NL015871,QIL015871,IRON-S1,Moisture or composition outside modeled tolerance,2024-04-02,2024-04-02,2024-04-04,Supplier corrective review and replacement agreement,2024-04-09,7.0,SYNTHETIC
+NL016520,QIL016520,FUEL-S1,Calorific value below specification,2024-04-04,2024-04-04,2024-04-08,Supplier corrective review and replacement agreement,2024-04-11,7.0,SYNTHETIC
+NL017150,QIL017150,HAUL-S3,Load documentation mismatch,2024-03-27,2024-03-27,2024-03-29,Supplier corrective review and replacement agreement,2024-04-07,11.0,SYNTHETIC
+NL017280,QIL017280,HAUL-S2,Load documentation mismatch,2024-03-12,2024-03-12,2024-03-13,Supplier corrective review and replacement agreement,2024-03-21,9.0,SYNTHETIC
+NL017420,QIL017420,HAUL-S1,Load documentation mismatch,2024-03-14,2024-03-14,2024-03-15,Supplier corrective review and replacement agreement,2024-03-26,12.0,SYNTHETIC
+NL017510,QIL017510,LIME-S2,Moisture or composition outside modeled tolerance,2024-05-01,2024-05-01,2024-05-05,Supplier corrective review and replacement agreement,2024-05-16,15.0,SYNTHETIC
+NL017571,QIL017571,LIME-S1,Moisture or composition outside modeled tolerance,2024-05-01,2024-05-01,2024-05-05,Supplier corrective review and replacement agreement,2024-05-14,13.0,SYNTHETIC
+NL017710,QIL017710,LIME-S1,Moisture or composition outside modeled tolerance,2024-04-20,2024-04-20,2024-04-23,Supplier corrective review and replacement agreement,2024-05-05,15.0,SYNTHETIC
+NL018060,QIL018060,CLAY-S1,Moisture or composition outside modeled tolerance,2024-05-01,2024-05-01,2024-05-05,Supplier corrective review and replacement agreement,2024-05-10,9.0,SYNTHETIC
+NL018070,QIL018070,CLAY-S1,Moisture or composition outside modeled tolerance,2024-04-09,2024-04-09,2024-04-10,Supplier corrective review and replacement agreement,2024-04-24,15.0,SYNTHETIC
+NL018410,QIL018410,IRON-S1,Moisture or composition outside modeled tolerance,2024-04-19,2024-04-19,2024-04-20,Supplier corrective review and replacement agreement,2024-05-01,12.0,SYNTHETIC
+NL018510,QIL018510,IRON-S1,Moisture or composition outside modeled tolerance,2024-05-02,2024-05-02,2024-05-06,Supplier corrective review and replacement agreement,2024-05-17,15.0,SYNTHETIC
+NL018991,QIL018991,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-05-01,2024-05-01,2024-05-04,Supplier corrective review and replacement agreement,2024-05-10,9.0,SYNTHETIC
+NL019410,QIL019410,FUEL-S2,Calorific value below specification,2024-05-04,2024-05-04,2024-05-08,Supplier corrective review and replacement agreement,2024-05-14,10.0,SYNTHETIC
+NL019490,QIL019490,FILTER-S2,Dimensions outside tolerance,2024-05-17,2024-05-17,2024-05-21,Supplier corrective review and replacement agreement,2024-05-31,14.0,SYNTHETIC
+NL019560,QIL019560,NOZZLE-S1,Fit check failed,2024-04-26,2024-04-26,2024-04-27,Supplier corrective review and replacement agreement,2024-05-03,7.0,SYNTHETIC
+NL019630,QIL019630,HAUL-S1,Load documentation mismatch,2024-05-01,2024-05-01,2024-05-05,Supplier corrective review and replacement agreement,2024-05-16,15.0,SYNTHETIC
+NL019690,QIL019690,HAUL-S1,Load documentation mismatch,2024-04-21,2024-04-21,2024-04-22,Supplier corrective review and replacement agreement,2024-05-06,15.0,SYNTHETIC
+NL019840,QIL019840,HAUL-S2,Load documentation mismatch,2024-04-23,2024-04-23,2024-04-25,Supplier corrective review and replacement agreement,2024-05-09,16.0,SYNTHETIC
+NL019861,QIL019861,HAUL-S1,Load documentation mismatch,2024-04-11,2024-04-11,2024-04-13,Supplier corrective review and replacement agreement,2024-04-23,12.0,SYNTHETIC
+NL020640,QIL020640,LIME-S1,Moisture or composition outside modeled tolerance,2024-05-07,2024-05-07,2024-05-10,Supplier corrective review and replacement agreement,2024-05-20,13.0,SYNTHETIC
+NL020660,QIL020660,LIME-S1,Moisture or composition outside modeled tolerance,2024-05-29,2024-05-29,2024-06-01,Supplier corrective review and replacement agreement,2024-06-07,9.0,SYNTHETIC
+NL021290,QIL021290,BAG-S1,Seam integrity below assumed tolerance,2024-05-29,2024-05-29,2024-06-01,Supplier corrective review and replacement agreement,2024-06-07,9.0,SYNTHETIC
+NL021610,QIL021610,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-05-08,2024-05-08,2024-05-09,Supplier corrective review and replacement agreement,2024-05-22,14.0,SYNTHETIC
+NL021950,QIL021950,FUEL-S2,Calorific value below specification,2024-05-28,2024-05-28,2024-06-01,Supplier corrective review and replacement agreement,2024-06-09,12.0,SYNTHETIC
+NL022560,QIL022560,HAUL-S1,Load documentation mismatch,2024-05-29,2024-05-29,2024-05-31,Supplier corrective review and replacement agreement,2024-06-05,7.0,SYNTHETIC
+NL022960,QIL022960,LIME-S1,Moisture or composition outside modeled tolerance,2024-07-05,2024-07-05,2024-07-08,Supplier corrective review and replacement agreement,2024-07-22,17.0,SYNTHETIC
+NL023230,QIL023230,LIME-S1,Moisture or composition outside modeled tolerance,2024-07-01,2024-07-01,2024-07-05,Supplier corrective review and replacement agreement,2024-07-16,15.0,SYNTHETIC
+NL023350,QIL023350,LIME-S1,Moisture or composition outside modeled tolerance,2024-06-07,2024-06-07,2024-06-11,Supplier corrective review and replacement agreement,2024-06-16,9.0,SYNTHETIC
+NL023360,QIL023360,LIME-S1,Moisture or composition outside modeled tolerance,2024-06-26,2024-06-26,2024-06-28,Supplier corrective review and replacement agreement,2024-07-12,16.0,SYNTHETIC
+NL023630,QIL023630,CLAY-S1,Moisture or composition outside modeled tolerance,2024-06-09,2024-06-09,2024-06-13,Supplier corrective review and replacement agreement,2024-06-26,17.0,SYNTHETIC
+NL023740,QIL023740,IRON-S1,Moisture or composition outside modeled tolerance,2024-07-06,2024-07-06,2024-07-10,Supplier corrective review and replacement agreement,2024-07-14,8.0,SYNTHETIC
+NL023870,QIL023870,BAG-S1,Seam integrity below assumed tolerance,2024-06-20,2024-06-20,2024-06-22,Supplier corrective review and replacement agreement,2024-06-28,8.0,SYNTHETIC
+NL024240,QIL024240,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-07-06,2024-07-06,2024-07-07,Supplier corrective review and replacement agreement,2024-07-15,9.0,SYNTHETIC
+NL024290,QIL024290,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-06-15,2024-06-15,2024-06-17,Supplier corrective review and replacement agreement,2024-06-23,8.0,SYNTHETIC
+NL024310,QIL024310,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-06-13,2024-06-13,2024-06-15,Supplier corrective review and replacement agreement,2024-06-26,13.0,SYNTHETIC
+NL024630,QIL024630,FUEL-S2,Calorific value below specification,2024-07-13,2024-07-13,2024-07-17,Supplier corrective review and replacement agreement,2024-07-25,12.0,SYNTHETIC
+NL024660,QIL024660,FUEL-S3,Calorific value below specification,2024-07-01,2024-07-01,2024-07-05,Supplier corrective review and replacement agreement,2024-07-10,9.0,SYNTHETIC
+NL025000,QIL025000,HAUL-S2,Load documentation mismatch,2024-06-20,2024-06-20,2024-06-22,Supplier corrective review and replacement agreement,2024-06-27,7.0,SYNTHETIC
+NL025121,QIL025121,HAUL-S1,Load documentation mismatch,2024-06-21,2024-06-21,2024-06-22,Supplier corrective review and replacement agreement,2024-06-25,4.0,SYNTHETIC
+NL025321,QIL025321,HAUL-S1,Load documentation mismatch,2024-06-23,2024-06-23,2024-06-26,Supplier corrective review and replacement agreement,2024-07-08,15.0,SYNTHETIC
+NL025470,QIL025470,LIME-S3,Moisture or composition outside modeled tolerance,2024-08-01,2024-08-01,2024-08-03,Supplier corrective review and replacement agreement,2024-08-06,5.0,SYNTHETIC
+NL025590,QIL025590,LIME-S2,Moisture or composition outside modeled tolerance,2024-07-27,2024-07-27,2024-07-28,Supplier corrective review and replacement agreement,2024-07-31,4.0,SYNTHETIC
+NL025890,QIL025890,LIME-S2,Moisture or composition outside modeled tolerance,2024-07-12,2024-07-12,2024-07-15,Supplier corrective review and replacement agreement,2024-07-20,8.0,SYNTHETIC
+NL025940,QIL025940,CLAY-S1,Moisture or composition outside modeled tolerance,2024-07-07,2024-07-07,2024-07-10,Supplier corrective review and replacement agreement,2024-07-21,14.0,SYNTHETIC
+NL026260,QIL026260,IRON-S3,Moisture or composition outside modeled tolerance,2024-07-14,2024-07-14,2024-07-18,Supplier corrective review and replacement agreement,2024-08-01,18.0,SYNTHETIC
+NL026270,QIL026270,IRON-S1,Moisture or composition outside modeled tolerance,2024-07-29,2024-07-29,2024-08-01,Supplier corrective review and replacement agreement,2024-08-12,14.0,SYNTHETIC
+NL026370,QIL026370,IRON-S1,Moisture or composition outside modeled tolerance,2024-07-31,2024-07-31,2024-08-01,Supplier corrective review and replacement agreement,2024-08-07,7.0,SYNTHETIC
+NL026480,QIL026480,BAG-S1,Seam integrity below assumed tolerance,2024-07-21,2024-07-21,2024-07-24,Supplier corrective review and replacement agreement,2024-07-27,6.0,SYNTHETIC
+NL026830,QIL026830,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-08-04,2024-08-04,2024-08-06,Supplier corrective review and replacement agreement,2024-08-13,9.0,SYNTHETIC
+NL026911,QIL026911,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-07-14,2024-07-14,2024-07-15,Supplier corrective review and replacement agreement,2024-07-24,10.0,SYNTHETIC
+NL026940,QIL026940,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-07-20,2024-07-20,2024-07-23,Supplier corrective review and replacement agreement,2024-07-30,10.0,SYNTHETIC
+NL026980,QIL026980,GYPSUM-S2,Moisture or composition outside modeled tolerance,2024-07-27,2024-07-27,2024-07-28,Supplier corrective review and replacement agreement,2024-08-06,10.0,SYNTHETIC
+NL027080,QIL027080,FUEL-S1,Calorific value below specification,2024-08-15,2024-08-15,2024-08-19,Supplier corrective review and replacement agreement,2024-08-24,9.0,SYNTHETIC
+NL027091,QIL027091,FUEL-S2,Calorific value below specification,2024-08-21,2024-08-21,2024-08-24,Supplier corrective review and replacement agreement,2024-09-04,14.0,SYNTHETIC
+NL027101,QIL027101,FUEL-S2,Calorific value below specification,2024-08-12,2024-08-12,2024-08-13,Supplier corrective review and replacement agreement,2024-08-22,10.0,SYNTHETIC
+NL027950,QIL027950,HAUL-S1,Load documentation mismatch,2024-07-04,2024-07-04,2024-07-05,Supplier corrective review and replacement agreement,2024-07-14,10.0,SYNTHETIC
+NL028280,QIL028280,LIME-S1,Moisture or composition outside modeled tolerance,2024-08-09,2024-08-09,2024-08-13,Supplier corrective review and replacement agreement,2024-08-27,18.0,SYNTHETIC
+NL028640,QIL028640,IRON-S1,Moisture or composition outside modeled tolerance,2024-09-08,2024-09-08,2024-09-12,Supplier corrective review and replacement agreement,2024-09-25,17.0,SYNTHETIC
+NL028811,QIL028811,BAG-S1,Seam integrity below assumed tolerance,2024-09-10,2024-09-10,2024-09-11,Supplier corrective review and replacement agreement,2024-09-15,5.0,SYNTHETIC
+NL029020,QIL029020,BAG-S1,Seam integrity below assumed tolerance,2024-09-08,2024-09-08,2024-09-11,Supplier corrective review and replacement agreement,2024-09-17,9.0,SYNTHETIC
+NL029181,QIL029181,GYPSUM-S2,Moisture or composition outside modeled tolerance,2024-08-23,2024-08-23,2024-08-25,Supplier corrective review and replacement agreement,2024-09-05,13.0,SYNTHETIC
+NL029200,QIL029200,GYPSUM-S3,Moisture or composition outside modeled tolerance,2024-09-05,2024-09-05,2024-09-08,Supplier corrective review and replacement agreement,2024-09-17,12.0,SYNTHETIC
+NL029271,QIL029271,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-09-03,2024-09-03,2024-09-04,Supplier corrective review and replacement agreement,2024-09-11,8.0,SYNTHETIC
+NL029320,QIL029320,FUEL-S1,Calorific value below specification,2024-09-17,2024-09-17,2024-09-19,Supplier corrective review and replacement agreement,2024-09-29,12.0,SYNTHETIC
+NL029780,QIL029780,FILTER-S3,Dimensions outside tolerance,2024-09-19,2024-09-19,2024-09-21,Supplier corrective review and replacement agreement,2024-09-30,11.0,SYNTHETIC
+NL031330,QIL031330,BAG-S2,Seam integrity below assumed tolerance,2024-10-03,2024-10-03,2024-10-04,Supplier corrective review and replacement agreement,2024-10-07,4.0,SYNTHETIC
+NL031500,QIL031500,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-10-05,2024-10-05,2024-10-09,Supplier corrective review and replacement agreement,2024-10-13,8.0,SYNTHETIC
+NL031531,QIL031531,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-09-22,2024-09-22,2024-09-26,Supplier corrective review and replacement agreement,2024-10-08,16.0,SYNTHETIC
+NL031670,QIL031670,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-10-05,2024-10-05,2024-10-06,Supplier corrective review and replacement agreement,2024-10-14,9.0,SYNTHETIC
+NL031950,QIL031950,FUEL-S2,Calorific value below specification,2024-09-19,2024-09-19,2024-09-22,Supplier corrective review and replacement agreement,2024-10-01,12.0,SYNTHETIC
+NL032011,QIL032011,FUEL-S1,Calorific value below specification,2024-09-26,2024-09-26,2024-09-28,Supplier corrective review and replacement agreement,2024-10-07,11.0,SYNTHETIC
+NL032180,QIL032180,NOZZLE-S1,Fit check failed,2024-10-10,2024-10-10,2024-10-11,Supplier corrective review and replacement agreement,2024-10-14,4.0,SYNTHETIC
+NL032360,QIL032360,HAUL-S1,Load documentation mismatch,2024-10-06,2024-10-06,2024-10-09,Supplier corrective review and replacement agreement,2024-10-21,15.0,SYNTHETIC
+NL032780,QIL032780,LIME-S1,Moisture or composition outside modeled tolerance,2024-10-28,2024-10-28,2024-10-30,Supplier corrective review and replacement agreement,2024-11-04,7.0,SYNTHETIC
+NL032940,QIL032940,LIME-S1,Moisture or composition outside modeled tolerance,2024-10-18,2024-10-18,2024-10-20,Supplier corrective review and replacement agreement,2024-10-27,9.0,SYNTHETIC
+NL033220,QIL033220,LIME-S1,Moisture or composition outside modeled tolerance,2024-10-20,2024-10-20,2024-10-21,Supplier corrective review and replacement agreement,2024-11-02,13.0,SYNTHETIC
+NL033221,QIL033221,LIME-S1,Moisture or composition outside modeled tolerance,2024-10-23,2024-10-23,2024-10-25,Supplier corrective review and replacement agreement,2024-11-01,9.0,SYNTHETIC
+NL033281,QIL033281,LIME-S1,Moisture or composition outside modeled tolerance,2024-10-31,2024-10-31,2024-11-01,Supplier corrective review and replacement agreement,2024-11-15,15.0,SYNTHETIC
+NL033520,QIL033520,CLAY-S1,Moisture or composition outside modeled tolerance,2024-10-11,2024-10-11,2024-10-14,Supplier corrective review and replacement agreement,2024-10-24,13.0,SYNTHETIC
+NL033560,QIL033560,CLAY-S2,Moisture or composition outside modeled tolerance,2024-10-04,2024-10-04,2024-10-07,Supplier corrective review and replacement agreement,2024-10-19,15.0,SYNTHETIC
+NL033770,QIL033770,BAG-S2,Seam integrity below assumed tolerance,2024-11-03,2024-11-03,2024-11-07,Supplier corrective review and replacement agreement,2024-11-11,8.0,SYNTHETIC
+NL034000,QIL034000,BAG-S1,Seam integrity below assumed tolerance,2024-10-25,2024-10-25,2024-10-26,Supplier corrective review and replacement agreement,2024-11-08,14.0,SYNTHETIC
+NL034450,QIL034450,GYPSUM-S2,Moisture or composition outside modeled tolerance,2024-10-26,2024-10-26,2024-10-28,Supplier corrective review and replacement agreement,2024-11-05,10.0,SYNTHETIC
+NL034510,QIL034510,FUEL-S3,Calorific value below specification,2024-10-22,2024-10-22,2024-10-25,Supplier corrective review and replacement agreement,2024-11-04,13.0,SYNTHETIC
+NL034750,QIL034750,FUEL-S1,Calorific value below specification,2024-11-08,2024-11-08,2024-11-11,Supplier corrective review and replacement agreement,2024-11-16,8.0,SYNTHETIC
+NL035110,QIL035110,HAUL-S1,Load documentation mismatch,2024-11-03,2024-11-03,2024-11-04,Supplier corrective review and replacement agreement,2024-11-07,4.0,SYNTHETIC
+NL035280,QIL035280,HAUL-S2,Load documentation mismatch,2024-11-04,2024-11-04,2024-11-08,Supplier corrective review and replacement agreement,2024-11-17,13.0,SYNTHETIC
+NL035300,QIL035300,HAUL-S1,Load documentation mismatch,2024-11-02,2024-11-02,2024-11-03,Supplier corrective review and replacement agreement,2024-11-12,10.0,SYNTHETIC
+NL035400,QIL035400,HAUL-S1,Load documentation mismatch,2024-10-22,2024-10-22,2024-10-23,Supplier corrective review and replacement agreement,2024-11-06,15.0,SYNTHETIC
+NL035730,QIL035730,LIME-S1,Moisture or composition outside modeled tolerance,2024-11-09,2024-11-09,2024-11-12,Supplier corrective review and replacement agreement,2024-11-25,16.0,SYNTHETIC
+NL036390,QIL036390,IRON-S1,Moisture or composition outside modeled tolerance,2024-12-06,2024-12-06,2024-12-08,Supplier corrective review and replacement agreement,2024-12-12,6.0,SYNTHETIC
+NL036591,QIL036591,IRON-S3,Moisture or composition outside modeled tolerance,2024-11-27,2024-11-27,2024-11-28,Supplier corrective review and replacement agreement,2024-12-08,11.0,SYNTHETIC
+NL036610,QIL036610,BAG-S3,Seam integrity below assumed tolerance,2024-12-08,2024-12-08,2024-12-12,Supplier corrective review and replacement agreement,2024-12-21,13.0,SYNTHETIC
+NL036621,QIL036621,BAG-S3,Seam integrity below assumed tolerance,2024-12-10,2024-12-10,2024-12-11,Supplier corrective review and replacement agreement,2024-12-16,6.0,SYNTHETIC
+NL036910,QIL036910,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-12-01,2024-12-01,2024-12-02,Supplier corrective review and replacement agreement,2024-12-16,15.0,SYNTHETIC
+NL036960,QIL036960,GYPSUM-S2,Moisture or composition outside modeled tolerance,2024-11-18,2024-11-18,2024-11-22,Supplier corrective review and replacement agreement,2024-12-03,15.0,SYNTHETIC
+NL037291,QIL037291,FUEL-S1,Calorific value below specification,2024-12-12,2024-12-12,2024-12-16,Supplier corrective review and replacement agreement,2024-12-29,17.0,SYNTHETIC
+NL037680,QIL037680,HAUL-S1,Load documentation mismatch,2024-11-25,2024-11-25,2024-11-26,Supplier corrective review and replacement agreement,2024-11-30,5.0,SYNTHETIC
+NL037720,QIL037720,HAUL-S3,Load documentation mismatch,2024-12-04,2024-12-04,2024-12-08,Supplier corrective review and replacement agreement,2024-12-11,7.0,SYNTHETIC
+NL038120,QIL038120,HAUL-S1,Load documentation mismatch,2024-11-22,2024-11-22,2024-11-24,Supplier corrective review and replacement agreement,2024-12-08,16.0,SYNTHETIC
+NL038220,QIL038220,LIME-S1,Moisture or composition outside modeled tolerance,2024-12-23,2024-12-23,2024-12-24,Supplier corrective review and replacement agreement,2024-12-31,8.0,SYNTHETIC
+NL038270,QIL038270,LIME-S1,Moisture or composition outside modeled tolerance,2024-12-08,2024-12-08,2024-12-09,Supplier corrective review and replacement agreement,2024-12-22,14.0,SYNTHETIC
+NL038340,QIL038340,LIME-S1,Moisture or composition outside modeled tolerance,2024-12-28,2024-12-28,2025-01-01,Supplier corrective review and replacement agreement,2025-01-14,17.0,SYNTHETIC
+NL038570,QIL038570,LIME-S1,Moisture or composition outside modeled tolerance,2024-12-09,2024-12-09,2024-12-11,Supplier corrective review and replacement agreement,2024-12-21,12.0,SYNTHETIC
+NL038690,QIL038690,LIME-S1,Moisture or composition outside modeled tolerance,2024-12-05,2024-12-05,2024-12-09,Supplier corrective review and replacement agreement,2024-12-17,12.0,SYNTHETIC
+NL039011,QIL039011,LIME-S1,Moisture or composition outside modeled tolerance,2024-12-10,2024-12-10,2024-12-13,Supplier corrective review and replacement agreement,2024-12-24,14.0,SYNTHETIC
+NL039400,QIL039400,CLAY-S1,Moisture or composition outside modeled tolerance,2025-01-06,2025-01-06,2025-01-07,Supplier corrective review and replacement agreement,2025-01-18,12.0,SYNTHETIC
+NL039640,QIL039640,IRON-S3,Moisture or composition outside modeled tolerance,2024-12-13,2024-12-13,2024-12-15,Supplier corrective review and replacement agreement,2024-12-29,16.0,SYNTHETIC
+NL039900,QIL039900,BAG-S2,Seam integrity below assumed tolerance,2024-12-19,2024-12-19,2024-12-21,Supplier corrective review and replacement agreement,2025-01-01,13.0,SYNTHETIC
+NL040150,QIL040150,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-01-01,2025-01-01,2025-01-03,Supplier corrective review and replacement agreement,2025-01-13,12.0,SYNTHETIC
+NL040420,QIL040420,GYPSUM-S1,Moisture or composition outside modeled tolerance,2024-12-30,2024-12-30,2025-01-01,Supplier corrective review and replacement agreement,2025-01-05,6.0,SYNTHETIC
+NL041290,QIL041290,HAUL-S1,Load documentation mismatch,2024-12-26,2024-12-26,2024-12-30,Supplier corrective review and replacement agreement,2025-01-04,9.0,SYNTHETIC
+NL041301,QIL041301,HAUL-S1,Load documentation mismatch,2025-01-09,2025-01-09,2025-01-11,Supplier corrective review and replacement agreement,2025-01-23,14.0,SYNTHETIC
+NL041870,QIL041870,LIME-S2,Moisture or composition outside modeled tolerance,2025-01-03,2025-01-03,2025-01-05,Supplier corrective review and replacement agreement,2025-01-19,16.0,SYNTHETIC
+NL042000,QIL042000,LIME-S1,Moisture or composition outside modeled tolerance,2025-01-05,2025-01-05,2025-01-09,Supplier corrective review and replacement agreement,2025-01-12,7.0,SYNTHETIC
+NL042220,QIL042220,LIME-S1,Moisture or composition outside modeled tolerance,2025-01-18,2025-01-18,2025-01-19,Supplier corrective review and replacement agreement,2025-01-27,9.0,SYNTHETIC
+NL042630,QIL042630,CLAY-S1,Moisture or composition outside modeled tolerance,2025-01-04,2025-01-04,2025-01-08,Supplier corrective review and replacement agreement,2025-01-14,10.0,SYNTHETIC
+NL042910,QIL042910,CLAY-S1,Moisture or composition outside modeled tolerance,2025-01-31,2025-01-31,2025-02-02,Supplier corrective review and replacement agreement,2025-02-14,14.0,SYNTHETIC
+NL042960,QIL042960,CLAY-S1,Moisture or composition outside modeled tolerance,2025-01-26,2025-01-26,2025-01-27,Supplier corrective review and replacement agreement,2025-02-05,10.0,SYNTHETIC
+NL043410,QIL043410,BAG-S2,Seam integrity below assumed tolerance,2025-01-24,2025-01-24,2025-01-26,Supplier corrective review and replacement agreement,2025-02-02,9.0,SYNTHETIC
+NL043751,QIL043751,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-01-16,2025-01-16,2025-01-17,Supplier corrective review and replacement agreement,2025-01-23,7.0,SYNTHETIC
+NL043890,QIL043890,GYPSUM-S2,Moisture or composition outside modeled tolerance,2025-01-20,2025-01-20,2025-01-21,Supplier corrective review and replacement agreement,2025-01-30,10.0,SYNTHETIC
+NL043980,QIL043980,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-01-25,2025-01-25,2025-01-27,Supplier corrective review and replacement agreement,2025-02-08,14.0,SYNTHETIC
+NL044170,QIL044170,FUEL-S1,Calorific value below specification,2025-02-18,2025-02-18,2025-02-20,Supplier corrective review and replacement agreement,2025-03-06,16.0,SYNTHETIC
+NL044280,QIL044280,FUEL-S1,Calorific value below specification,2025-02-19,2025-02-19,2025-02-22,Supplier corrective review and replacement agreement,2025-03-05,14.0,SYNTHETIC
+NL044380,QIL044380,FUEL-S1,Calorific value below specification,2025-01-31,2025-01-31,2025-02-02,Supplier corrective review and replacement agreement,2025-02-13,13.0,SYNTHETIC
+NL044411,QIL044411,FUEL-S1,Calorific value below specification,2025-02-11,2025-02-11,2025-02-13,Supplier corrective review and replacement agreement,2025-02-19,8.0,SYNTHETIC
+NL044611,QIL044611,HAUL-S1,Load documentation mismatch,2025-02-07,2025-02-07,2025-02-10,Supplier corrective review and replacement agreement,2025-02-14,7.0,SYNTHETIC
+NL044680,QIL044680,HAUL-S1,Load documentation mismatch,2025-01-25,2025-01-25,2025-01-28,Supplier corrective review and replacement agreement,2025-02-10,16.0,SYNTHETIC
+NL044841,QIL044841,HAUL-S1,Load documentation mismatch,2025-01-11,2025-01-11,2025-01-15,Supplier corrective review and replacement agreement,2025-01-29,18.0,SYNTHETIC
+NL044860,QIL044860,HAUL-S1,Load documentation mismatch,2025-01-20,2025-01-20,2025-01-24,Supplier corrective review and replacement agreement,2025-02-01,12.0,SYNTHETIC
+NL045010,QIL045010,HAUL-S1,Load documentation mismatch,2025-01-13,2025-01-13,2025-01-16,Supplier corrective review and replacement agreement,2025-01-24,11.0,SYNTHETIC
+NL045090,QIL045090,LIME-S1,Moisture or composition outside modeled tolerance,2025-02-12,2025-02-12,2025-02-16,Supplier corrective review and replacement agreement,2025-02-22,10.0,SYNTHETIC
+NL046011,QIL046011,IRON-S1,Moisture or composition outside modeled tolerance,2025-03-12,2025-03-12,2025-03-15,Supplier corrective review and replacement agreement,2025-03-18,6.0,SYNTHETIC
+NL046270,QIL046270,BAG-S1,Seam integrity below assumed tolerance,2025-02-19,2025-02-19,2025-02-20,Supplier corrective review and replacement agreement,2025-02-25,6.0,SYNTHETIC
+NL046420,QIL046420,BAG-S1,Seam integrity below assumed tolerance,2025-03-05,2025-03-05,2025-03-06,Supplier corrective review and replacement agreement,2025-03-20,15.0,SYNTHETIC
+NL046820,QIL046820,FUEL-S1,Calorific value below specification,2025-02-23,2025-02-23,2025-02-26,Supplier corrective review and replacement agreement,2025-03-12,17.0,SYNTHETIC
+NL046850,QIL046850,FUEL-S1,Calorific value below specification,2025-03-06,2025-03-06,2025-03-07,Supplier corrective review and replacement agreement,2025-03-20,14.0,SYNTHETIC
+NL047100,QIL047100,FUEL-S1,Calorific value below specification,2025-03-13,2025-03-13,2025-03-16,Supplier corrective review and replacement agreement,2025-03-25,12.0,SYNTHETIC
+NL047390,QIL047390,HAUL-S1,Load documentation mismatch,2025-02-20,2025-02-20,2025-02-21,Supplier corrective review and replacement agreement,2025-03-03,11.0,SYNTHETIC
+NL047441,QIL047441,HAUL-S1,Load documentation mismatch,2025-02-23,2025-02-23,2025-02-26,Supplier corrective review and replacement agreement,2025-03-09,14.0,SYNTHETIC
+NL047720,QIL047720,LIME-S1,Moisture or composition outside modeled tolerance,2025-04-04,2025-04-04,2025-04-07,Supplier corrective review and replacement agreement,2025-04-16,12.0,SYNTHETIC
+NL048390,QIL048390,LIME-S3,Moisture or composition outside modeled tolerance,2025-03-08,2025-03-08,2025-03-10,Supplier corrective review and replacement agreement,2025-03-17,9.0,SYNTHETIC
+NL048530,QIL048530,CLAY-S1,Moisture or composition outside modeled tolerance,2025-03-20,2025-03-20,2025-03-24,Supplier corrective review and replacement agreement,2025-03-31,11.0,SYNTHETIC
+NL048740,QIL048740,CLAY-S1,Moisture or composition outside modeled tolerance,2025-03-11,2025-03-11,2025-03-13,Supplier corrective review and replacement agreement,2025-03-23,12.0,SYNTHETIC
+NL048790,QIL048790,CLAY-S3,Moisture or composition outside modeled tolerance,2025-03-18,2025-03-18,2025-03-19,Supplier corrective review and replacement agreement,2025-03-28,10.0,SYNTHETIC
+NL049300,QIL049300,BAG-S1,Seam integrity below assumed tolerance,2025-03-26,2025-03-26,2025-03-28,Supplier corrective review and replacement agreement,2025-04-11,16.0,SYNTHETIC
+NL049490,QIL049490,GYPSUM-S3,Moisture or composition outside modeled tolerance,2025-03-19,2025-03-19,2025-03-21,Supplier corrective review and replacement agreement,2025-03-27,8.0,SYNTHETIC
+NL050110,QIL050110,FUEL-S2,Calorific value below specification,2025-04-08,2025-04-08,2025-04-10,Supplier corrective review and replacement agreement,2025-04-13,5.0,SYNTHETIC
+NL050140,QIL050140,FUEL-S1,Calorific value below specification,2025-04-01,2025-04-01,2025-04-02,Supplier corrective review and replacement agreement,2025-04-14,13.0,SYNTHETIC
+NL050311,QIL050311,FILTER-S1,Dimensions outside tolerance,2025-04-27,2025-04-27,2025-04-30,Supplier corrective review and replacement agreement,2025-05-12,15.0,SYNTHETIC
+NL050591,QIL050591,HAUL-S1,Load documentation mismatch,2025-04-06,2025-04-06,2025-04-08,Supplier corrective review and replacement agreement,2025-04-15,9.0,SYNTHETIC
+NL050620,QIL050620,HAUL-S1,Load documentation mismatch,2025-04-03,2025-04-03,2025-04-05,Supplier corrective review and replacement agreement,2025-04-15,12.0,SYNTHETIC
+NL050801,QIL050801,HAUL-S1,Load documentation mismatch,2025-03-31,2025-03-31,2025-04-01,Supplier corrective review and replacement agreement,2025-04-12,12.0,SYNTHETIC
+NL050810,QIL050810,HAUL-S1,Load documentation mismatch,2025-03-27,2025-03-27,2025-03-31,Supplier corrective review and replacement agreement,2025-04-04,8.0,SYNTHETIC
+NL050930,QIL050930,LIME-S1,Moisture or composition outside modeled tolerance,2025-04-30,2025-04-30,2025-05-01,Supplier corrective review and replacement agreement,2025-05-07,7.0,SYNTHETIC
+NL050970,QIL050970,LIME-S1,Moisture or composition outside modeled tolerance,2025-04-25,2025-04-25,2025-04-28,Supplier corrective review and replacement agreement,2025-05-07,12.0,SYNTHETIC
+NL051420,QIL051420,LIME-S1,Moisture or composition outside modeled tolerance,2025-04-18,2025-04-18,2025-04-20,Supplier corrective review and replacement agreement,2025-04-28,10.0,SYNTHETIC
+NL051431,QIL051431,LIME-S1,Moisture or composition outside modeled tolerance,2025-04-21,2025-04-21,2025-04-25,Supplier corrective review and replacement agreement,2025-05-02,11.0,SYNTHETIC
+NL051451,QIL051451,LIME-S1,Moisture or composition outside modeled tolerance,2025-04-14,2025-04-14,2025-04-16,Supplier corrective review and replacement agreement,2025-04-30,16.0,SYNTHETIC
+NL051620,QIL051620,CLAY-S1,Moisture or composition outside modeled tolerance,2025-04-27,2025-04-27,2025-04-30,Supplier corrective review and replacement agreement,2025-05-05,8.0,SYNTHETIC
+NL052100,QIL052100,BAG-S1,Seam integrity below assumed tolerance,2025-04-27,2025-04-27,2025-04-30,Supplier corrective review and replacement agreement,2025-05-09,12.0,SYNTHETIC
+NL052680,QIL052680,FUEL-S1,Calorific value below specification,2025-05-11,2025-05-11,2025-05-12,Supplier corrective review and replacement agreement,2025-05-15,4.0,SYNTHETIC
+NL052720,QIL052720,FUEL-S1,Calorific value below specification,2025-05-04,2025-05-04,2025-05-05,Supplier corrective review and replacement agreement,2025-05-11,7.0,SYNTHETIC
+NL052801,QIL052801,FUEL-S1,Calorific value below specification,2025-04-24,2025-04-24,2025-04-27,Supplier corrective review and replacement agreement,2025-05-08,14.0,SYNTHETIC
+NL052820,QIL052820,FUEL-S1,Calorific value below specification,2025-05-02,2025-05-02,2025-05-06,Supplier corrective review and replacement agreement,2025-05-17,15.0,SYNTHETIC
+NL052910,QIL052910,FUEL-S2,Calorific value below specification,2025-04-29,2025-04-29,2025-05-01,Supplier corrective review and replacement agreement,2025-05-05,6.0,SYNTHETIC
+NL053420,QIL053420,HAUL-S1,Load documentation mismatch,2025-04-30,2025-04-30,2025-05-04,Supplier corrective review and replacement agreement,2025-05-12,12.0,SYNTHETIC
+NL053490,QIL053490,LIME-S1,Moisture or composition outside modeled tolerance,2025-05-06,2025-05-06,2025-05-08,Supplier corrective review and replacement agreement,2025-05-20,14.0,SYNTHETIC
+NL053550,QIL053550,LIME-S1,Moisture or composition outside modeled tolerance,2025-05-28,2025-05-28,2025-05-31,Supplier corrective review and replacement agreement,2025-06-04,7.0,SYNTHETIC
+NL054260,QIL054260,CLAY-S2,Moisture or composition outside modeled tolerance,2025-05-18,2025-05-18,2025-05-19,Supplier corrective review and replacement agreement,2025-05-25,7.0,SYNTHETIC
+NL054300,QIL054300,IRON-S2,Moisture or composition outside modeled tolerance,2025-06-02,2025-06-02,2025-06-05,Supplier corrective review and replacement agreement,2025-06-18,16.0,SYNTHETIC
+NL054401,QIL054401,BAG-S1,Seam integrity below assumed tolerance,2025-06-06,2025-06-06,2025-06-10,Supplier corrective review and replacement agreement,2025-06-24,18.0,SYNTHETIC
+NL054431,QIL054431,BAG-S1,Seam integrity below assumed tolerance,2025-06-08,2025-06-08,2025-06-10,Supplier corrective review and replacement agreement,2025-06-21,13.0,SYNTHETIC
+NL054860,QIL054860,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-05-20,2025-05-20,2025-05-23,Supplier corrective review and replacement agreement,2025-05-27,7.0,SYNTHETIC
+NL054940,QIL054940,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-05-31,2025-05-31,2025-06-01,Supplier corrective review and replacement agreement,2025-06-07,7.0,SYNTHETIC
+NL055761,QIL055761,HAUL-S1,Load documentation mismatch,2025-05-28,2025-05-28,2025-05-29,Supplier corrective review and replacement agreement,2025-06-03,6.0,SYNTHETIC
+NL055890,QIL055890,HAUL-S1,Load documentation mismatch,2025-05-04,2025-05-04,2025-05-08,Supplier corrective review and replacement agreement,2025-05-18,14.0,SYNTHETIC
+NL055960,QIL055960,HAUL-S1,Load documentation mismatch,2025-05-16,2025-05-16,2025-05-17,Supplier corrective review and replacement agreement,2025-05-24,8.0,SYNTHETIC
+NL055970,QIL055970,HAUL-S1,Load documentation mismatch,2025-05-27,2025-05-27,2025-05-28,Supplier corrective review and replacement agreement,2025-06-04,8.0,SYNTHETIC
+NL055980,QIL055980,HAUL-S1,Load documentation mismatch,2025-05-10,2025-05-10,2025-05-11,Supplier corrective review and replacement agreement,2025-05-18,8.0,SYNTHETIC
+NL056020,QIL056020,HAUL-S2,Load documentation mismatch,2025-05-23,2025-05-23,2025-05-27,Supplier corrective review and replacement agreement,2025-06-10,18.0,SYNTHETIC
+NL056030,QIL056030,HAUL-S1,Load documentation mismatch,2025-05-09,2025-05-09,2025-05-12,Supplier corrective review and replacement agreement,2025-05-25,16.0,SYNTHETIC
+NL056110,QIL056110,HAUL-S1,Load documentation mismatch,2025-05-12,2025-05-12,2025-05-13,Supplier corrective review and replacement agreement,2025-05-25,13.0,SYNTHETIC
+NL056291,QIL056291,LIME-S2,Moisture or composition outside modeled tolerance,2025-06-28,2025-06-28,2025-06-30,Supplier corrective review and replacement agreement,2025-07-11,13.0,SYNTHETIC
+NL056420,QIL056420,LIME-S3,Moisture or composition outside modeled tolerance,2025-06-28,2025-06-28,2025-07-02,Supplier corrective review and replacement agreement,2025-07-12,14.0,SYNTHETIC
+NL056670,QIL056670,LIME-S1,Moisture or composition outside modeled tolerance,2025-06-14,2025-06-14,2025-06-16,Supplier corrective review and replacement agreement,2025-06-25,11.0,SYNTHETIC
+NL056730,QIL056730,LIME-S3,Moisture or composition outside modeled tolerance,2025-07-01,2025-07-01,2025-07-05,Supplier corrective review and replacement agreement,2025-07-15,14.0,SYNTHETIC
+NL056921,QIL056921,LIME-S3,Moisture or composition outside modeled tolerance,2025-07-03,2025-07-03,2025-07-04,Supplier corrective review and replacement agreement,2025-07-09,6.0,SYNTHETIC
+NL057231,QIL057231,IRON-S2,Moisture or composition outside modeled tolerance,2025-07-02,2025-07-02,2025-07-03,Supplier corrective review and replacement agreement,2025-07-17,15.0,SYNTHETIC
+NL057421,QIL057421,BAG-S1,Seam integrity below assumed tolerance,2025-06-15,2025-06-15,2025-06-19,Supplier corrective review and replacement agreement,2025-06-27,12.0,SYNTHETIC
+NL057660,QIL057660,BAG-S1,Seam integrity below assumed tolerance,2025-06-23,2025-06-23,2025-06-27,Supplier corrective review and replacement agreement,2025-07-04,11.0,SYNTHETIC
+NL057730,QIL057730,GYPSUM-S2,Moisture or composition outside modeled tolerance,2025-06-29,2025-06-29,2025-06-30,Supplier corrective review and replacement agreement,2025-07-04,5.0,SYNTHETIC
+NL058150,QIL058150,FUEL-S1,Calorific value below specification,2025-07-18,2025-07-18,2025-07-22,Supplier corrective review and replacement agreement,2025-07-28,10.0,SYNTHETIC
+NL058200,QIL058200,FUEL-S1,Calorific value below specification,2025-07-01,2025-07-01,2025-07-03,Supplier corrective review and replacement agreement,2025-07-10,9.0,SYNTHETIC
+NL058460,QIL058460,FUEL-S1,Calorific value below specification,2025-07-17,2025-07-17,2025-07-21,Supplier corrective review and replacement agreement,2025-07-29,12.0,SYNTHETIC
+NL058561,QIL058561,HAUL-S1,Load documentation mismatch,2025-06-27,2025-06-27,2025-06-30,Supplier corrective review and replacement agreement,2025-07-06,9.0,SYNTHETIC
+NL058700,QIL058700,HAUL-S2,Load documentation mismatch,2025-06-10,2025-06-10,2025-06-12,Supplier corrective review and replacement agreement,2025-06-22,12.0,SYNTHETIC
+NL058730,QIL058730,HAUL-S3,Load documentation mismatch,2025-06-19,2025-06-19,2025-06-21,Supplier corrective review and replacement agreement,2025-06-30,11.0,SYNTHETIC
+NL058860,QIL058860,HAUL-S2,Load documentation mismatch,2025-06-20,2025-06-20,2025-06-21,Supplier corrective review and replacement agreement,2025-06-27,7.0,SYNTHETIC
+NL058930,QIL058930,HAUL-S1,Load documentation mismatch,2025-06-17,2025-06-17,2025-06-19,Supplier corrective review and replacement agreement,2025-06-26,9.0,SYNTHETIC
+NL059411,QIL059411,LIME-S1,Moisture or composition outside modeled tolerance,2025-07-20,2025-07-20,2025-07-21,Supplier corrective review and replacement agreement,2025-07-29,9.0,SYNTHETIC
+NL059560,QIL059560,CLAY-S1,Moisture or composition outside modeled tolerance,2025-07-25,2025-07-25,2025-07-29,Supplier corrective review and replacement agreement,2025-08-05,11.0,SYNTHETIC
+NL060070,QIL060070,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-08-04,2025-08-04,2025-08-07,Supplier corrective review and replacement agreement,2025-08-20,16.0,SYNTHETIC
+NL060110,QIL060110,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-07-12,2025-07-12,2025-07-14,Supplier corrective review and replacement agreement,2025-07-23,11.0,SYNTHETIC
+NL060350,QIL060350,FUEL-S1,Calorific value below specification,2025-08-13,2025-08-13,2025-08-16,Supplier corrective review and replacement agreement,2025-08-30,17.0,SYNTHETIC
+NL060780,QIL060780,HAUL-S1,Load documentation mismatch,2025-08-01,2025-08-01,2025-08-04,Supplier corrective review and replacement agreement,2025-08-07,6.0,SYNTHETIC
+NL060880,QIL060880,HAUL-S1,Load documentation mismatch,2025-07-14,2025-07-14,2025-07-16,Supplier corrective review and replacement agreement,2025-07-26,12.0,SYNTHETIC
+NL060980,QIL060980,HAUL-S1,Load documentation mismatch,2025-07-04,2025-07-04,2025-07-08,Supplier corrective review and replacement agreement,2025-07-13,9.0,SYNTHETIC
+NL061080,QIL061080,HAUL-S1,Load documentation mismatch,2025-07-10,2025-07-10,2025-07-13,Supplier corrective review and replacement agreement,2025-07-17,7.0,SYNTHETIC
+NL061120,QIL061120,HAUL-S2,Load documentation mismatch,2025-07-15,2025-07-15,2025-07-16,Supplier corrective review and replacement agreement,2025-07-19,4.0,SYNTHETIC
+NL061180,QIL061180,LIME-S1,Moisture or composition outside modeled tolerance,2025-08-09,2025-08-09,2025-08-12,Supplier corrective review and replacement agreement,2025-08-16,7.0,SYNTHETIC
+NL061610,QIL061610,LIME-S1,Moisture or composition outside modeled tolerance,2025-08-26,2025-08-26,2025-08-29,Supplier corrective review and replacement agreement,2025-09-04,9.0,SYNTHETIC
+NL061730,QIL061730,CLAY-S1,Moisture or composition outside modeled tolerance,2025-08-18,2025-08-18,2025-08-19,Supplier corrective review and replacement agreement,2025-08-30,12.0,SYNTHETIC
+NL061810,QIL061810,CLAY-S2,Moisture or composition outside modeled tolerance,2025-08-19,2025-08-19,2025-08-22,Supplier corrective review and replacement agreement,2025-08-29,10.0,SYNTHETIC
+NL061940,QIL061940,CLAY-S1,Moisture or composition outside modeled tolerance,2025-08-18,2025-08-18,2025-08-20,Supplier corrective review and replacement agreement,2025-08-24,6.0,SYNTHETIC
+NL061980,QIL061980,IRON-S1,Moisture or composition outside modeled tolerance,2025-08-31,2025-08-31,2025-09-02,Supplier corrective review and replacement agreement,2025-09-11,11.0,SYNTHETIC
+NL061990,QIL061990,IRON-S1,Moisture or composition outside modeled tolerance,2025-08-20,2025-08-20,2025-08-21,Supplier corrective review and replacement agreement,2025-08-29,9.0,SYNTHETIC
+NL062360,QIL062360,BAG-S1,Seam integrity below assumed tolerance,2025-08-30,2025-08-30,2025-09-03,Supplier corrective review and replacement agreement,2025-09-09,10.0,SYNTHETIC
+NL062580,QIL062580,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-09-04,2025-09-04,2025-09-08,Supplier corrective review and replacement agreement,2025-09-13,9.0,SYNTHETIC
+NL062650,QIL062650,GYPSUM-S2,Moisture or composition outside modeled tolerance,2025-09-04,2025-09-04,2025-09-07,Supplier corrective review and replacement agreement,2025-09-15,11.0,SYNTHETIC
+NL063160,QIL063160,HAUL-S1,Load documentation mismatch,2025-08-11,2025-08-11,2025-08-12,Supplier corrective review and replacement agreement,2025-08-26,15.0,SYNTHETIC
+NL063490,QIL063490,HAUL-S1,Load documentation mismatch,2025-08-13,2025-08-13,2025-08-15,Supplier corrective review and replacement agreement,2025-08-20,7.0,SYNTHETIC
+NL063880,QIL063880,LIME-S1,Moisture or composition outside modeled tolerance,2025-09-17,2025-09-17,2025-09-19,Supplier corrective review and replacement agreement,2025-09-28,11.0,SYNTHETIC
+NL064221,QIL064221,CLAY-S1,Moisture or composition outside modeled tolerance,2025-09-22,2025-09-22,2025-09-26,Supplier corrective review and replacement agreement,2025-10-10,18.0,SYNTHETIC
+NL064380,QIL064380,CLAY-S2,Moisture or composition outside modeled tolerance,2025-10-03,2025-10-03,2025-10-06,Supplier corrective review and replacement agreement,2025-10-16,13.0,SYNTHETIC
+NL064470,QIL064470,IRON-S1,Moisture or composition outside modeled tolerance,2025-10-02,2025-10-02,2025-10-06,Supplier corrective review and replacement agreement,2025-10-14,12.0,SYNTHETIC
+NL064500,QIL064500,IRON-S1,Moisture or composition outside modeled tolerance,2025-10-09,2025-10-09,2025-10-12,Supplier corrective review and replacement agreement,2025-10-20,11.0,SYNTHETIC
+NL064780,QIL064780,BAG-S1,Seam integrity below assumed tolerance,2025-09-23,2025-09-23,2025-09-27,Supplier corrective review and replacement agreement,2025-10-06,13.0,SYNTHETIC
+NL064850,QIL064850,BAG-S1,Seam integrity below assumed tolerance,2025-10-07,2025-10-07,2025-10-10,Supplier corrective review and replacement agreement,2025-10-19,12.0,SYNTHETIC
+NL064990,QIL064990,GYPSUM-S2,Moisture or composition outside modeled tolerance,2025-09-27,2025-09-27,2025-10-01,Supplier corrective review and replacement agreement,2025-10-07,10.0,SYNTHETIC
+NL065091,QIL065091,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-09-20,2025-09-20,2025-09-24,Supplier corrective review and replacement agreement,2025-10-08,18.0,SYNTHETIC
+NL065100,QIL065100,GYPSUM-S2,Moisture or composition outside modeled tolerance,2025-09-23,2025-09-23,2025-09-26,Supplier corrective review and replacement agreement,2025-10-09,16.0,SYNTHETIC
+NL065371,QIL065371,FUEL-S1,Calorific value below specification,2025-10-06,2025-10-06,2025-10-07,Supplier corrective review and replacement agreement,2025-10-17,11.0,SYNTHETIC
+NL065470,QIL065470,FUEL-S1,Calorific value below specification,2025-10-13,2025-10-13,2025-10-17,Supplier corrective review and replacement agreement,2025-10-22,9.0,SYNTHETIC
+NL065500,QIL065500,FUEL-S2,Calorific value below specification,2025-10-14,2025-10-14,2025-10-18,Supplier corrective review and replacement agreement,2025-10-31,17.0,SYNTHETIC
+NL065651,QIL065651,HAUL-S1,Load documentation mismatch,2025-09-15,2025-09-15,2025-09-18,Supplier corrective review and replacement agreement,2025-09-30,15.0,SYNTHETIC
+NL065950,QIL065950,HAUL-S3,Load documentation mismatch,2025-09-13,2025-09-13,2025-09-15,Supplier corrective review and replacement agreement,2025-09-25,12.0,SYNTHETIC
+NL066050,QIL066050,HAUL-S1,Load documentation mismatch,2025-09-20,2025-09-20,2025-09-21,Supplier corrective review and replacement agreement,2025-09-27,7.0,SYNTHETIC
+NL066080,QIL066080,LIME-S1,Moisture or composition outside modeled tolerance,2025-10-30,2025-10-30,2025-11-03,Supplier corrective review and replacement agreement,2025-11-10,11.0,SYNTHETIC
+NL066261,QIL066261,LIME-S1,Moisture or composition outside modeled tolerance,2025-10-13,2025-10-13,2025-10-14,Supplier corrective review and replacement agreement,2025-10-23,10.0,SYNTHETIC
+NL066450,QIL066450,LIME-S2,Moisture or composition outside modeled tolerance,2025-10-29,2025-10-29,2025-11-01,Supplier corrective review and replacement agreement,2025-11-08,10.0,SYNTHETIC
+NL066530,QIL066530,LIME-S1,Moisture or composition outside modeled tolerance,2025-10-09,2025-10-09,2025-10-11,Supplier corrective review and replacement agreement,2025-10-20,11.0,SYNTHETIC
+NL066761,QIL066761,LIME-S1,Moisture or composition outside modeled tolerance,2025-10-18,2025-10-18,2025-10-20,Supplier corrective review and replacement agreement,2025-10-31,13.0,SYNTHETIC
+NL066840,QIL066840,LIME-S1,Moisture or composition outside modeled tolerance,2025-10-13,2025-10-13,2025-10-16,Supplier corrective review and replacement agreement,2025-10-24,11.0,SYNTHETIC
+NL066861,QIL066861,LIME-S1,Moisture or composition outside modeled tolerance,2025-10-18,2025-10-18,2025-10-22,Supplier corrective review and replacement agreement,2025-11-01,14.0,SYNTHETIC
+NL067060,QIL067060,CLAY-S1,Moisture or composition outside modeled tolerance,2025-10-25,2025-10-25,2025-10-27,Supplier corrective review and replacement agreement,2025-11-05,11.0,SYNTHETIC
+NL067190,QIL067190,CLAY-S2,Moisture or composition outside modeled tolerance,2025-10-13,2025-10-13,2025-10-15,Supplier corrective review and replacement agreement,2025-10-24,11.0,SYNTHETIC
+NL067260,QIL067260,IRON-S1,Moisture or composition outside modeled tolerance,2025-10-18,2025-10-18,2025-10-21,Supplier corrective review and replacement agreement,2025-10-24,6.0,SYNTHETIC
+NL067731,QIL067731,BAG-S1,Seam integrity below assumed tolerance,2025-10-22,2025-10-22,2025-10-23,Supplier corrective review and replacement agreement,2025-10-29,7.0,SYNTHETIC
+NL068250,QIL068250,FUEL-S1,Calorific value below specification,2025-10-28,2025-10-28,2025-11-01,Supplier corrective review and replacement agreement,2025-11-04,7.0,SYNTHETIC
+NL068640,QIL068640,FUEL-S2,Calorific value below specification,2025-10-22,2025-10-22,2025-10-25,Supplier corrective review and replacement agreement,2025-10-28,6.0,SYNTHETIC
+NL068880,QIL068880,HAUL-S1,Load documentation mismatch,2025-10-27,2025-10-27,2025-10-30,Supplier corrective review and replacement agreement,2025-11-08,12.0,SYNTHETIC
+NL068900,QIL068900,HAUL-S1,Load documentation mismatch,2025-10-19,2025-10-19,2025-10-23,Supplier corrective review and replacement agreement,2025-11-03,15.0,SYNTHETIC
+NL069000,QIL069000,HAUL-S3,Load documentation mismatch,2025-11-01,2025-11-01,2025-11-03,Supplier corrective review and replacement agreement,2025-11-08,7.0,SYNTHETIC
+NL069201,QIL069201,LIME-S1,Moisture or composition outside modeled tolerance,2025-11-23,2025-11-23,2025-11-24,Supplier corrective review and replacement agreement,2025-11-28,5.0,SYNTHETIC
+NL069630,QIL069630,LIME-S2,Moisture or composition outside modeled tolerance,2025-11-05,2025-11-05,2025-11-09,Supplier corrective review and replacement agreement,2025-11-19,14.0,SYNTHETIC
+NL070010,QIL070010,CLAY-S1,Moisture or composition outside modeled tolerance,2025-11-04,2025-11-04,2025-11-07,Supplier corrective review and replacement agreement,2025-11-10,6.0,SYNTHETIC
+NL070150,QIL070150,IRON-S2,Moisture or composition outside modeled tolerance,2025-11-29,2025-11-29,2025-12-02,Supplier corrective review and replacement agreement,2025-12-05,6.0,SYNTHETIC
+NL070700,QIL070700,BAG-S1,Seam integrity below assumed tolerance,2025-11-22,2025-11-22,2025-11-26,Supplier corrective review and replacement agreement,2025-12-03,11.0,SYNTHETIC
+NL070750,QIL070750,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-12-03,2025-12-03,2025-12-06,Supplier corrective review and replacement agreement,2025-12-11,8.0,SYNTHETIC
+NL070751,QIL070751,GYPSUM-S1,Moisture or composition outside modeled tolerance,2025-12-06,2025-12-06,2025-12-10,Supplier corrective review and replacement agreement,2025-12-14,8.0,SYNTHETIC
+NL071250,QIL071250,FUEL-S1,Calorific value below specification,2025-12-13,2025-12-13,2025-12-14,Supplier corrective review and replacement agreement,2025-12-19,6.0,SYNTHETIC
+NL071330,QIL071330,FUEL-S1,Calorific value below specification,2025-12-11,2025-12-11,2025-12-15,Supplier corrective review and replacement agreement,2025-12-27,16.0,SYNTHETIC
+NL071530,QIL071530,FUEL-S1,Calorific value below specification,2025-11-26,2025-11-26,2025-11-30,Supplier corrective review and replacement agreement,2025-12-08,12.0,SYNTHETIC
+NL071950,QIL071950,HAUL-S1,Load documentation mismatch,2025-11-25,2025-11-25,2025-11-26,Supplier corrective review and replacement agreement,2025-12-09,14.0,SYNTHETIC
+NL072100,QIL072100,HAUL-S1,Load documentation mismatch,2025-11-09,2025-11-09,2025-11-12,Supplier corrective review and replacement agreement,2025-11-18,9.0,SYNTHETIC
+NL072560,QIL072560,LIME-S1,Moisture or composition outside modeled tolerance,2025-12-26,2025-12-26,2025-12-27,Supplier corrective review and replacement agreement,2026-01-05,10.0,SYNTHETIC
+NL073081,QIL073081,CLAY-S1,Moisture or composition outside modeled tolerance,2025-12-21,2025-12-21,2025-12-23,Supplier corrective review and replacement agreement,2026-01-06,16.0,SYNTHETIC
+NL073370,QIL073370,IRON-S2,Moisture or composition outside modeled tolerance,2026-01-04,2026-01-04,2026-01-08,Supplier corrective review and replacement agreement,2026-01-20,16.0,SYNTHETIC
+NL073770,QIL073770,BAG-S1,Seam integrity below assumed tolerance,2025-12-20,2025-12-20,2025-12-21,Supplier corrective review and replacement agreement,2025-12-30,10.0,SYNTHETIC
+NL073810,QIL073810,BAG-S2,Seam integrity below assumed tolerance,2025-12-27,2025-12-27,2025-12-28,Supplier corrective review and replacement agreement,2026-01-05,9.0,SYNTHETIC
+NL074090,QIL074090,GYPSUM-S3,Moisture or composition outside modeled tolerance,2026-01-02,2026-01-02,2026-01-06,Supplier corrective review and replacement agreement,2026-01-19,17.0,SYNTHETIC
+NL074260,QIL074260,FUEL-S1,Calorific value below specification,2026-01-01,2026-01-01,2026-01-04,Supplier corrective review and replacement agreement,2026-01-17,16.0,SYNTHETIC
+NL074581,QIL074581,FUEL-S1,Calorific value below specification,2025-12-28,2025-12-28,2025-12-31,Supplier corrective review and replacement agreement,2026-01-10,13.0,SYNTHETIC
+NL074800,QIL074800,HAUL-S1,Load documentation mismatch,2026-01-02,2026-01-02,2026-01-05,Supplier corrective review and replacement agreement,2026-01-17,15.0,SYNTHETIC
+NL074860,QIL074860,HAUL-S1,Load documentation mismatch,2026-01-02,2026-01-02,2026-01-06,Supplier corrective review and replacement agreement,2026-01-11,9.0,SYNTHETIC
+NL075340,QIL075340,LIME-S1,Moisture or composition outside modeled tolerance,2026-01-06,2026-01-06,2026-01-08,Supplier corrective review and replacement agreement,2026-01-18,12.0,SYNTHETIC
+NL075490,QIL075490,LIME-S1,Moisture or composition outside modeled tolerance,2026-01-24,2026-01-24,2026-01-28,Supplier corrective review and replacement agreement,2026-02-04,11.0,SYNTHETIC
+NL075710,QIL075710,LIME-S1,Moisture or composition outside modeled tolerance,2026-01-31,2026-01-31,2026-02-04,Supplier corrective review and replacement agreement,2026-02-18,18.0,SYNTHETIC
+NL076260,QIL076260,CLAY-S1,Moisture or composition outside modeled tolerance,2026-02-02,2026-02-02,2026-02-03,Supplier corrective review and replacement agreement,2026-02-13,11.0,SYNTHETIC
+NL076600,QIL076600,IRON-S1,Moisture or composition outside modeled tolerance,2026-01-18,2026-01-18,2026-01-20,Supplier corrective review and replacement agreement,2026-01-30,12.0,SYNTHETIC
+NL076800,QIL076800,BAG-S1,Seam integrity below assumed tolerance,2026-01-20,2026-01-20,2026-01-24,Supplier corrective review and replacement agreement,2026-02-05,16.0,SYNTHETIC
+NL077090,QIL077090,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-01-12,2026-01-12,2026-01-13,Supplier corrective review and replacement agreement,2026-01-18,6.0,SYNTHETIC
+NL077251,QIL077251,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-01-19,2026-01-19,2026-01-20,Supplier corrective review and replacement agreement,2026-01-29,10.0,SYNTHETIC
+NL077960,QIL077960,HAUL-S1,Load documentation mismatch,2026-02-01,2026-02-01,2026-02-04,Supplier corrective review and replacement agreement,2026-02-12,11.0,SYNTHETIC
+NL078350,QIL078350,HAUL-S1,Load documentation mismatch,2026-01-11,2026-01-11,2026-01-13,Supplier corrective review and replacement agreement,2026-01-18,7.0,SYNTHETIC
+NL078630,QIL078630,LIME-S1,Moisture or composition outside modeled tolerance,2026-02-19,2026-02-19,2026-02-23,Supplier corrective review and replacement agreement,2026-02-27,8.0,SYNTHETIC
+NL078690,QIL078690,LIME-S1,Moisture or composition outside modeled tolerance,2026-02-23,2026-02-23,2026-02-26,Supplier corrective review and replacement agreement,2026-03-11,16.0,SYNTHETIC
+NL078941,QIL078941,LIME-S1,Moisture or composition outside modeled tolerance,2026-03-10,2026-03-10,2026-03-12,Supplier corrective review and replacement agreement,2026-03-20,10.0,SYNTHETIC
+NL078980,QIL078980,LIME-S1,Moisture or composition outside modeled tolerance,2026-03-05,2026-03-05,2026-03-06,Supplier corrective review and replacement agreement,2026-03-11,6.0,SYNTHETIC
+NL079040,QIL079040,LIME-S1,Moisture or composition outside modeled tolerance,2026-02-07,2026-02-07,2026-02-10,Supplier corrective review and replacement agreement,2026-02-17,10.0,SYNTHETIC
+NL079400,QIL079400,CLAY-S2,Moisture or composition outside modeled tolerance,2026-02-26,2026-02-26,2026-03-01,Supplier corrective review and replacement agreement,2026-03-11,13.0,SYNTHETIC
+NL079960,QIL079960,BAG-S2,Seam integrity below assumed tolerance,2026-02-22,2026-02-22,2026-02-26,Supplier corrective review and replacement agreement,2026-03-09,15.0,SYNTHETIC
+NL079970,QIL079970,BAG-S2,Seam integrity below assumed tolerance,2026-02-11,2026-02-11,2026-02-12,Supplier corrective review and replacement agreement,2026-02-15,4.0,SYNTHETIC
+NL080190,QIL080190,GYPSUM-S3,Moisture or composition outside modeled tolerance,2026-02-16,2026-02-16,2026-02-19,Supplier corrective review and replacement agreement,2026-02-24,8.0,SYNTHETIC
+NL080210,QIL080210,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-02-20,2026-02-20,2026-02-22,Supplier corrective review and replacement agreement,2026-03-05,13.0,SYNTHETIC
+NL080260,QIL080260,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-02-18,2026-02-18,2026-02-19,Supplier corrective review and replacement agreement,2026-03-05,15.0,SYNTHETIC
+NL080290,QIL080290,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-02-09,2026-02-09,2026-02-13,Supplier corrective review and replacement agreement,2026-02-21,12.0,SYNTHETIC
+NL080500,QIL080500,FUEL-S1,Calorific value below specification,2026-02-28,2026-02-28,2026-03-03,Supplier corrective review and replacement agreement,2026-03-06,6.0,SYNTHETIC
+NL080630,QIL080630,FUEL-S2,Calorific value below specification,2026-03-18,2026-03-18,2026-03-21,Supplier corrective review and replacement agreement,2026-04-04,17.0,SYNTHETIC
+NL080710,QIL080710,FUEL-S1,Calorific value below specification,2026-03-13,2026-03-13,2026-03-14,Supplier corrective review and replacement agreement,2026-03-20,7.0,SYNTHETIC
+NL080900,QIL080900,FILTER-S1,Dimensions outside tolerance,2026-02-24,2026-02-24,2026-02-27,Supplier corrective review and replacement agreement,2026-03-04,8.0,SYNTHETIC
+NL080951,QIL080951,HAUL-S1,Load documentation mismatch,2026-02-11,2026-02-11,2026-02-12,Supplier corrective review and replacement agreement,2026-02-18,7.0,SYNTHETIC
+NL081110,QIL081110,HAUL-S1,Load documentation mismatch,2026-02-13,2026-02-13,2026-02-14,Supplier corrective review and replacement agreement,2026-02-18,5.0,SYNTHETIC
+NL081440,QIL081440,HAUL-S1,Load documentation mismatch,2026-03-04,2026-03-04,2026-03-07,Supplier corrective review and replacement agreement,2026-03-14,10.0,SYNTHETIC
+NL081820,QIL081820,LIME-S1,Moisture or composition outside modeled tolerance,2026-03-28,2026-03-28,2026-03-30,Supplier corrective review and replacement agreement,2026-04-08,11.0,SYNTHETIC
+NL082450,QIL082450,CLAY-S1,Moisture or composition outside modeled tolerance,2026-04-03,2026-04-03,2026-04-04,Supplier corrective review and replacement agreement,2026-04-14,11.0,SYNTHETIC
+NL082480,QIL082480,CLAY-S1,Moisture or composition outside modeled tolerance,2026-03-29,2026-03-29,2026-04-02,Supplier corrective review and replacement agreement,2026-04-14,16.0,SYNTHETIC
+NL082500,QIL082500,CLAY-S1,Moisture or composition outside modeled tolerance,2026-03-27,2026-03-27,2026-03-29,Supplier corrective review and replacement agreement,2026-04-02,6.0,SYNTHETIC
+NL082610,QIL082610,CLAY-S1,Moisture or composition outside modeled tolerance,2026-04-02,2026-04-02,2026-04-05,Supplier corrective review and replacement agreement,2026-04-14,12.0,SYNTHETIC
+NL082730,QIL082730,IRON-S1,Moisture or composition outside modeled tolerance,2026-03-17,2026-03-17,2026-03-18,Supplier corrective review and replacement agreement,2026-03-27,10.0,SYNTHETIC
+NL083000,QIL083000,BAG-S1,Seam integrity below assumed tolerance,2026-03-16,2026-03-16,2026-03-20,Supplier corrective review and replacement agreement,2026-03-24,8.0,SYNTHETIC
+NL083180,QIL083180,BAG-S2,Seam integrity below assumed tolerance,2026-04-03,2026-04-03,2026-04-07,Supplier corrective review and replacement agreement,2026-04-13,10.0,SYNTHETIC
+NL083290,QIL083290,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-04-06,2026-04-06,2026-04-09,Supplier corrective review and replacement agreement,2026-04-18,12.0,SYNTHETIC
+NL083490,QIL083490,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-03-27,2026-03-27,2026-03-29,Supplier corrective review and replacement agreement,2026-04-02,6.0,SYNTHETIC
+NL083580,QIL083580,FUEL-S1,Calorific value below specification,2026-03-20,2026-03-20,2026-03-21,Supplier corrective review and replacement agreement,2026-04-03,14.0,SYNTHETIC
+NL083780,QIL083780,FUEL-S1,Calorific value below specification,2026-04-07,2026-04-07,2026-04-10,Supplier corrective review and replacement agreement,2026-04-19,12.0,SYNTHETIC
+NL083781,QIL083781,FUEL-S1,Calorific value below specification,2026-04-10,2026-04-10,2026-04-11,Supplier corrective review and replacement agreement,2026-04-23,13.0,SYNTHETIC
+NL084040,QIL084040,HAUL-S3,Load documentation mismatch,2026-03-20,2026-03-20,2026-03-24,Supplier corrective review and replacement agreement,2026-03-27,7.0,SYNTHETIC
+NL084410,QIL084410,HAUL-S1,Load documentation mismatch,2026-04-01,2026-04-01,2026-04-04,Supplier corrective review and replacement agreement,2026-04-16,15.0,SYNTHETIC
+NL085300,QIL085300,LIME-S1,Moisture or composition outside modeled tolerance,2026-04-26,2026-04-26,2026-04-29,Supplier corrective review and replacement agreement,2026-05-12,16.0,SYNTHETIC
+NL085460,QIL085460,CLAY-S2,Moisture or composition outside modeled tolerance,2026-04-11,2026-04-11,2026-04-14,Supplier corrective review and replacement agreement,2026-04-21,10.0,SYNTHETIC
+NL085481,QIL085481,CLAY-S1,Moisture or composition outside modeled tolerance,2026-05-01,2026-05-01,2026-05-03,Supplier corrective review and replacement agreement,2026-05-09,8.0,SYNTHETIC
+NL085950,QIL085950,BAG-S1,Seam integrity below assumed tolerance,2026-05-04,2026-05-04,2026-05-08,Supplier corrective review and replacement agreement,2026-05-16,12.0,SYNTHETIC
+NL086410,QIL086410,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-04-19,2026-04-19,2026-04-20,Supplier corrective review and replacement agreement,2026-05-03,14.0,SYNTHETIC
+NL087291,QIL087291,HAUL-S2,Load documentation mismatch,2026-04-20,2026-04-20,2026-04-23,Supplier corrective review and replacement agreement,2026-04-26,6.0,SYNTHETIC
+NL087310,QIL087310,HAUL-S1,Load documentation mismatch,2026-04-24,2026-04-24,2026-04-26,Supplier corrective review and replacement agreement,2026-05-03,9.0,SYNTHETIC
+NL087460,QIL087460,HAUL-S1,Load documentation mismatch,2026-04-05,2026-04-05,2026-04-09,Supplier corrective review and replacement agreement,2026-04-12,7.0,SYNTHETIC
+NL087650,QIL087650,LIME-S1,Moisture or composition outside modeled tolerance,2026-05-21,2026-05-21,2026-05-25,Supplier corrective review and replacement agreement,2026-05-31,10.0,SYNTHETIC
+NL087910,QIL087910,LIME-S2,Moisture or composition outside modeled tolerance,2026-05-27,2026-05-27,2026-05-30,Supplier corrective review and replacement agreement,2026-06-08,12.0,SYNTHETIC
+NL087930,QIL087930,LIME-S1,Moisture or composition outside modeled tolerance,2026-05-18,2026-05-18,2026-05-19,Supplier corrective review and replacement agreement,2026-06-01,14.0,SYNTHETIC
+NL088030,QIL088030,LIME-S1,Moisture or composition outside modeled tolerance,2026-05-28,2026-05-28,2026-05-31,Supplier corrective review and replacement agreement,2026-06-08,11.0,SYNTHETIC
+NL088301,QIL088301,LIME-S1,Moisture or composition outside modeled tolerance,2026-05-07,2026-05-07,2026-05-10,Supplier corrective review and replacement agreement,2026-05-17,10.0,SYNTHETIC
+NL088600,QIL088600,CLAY-S1,Moisture or composition outside modeled tolerance,2026-06-04,2026-06-04,2026-06-06,Supplier corrective review and replacement agreement,2026-06-16,12.0,SYNTHETIC
+NL088900,QIL088900,BAG-S1,Seam integrity below assumed tolerance,2026-06-05,2026-06-05,2026-06-06,Supplier corrective review and replacement agreement,2026-06-18,13.0,SYNTHETIC
+NL089080,QIL089080,BAG-S1,Seam integrity below assumed tolerance,2026-06-01,2026-06-01,2026-06-03,Supplier corrective review and replacement agreement,2026-06-12,11.0,SYNTHETIC
+NL089391,QIL089391,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-05-30,2026-05-30,2026-05-31,Supplier corrective review and replacement agreement,2026-06-05,6.0,SYNTHETIC
+NL089530,QIL089530,FUEL-S1,Calorific value below specification,2026-06-09,2026-06-09,2026-06-13,Supplier corrective review and replacement agreement,2026-06-23,14.0,SYNTHETIC
+NL090021,QIL090021,NOZZLE-S1,Fit check failed,2026-06-06,2026-06-06,2026-06-10,Supplier corrective review and replacement agreement,2026-06-13,7.0,SYNTHETIC
+NL090111,QIL090111,HAUL-S2,Load documentation mismatch,2026-06-07,2026-06-07,2026-06-09,Supplier corrective review and replacement agreement,2026-06-16,9.0,SYNTHETIC
+NL090290,QIL090290,HAUL-S1,Load documentation mismatch,2026-05-22,2026-05-22,2026-05-26,Supplier corrective review and replacement agreement,2026-05-31,9.0,SYNTHETIC
+NL090700,QIL090700,LIME-S1,Moisture or composition outside modeled tolerance,2026-06-08,2026-06-08,2026-06-11,Supplier corrective review and replacement agreement,2026-06-24,16.0,SYNTHETIC
+NL090980,QIL090980,LIME-S1,Moisture or composition outside modeled tolerance,2026-06-30,2026-06-30,2026-07-01,Supplier corrective review and replacement agreement,2026-07-13,13.0,SYNTHETIC
+NL091020,QIL091020,LIME-S1,Moisture or composition outside modeled tolerance,2026-06-11,2026-06-11,2026-06-15,Supplier corrective review and replacement agreement,2026-06-27,16.0,SYNTHETIC
+NL091350,QIL091350,CLAY-S1,Moisture or composition outside modeled tolerance,2026-06-25,2026-06-25,2026-06-29,Supplier corrective review and replacement agreement,2026-07-12,17.0,SYNTHETIC
+NL091430,QIL091430,CLAY-S1,Moisture or composition outside modeled tolerance,2026-06-10,2026-06-10,2026-06-11,Supplier corrective review and replacement agreement,2026-06-15,5.0,SYNTHETIC
+NL091650,QIL091650,IRON-S1,Moisture or composition outside modeled tolerance,2026-07-10,2026-07-10,2026-07-13,Supplier corrective review and replacement agreement,2026-07-19,9.0,SYNTHETIC
+NL092110,QIL092110,BAG-S1,Seam integrity below assumed tolerance,2026-06-19,2026-06-19,2026-06-20,Supplier corrective review and replacement agreement,2026-06-26,7.0,SYNTHETIC
+NL092190,QIL092190,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-07-07,2026-07-07,2026-07-09,Supplier corrective review and replacement agreement,2026-07-20,13.0,SYNTHETIC
+NL092281,QIL092281,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-06-20,2026-06-20,2026-06-24,Supplier corrective review and replacement agreement,2026-06-27,7.0,SYNTHETIC
+NL092461,QIL092461,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-06-12,2026-06-12,2026-06-16,Supplier corrective review and replacement agreement,2026-06-20,8.0,SYNTHETIC
+NL092770,QIL092770,FUEL-S1,Calorific value below specification,2026-06-19,2026-06-19,2026-06-21,Supplier corrective review and replacement agreement,2026-07-04,15.0,SYNTHETIC
+NL092940,QIL092940,NOZZLE-S1,Fit check failed,2026-07-06,2026-07-06,2026-07-09,Supplier corrective review and replacement agreement,2026-07-14,8.0,SYNTHETIC
+NL092981,QIL092981,HAUL-S1,Load documentation mismatch,2026-06-15,2026-06-15,2026-06-18,Supplier corrective review and replacement agreement,2026-06-23,8.0,SYNTHETIC
+NL093020,QIL093020,HAUL-S1,Load documentation mismatch,2026-06-21,2026-06-21,2026-06-23,Supplier corrective review and replacement agreement,2026-07-04,13.0,SYNTHETIC
+NL093100,QIL093100,HAUL-S1,Load documentation mismatch,2026-06-07,2026-06-07,2026-06-08,Supplier corrective review and replacement agreement,2026-06-11,4.0,SYNTHETIC
+NL093240,QIL093240,HAUL-S1,Load documentation mismatch,2026-06-09,2026-06-09,2026-06-13,Supplier corrective review and replacement agreement,2026-06-24,15.0,SYNTHETIC
+NL093300,QIL093300,HAUL-S2,Load documentation mismatch,2026-06-10,2026-06-10,2026-06-12,Supplier corrective review and replacement agreement,2026-06-18,8.0,SYNTHETIC
+NL093491,QIL093491,LIME-S1,Moisture or composition outside modeled tolerance,2026-08-04,2026-08-04,2026-08-08,Supplier corrective review and replacement agreement,2026-08-18,14.0,SYNTHETIC
+NL093800,QIL093800,LIME-S1,Moisture or composition outside modeled tolerance,2026-07-19,2026-07-19,2026-07-20,Supplier corrective review and replacement agreement,2026-07-30,11.0,SYNTHETIC
+NL093801,QIL093801,LIME-S1,Moisture or composition outside modeled tolerance,2026-07-22,2026-07-22,2026-07-25,Supplier corrective review and replacement agreement,2026-08-08,17.0,SYNTHETIC
+NL093940,QIL093940,CLAY-S2,Moisture or composition outside modeled tolerance,2026-07-12,2026-07-12,2026-07-13,Supplier corrective review and replacement agreement,2026-07-19,7.0,SYNTHETIC
+NL094210,QIL094210,IRON-S1,Moisture or composition outside modeled tolerance,2026-07-21,2026-07-21,2026-07-25,Supplier corrective review and replacement agreement,2026-08-01,11.0,SYNTHETIC
+NL094530,QIL094530,BAG-S1,Seam integrity below assumed tolerance,2026-07-10,2026-07-10,2026-07-12,Supplier corrective review and replacement agreement,2026-07-26,16.0,SYNTHETIC
+NL094580,QIL094580,BAG-S1,Seam integrity below assumed tolerance,2026-07-13,2026-07-13,2026-07-14,Supplier corrective review and replacement agreement,2026-07-25,12.0,SYNTHETIC
+NL094780,QIL094780,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-07-13,2026-07-13,2026-07-16,Supplier corrective review and replacement agreement,2026-07-23,10.0,SYNTHETIC
+NL094900,QIL094900,GYPSUM-S1,Moisture or composition outside modeled tolerance,2026-07-28,2026-07-28,2026-07-30,Supplier corrective review and replacement agreement,2026-08-10,13.0,SYNTHETIC
+NL095150,QIL095150,FILTER-S1,Dimensions outside tolerance,2026-08-09,2026-08-09,2026-08-11,Supplier corrective review and replacement agreement,2026-08-22,13.0,SYNTHETIC
+NL095440,QIL095440,HAUL-S1,Load documentation mismatch,2026-08-06,2026-08-06,2026-08-09,Supplier corrective review and replacement agreement,2026-08-17,11.0,SYNTHETIC
+NL095540,QIL095540,HAUL-S1,Load documentation mismatch,2026-07-28,2026-07-28,2026-07-31,Supplier corrective review and replacement agreement,2026-08-14,17.0,SYNTHETIC
+NL095680,QIL095680,LIME-S1,Moisture or composition outside modeled tolerance,2026-08-26,2026-08-26,2026-08-27,Supplier corrective review and replacement agreement,2026-09-01,6.0,SYNTHETIC
+NL095960,QIL095960,LIME-S2,Moisture or composition outside modeled tolerance,2026-08-31,2026-08-31,2026-09-04,Supplier corrective review and replacement agreement,2026-09-12,12.0,SYNTHETIC
+NL095970,QIL095970,LIME-S2,Moisture or composition outside modeled tolerance,2026-08-18,2026-08-18,2026-08-21,Supplier corrective review and replacement agreement,2026-08-26,8.0,SYNTHETIC
+NL096230,QIL096230,IRON-S3,Moisture or composition outside modeled tolerance,2026-08-31,2026-08-31,2026-09-01,Supplier corrective review and replacement agreement,2026-09-08,8.0,SYNTHETIC
+NL096460,QIL096460,BAG-S1,Seam integrity below assumed tolerance,2026-08-30,2026-08-30,2026-08-31,Supplier corrective review and replacement agreement,2026-09-05,6.0,SYNTHETIC
+NL096480,QIL096480,BAG-S1,Seam integrity below assumed tolerance,2026-08-25,2026-08-25,2026-08-27,Supplier corrective review and replacement agreement,2026-09-02,8.0,SYNTHETIC
+NL097320,QIL097320,HAUL-S1,Load documentation mismatch,2026-09-02,2026-09-02,2026-09-04,Supplier corrective review and replacement agreement,2026-09-09,7.0,SYNTHETIC
+NL097380,QIL097380,HAUL-S2,Load documentation mismatch,2026-08-17,2026-08-17,2026-08-21,Supplier corrective review and replacement agreement,2026-08-31,14.0,SYNTHETIC
+NL097660,QIL097660,LIME-S1,Moisture or composition outside modeled tolerance,2026-09-28,2026-09-28,2026-09-30,Supplier corrective review and replacement agreement,,,SYNTHETIC
+NL098600,QIL098600,BAG-S1,Seam integrity below assumed tolerance,2026-09-09,2026-09-09,2026-09-11,Supplier corrective review and replacement agreement,2026-09-23,14.0,SYNTHETIC
+NL099390,QIL099390,FUEL-S1,Calorific value below specification,2026-09-18,2026-09-18,2026-09-19,Supplier corrective review and replacement agreement,2026-09-28,10.0,SYNTHETIC
+NL099570,QIL099570,HAUL-S1,Load documentation mismatch,2026-09-23,2026-09-23,2026-09-25,Supplier corrective review and replacement agreement,2026-09-28,5.0,SYNTHETIC

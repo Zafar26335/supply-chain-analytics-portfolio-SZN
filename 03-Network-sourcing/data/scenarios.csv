@@ -1,0 +1,12 @@
+scenario,fuel,demand_mult,outage,closed,discount,fixed_mult,fleet_mult,service_mult,penalty_mult,road_mult,provenance
+Base,,,,,,,,,,,ASSUMED
+Fuel +15%,0.15,,,,,,,,,,ASSUMED
+Demand +20%,,1.2,,,,,,,,,ASSUMED
+Karachi outage,,,0.75,,,,,,,,ASSUMED
+Hyderabad DC unavailable,,,,HYD,,,,,,,ASSUMED
+Volume freight discount,,,,,True,,,,,,ASSUMED
+DC fixed cost +30%,,,,,,1.3,,,,,ASSUMED
+Fleet availability −20%,,,,,,,0.8,,,,ASSUMED
+Service window −20%,,,,,,,,0.8,,,ASSUMED
+Shortage penalty −50%,,,,,,,,,0.5,,ASSUMED
+Karachi road rates −20%,,,,,,,,,,0.8,ASSUMED

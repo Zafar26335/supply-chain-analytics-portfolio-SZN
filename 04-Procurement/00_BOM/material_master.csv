@@ -1,0 +1,11 @@
+item_id,name,uom,material_class,cost_low_pkr,cost_base_pkr,cost_high_pkr,lead_low_days,lead_base_days,lead_high_days,moq,criticality,sourcing,provenance
+OPC50,Lucky Cement OPC 50 kg,bag,finished goods,1000,1350,1750,1,3,7,600,High,Internal transfer,ASSUMED planning inputs
+CLINKER,Portland clinker,kg,intermediate,6,8,11,1,2,5,25000,High,Internal production,ASSUMED
+GYPSUM,Gypsum,kg,bulk mineral,8,12,16,4,7,12,15000,High,Local bulk,ASSUMED
+BAG,Empty 50 kg cement bag,piece,packaging,25,35,50,5,9,15,10000,High,Local packaging,ASSUMED
+LIME,"Limestone, dry basis",kg,bulk mineral,1.15,1.8,2.6,1,2,4,30000,High,Quarry transfer,ASSUMED
+CLAY,"Clay, dry basis",kg,bulk mineral,1.4,2.4,4,2,4,8,10000,Medium,Local bulk,ASSUMED
+IRON,"Iron corrective, dry basis",kg,bulk mineral,5,8,13,4,8,14,5000,Medium,Local bulk,ASSUMED
+FUEL,"Kiln fuel, coal-equivalent",kg,process consumable,35,50,70,8,15,25,25000,High,Fuel supplier,ASSUMED
+FILTER,Dust filter bag,piece,MRO spare,2000,3500,5000,10,20,35,10,Medium,MRO supplier,ASSUMED
+NOZZLE,Packer nozzle,piece,MRO spare,5000,8000,12000,7,14,28,2,High,MRO supplier,ASSUMED

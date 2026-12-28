@@ -1,0 +1,20 @@
+rule,limit,unit,basis,provenance
+Direct fleet,190.0,equivalent trips/month,"Tonnes / payload, pooled planning fleet",ASSUMED
+Linehaul fleet,170.0,equivalent trips/month,"Tonnes / payload, pooled planning fleet",ASSUMED
+Final mile fleet,420.0,equivalent trips/month,"Tonnes / payload, pooled planning fleet",ASSUMED
+KE service,30.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+KW service,30.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+KS service,30.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+KC service,30.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+KO service,30.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+MA service,30.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+HY service,48.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+JA service,48.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+TH service,48.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+BA service,48.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+TA service,48.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+MT service,48.0,hours,Maximum routed elapsed time including DC transfer,ASSUMED
+Direct Karachi reservation,600.0,tonnes/month,"Contracted minimum if available, waived for outage",ASSUMED
+DC transfer allowance,4.0,hours,Cross-dock / release,ASSUMED
+DC throughput to cycle stock,0.16666666666666666,monthly fraction,Five-day cycle stock proxy,ASSUMED
+Unfulfilled demand penalty,38000.0,PKR/tonne,Modeled business risk penalty,ASSUMED

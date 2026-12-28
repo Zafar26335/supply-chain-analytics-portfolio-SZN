@@ -1,0 +1,16 @@
+check,passed
+"At least 15,000 unique consignment orders",True
+Thirty-six zone demand observations for each zone,True
+Rows inherit identical monthly fulfilled bags,True
+Shipment unit conversion,True
+Truck payload limits,True
+Lanes and shipment identifiers resolve,True
+Final delivery after dispatch,True
+Open events leave service and damage blank,True
+Shipment freight ties to leg cost,True
+Seasonal indices mean 1.0 per observed zone-year,True
+Every plan reconciles served and unserved quantities,True
+Relevant cost equals sum of components,True
+Facility and fleet limits hold,True
+Base MILP no more expensive than equivalent fixed footprint,True
+Upstream approved BOM read and respected,True

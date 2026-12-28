@@ -1,0 +1,360 @@
+table,field,type,meaning_or_unit
+bid_evaluations,bid,object,bid
+bid_evaluations,rfq,object,rfq
+bid_evaluations,technical_score,float64,technical score
+bid_evaluations,commercial_score,float64,commercial score
+bid_evaluations,weighted_score,float64,weighted score
+bid_evaluations,technical_weight,float64,technical weight
+bid_evaluations,provenance,object,provenance
+category_supplier_analysis,item,object,item
+category_supplier_analysis,supplier,object,supplier
+category_supplier_analysis,uom,object,uom
+category_supplier_analysis,ordered_units,int64,ordered units
+category_supplier_analysis,received_units,int64,received units
+category_supplier_analysis,accepted_units,int64,accepted units
+category_supplier_analysis,rejected_units,int64,rejected units
+category_supplier_analysis,pending_units,int64,pending units
+category_supplier_analysis,ppv_pkr,float64,ppv pkr
+category_supplier_analysis,mean_pr_po_days,float64,mean pr po days
+category_supplier_analysis,mean_rfq_days,float64,mean rfq days
+category_supplier_analysis,mean_bids,float64,mean bids
+category_supplier_analysis,contract_share,float64,contract share
+category_supplier_analysis,mean_actual_lead,float64,mean actual lead
+category_supplier_analysis,sample_lead_variance_days_squared,float64,sample lead variance days squared
+category_supplier_analysis,mean_late_days,float64,mean late days
+category_supplier_analysis,acceptance_rate,float64,acceptance rate
+company_sites_departments,site,object,site
+company_sites_departments,department,object,department
+company_sites_departments,owner_role,object,owner role
+company_sites_departments,plant,object,plant
+company_sites_departments,product,object,product
+company_sites_departments,provenance,object,provenance
+contracts_price_agreements,contract,object,contract
+contracts_price_agreements,supplier,object,supplier
+contracts_price_agreements,item,object,item
+contracts_price_agreements,effective_from,object,effective from
+contracts_price_agreements,effective_to,object,effective to
+contracts_price_agreements,benchmark_pkr,float64,benchmark pkr
+contracts_price_agreements,discount_threshold_units,int64,discount threshold units
+contracts_price_agreements,discount_rate,float64,discount rate
+contracts_price_agreements,terms_days,int64,terms days
+contracts_price_agreements,agreement_type,object,agreement type
+contracts_price_agreements,tax_assumption,float64,tax assumption
+contracts_price_agreements,provenance,object,provenance
+credit_debit_notes,note,object,note
+credit_debit_notes,invoice,object,invoice
+credit_debit_notes,issue_date,object,issue date
+credit_debit_notes,type,object,type
+credit_debit_notes,net_credit_pkr,float64,net credit pkr
+credit_debit_notes,tax_credit_pkr,float64,tax credit pkr
+credit_debit_notes,provenance,object,provenance
+dashboard_month_supplier,month,object,month
+dashboard_month_supplier,item,object,item
+dashboard_month_supplier,supplier,object,supplier
+dashboard_month_supplier,category,object,category
+dashboard_month_supplier,lines,int64,lines
+dashboard_month_supplier,committed,float64,committed
+dashboard_month_supplier,invoice_net,float64,invoice net
+dashboard_month_supplier,credits,float64,credits
+dashboard_month_supplier,paid,float64,paid
+dashboard_month_supplier,overdue,float64,overdue
+dashboard_month_supplier,eligible,int64,Promise reached by cut-off
+dashboard_month_supplier,otif_count,float64,otif count
+dashboard_month_supplier,ncr,int64,ncr
+dashboard_month_supplier,mismatch,int64,mismatch
+dashboard_month_supplier,leakage,float64,Unrecovered pretax quantity/discount mismatch PKR
+dashboard_month_supplier,pending_lines,int64,pending lines
+dashboard_month_supplier,negotiated,float64,negotiated
+dashboard_month_supplier,realised,float64,realised
+dashboard_month_supplier,lead_variance,float64,lead variance
+dashboard_month_supplier,cycle_days,float64,cycle days
+dashboard_month_supplier,bids,float64,bids
+dashboard_month_supplier,compliance,float64,compliance
+grn_headers,grn,object,grn
+grn_headers,site,object,site
+grn_headers,receipt_date,object,receipt date
+grn_headers,warehouse,object,warehouse
+grn_headers,provenance,object,provenance
+grn_lines,grn_line,object,grn line
+grn_lines,grn,object,grn
+grn_lines,po_line,object,po line
+grn_lines,asn,object,asn
+grn_lines,received_qty,int64,received qty
+grn_lines,accepted_qty,int64,accepted qty
+grn_lines,rejected_qty,int64,rejected qty
+grn_lines,provenance,object,provenance
+invoice_headers,invoice,object,invoice
+invoice_headers,supplier,object,supplier
+invoice_headers,invoice_date,object,invoice date
+invoice_headers,due_date,object,due date
+invoice_headers,payment_terms_days,int64,payment terms days
+invoice_headers,invoice_currency,object,invoice currency
+invoice_headers,provenance,object,provenance
+invoice_lines,invoice_line,object,invoice line
+invoice_lines,invoice,object,invoice
+invoice_lines,grn_line,object,grn line
+invoice_lines,po_line,object,po line
+invoice_lines,billed_qty,int64,billed qty
+invoice_lines,unit_price,float64,unit price
+invoice_lines,agreed_discount,float64,agreed discount
+invoice_lines,actual_discount,float64,actual discount
+invoice_lines,net_pkr,float64,net pkr
+invoice_lines,tax_pkr,float64,tax pkr
+invoice_lines,gross_pkr,float64,gross pkr
+invoice_lines,provenance,object,provenance
+materials_machines,item,object,item
+materials_machines,category,object,category
+materials_machines,equipment,object,equipment
+materials_machines,uom,object,uom
+materials_machines,reference_price,float64,reference price
+materials_machines,nominal_days,int64,nominal days
+materials_machines,bom_version,float64,bom version
+materials_machines,provenance,object,provenance
+ncr_cases,ncr,object,ncr
+ncr_cases,inspection,object,inspection
+ncr_cases,supplier,object,supplier
+ncr_cases,defect,object,defect
+ncr_cases,raised,object,raised
+ncr_cases,notified,object,notified
+ncr_cases,acknowledged,object,acknowledged
+ncr_cases,corrective_action,object,corrective action
+ncr_cases,closed,object,closed
+ncr_cases,resolution_days,float64,resolution days
+ncr_cases,provenance,object,provenance
+p2p_po_line_fact,po_line,object,po line
+p2p_po_line_fact,po,object,po
+p2p_po_line_fact,item,object,item
+p2p_po_line_fact,supplier,object,supplier
+p2p_po_line_fact,department,object,department
+p2p_po_line_fact,category,object,category
+p2p_po_line_fact,month,object,month
+p2p_po_line_fact,site,object,site
+p2p_po_line_fact,equipment,object,equipment
+p2p_po_line_fact,origin,object,origin
+p2p_po_line_fact,uom,object,uom
+p2p_po_line_fact,qty,int64,Order release quantity in item UOM
+p2p_po_line_fact,received,int64,received
+p2p_po_line_fact,accepted,int64,accepted
+p2p_po_line_fact,rejected,int64,rejected
+p2p_po_line_fact,pending,int64,Ordered less physically received in item UOM
+p2p_po_line_fact,price,float64,price
+p2p_po_line_fact,reference,float64,reference
+p2p_po_line_fact,discount,float64,discount
+p2p_po_line_fact,committed,float64,committed
+p2p_po_line_fact,invoiced_net,float64,invoiced net
+p2p_po_line_fact,invoice_tax,float64,invoice tax
+p2p_po_line_fact,credit_net,float64,credit net
+p2p_po_line_fact,paid_gross,float64,Cash including modeled tax
+p2p_po_line_fact,overdue_gross,float64,Gross open balance on overdue invoices
+p2p_po_line_fact,billed_qty,int64,billed qty
+p2p_po_line_fact,billed_accepted_qty,int64,billed accepted qty
+p2p_po_line_fact,invoice_count,int64,invoice count
+p2p_po_line_fact,mismatches,int64,mismatches
+p2p_po_line_fact,ncr,int64,ncr
+p2p_po_line_fact,leakage,float64,Unrecovered pretax quantity/discount mismatch PKR
+p2p_po_line_fact,negotiated_savings,float64,negotiated savings
+p2p_po_line_fact,realised_savings,float64,Reference value of accepted goods in billed receipts less net invoice value after credits
+p2p_po_line_fact,ppv,float64,Ordered units times gross PO price minus benchmark per unit
+p2p_po_line_fact,pr_to_po_days,int64,PR creation to PO issue in calendar days
+p2p_po_line_fact,rfq_days,int64,rfq days
+p2p_po_line_fact,bids,int64,bids
+p2p_po_line_fact,on_contract,int64,on contract
+p2p_po_line_fact,eligible,int64,Promise reached by cut-off
+p2p_po_line_fact,otif,float64,Full accepted quantity by promise on due line; null if not due
+p2p_po_line_fact,lead_days,float64,lead days
+p2p_po_line_fact,lead_variance_days,float64,Receipt completion minus promised date in calendar days
+p2p_po_line_fact,provenance,object,provenance
+payment_allocations,allocation,object,allocation
+payment_allocations,payment,object,payment
+payment_allocations,invoice,object,invoice
+payment_allocations,invoice_line,object,invoice line
+payment_allocations,allocated_pkr,float64,allocated pkr
+payment_allocations,provenance,object,provenance
+payment_headers,payment,object,payment
+payment_headers,vendor,object,vendor
+payment_headers,paid_date,object,paid date
+payment_headers,method,object,method
+payment_headers,currency,object,currency
+payment_headers,payment_pkr,float64,payment pkr
+payment_headers,provenance,object,provenance
+po_approval_history,po,object,po
+po_approval_history,approval_id,object,approval id
+po_approval_history,approval_date,object,approval date
+po_approval_history,approval_role,object,approval role
+po_approval_history,status,object,status
+po_approval_history,provenance,object,provenance
+po_headers,po,object,po
+po_headers,site,object,site
+po_headers,supplier,object,supplier
+po_headers,issue_date,object,issue date
+po_headers,order_currency,object,order currency
+po_headers,terms_days,int64,terms days
+po_headers,provenance,object,provenance
+po_lines,po_line,object,po line
+po_lines,po,object,po
+po_lines,pr_line,object,pr line
+po_lines,award,object,award
+po_lines,item,object,item
+po_lines,bom_version,float64,bom version
+po_lines,qty,int64,Order release quantity in item UOM
+po_lines,reference_pkr,float64,reference pkr
+po_lines,unit_price_pkr,float64,unit price pkr
+po_lines,contract,object,contract
+po_lines,promised,object,promised
+po_lines,agreed_discount,float64,agreed discount
+po_lines,provenance,object,provenance
+pr_approvals,approval,object,approval
+pr_approvals,pr,object,pr
+pr_approvals,approval_date,object,approval date
+pr_approvals,decision,object,decision
+pr_approvals,approver_role,object,approver role
+pr_approvals,provenance,object,provenance
+pr_headers,pr,object,pr
+pr_headers,site,object,site
+pr_headers,department,object,department
+pr_headers,created,object,created
+pr_headers,requester_role,object,requester role
+pr_headers,provenance,object,provenance
+pr_lines,pr_line,object,pr line
+pr_lines,pr,object,pr
+pr_lines,item,object,item
+pr_lines,requested_qty,int64,requested qty
+pr_lines,required_by,object,required by
+pr_lines,production_month,object,production month
+pr_lines,bom_version,float64,bom version
+pr_lines,equipment,object,equipment
+pr_lines,provenance,object,provenance
+product_bom,bom_id,object,bom id
+product_bom,version,float64,version
+product_bom,effective_from,object,effective from
+product_bom,parent_sku,object,parent sku
+product_bom,component_id,object,component id
+product_bom,component_name,object,component name
+product_bom,level,int64,level
+product_bom,component_type,object,component type
+product_bom,quantity_per_parent,float64,quantity per parent
+product_bom,parent_output_uom,object,parent output uom
+product_bom,component_uom,object,component uom
+product_bom,conversion_factor,int64,conversion factor
+product_bom,gross_usage,float64,gross usage
+product_bom,handling_loss_percent,float64,handling loss percent
+product_bom,net_requirement,float64,net requirement
+product_bom,sourcing_type,object,sourcing type
+product_bom,lead_time_days,int64,lead time days
+product_bom,unit_cost_PKR,float64,unit cost PKR
+product_bom,MOQ,int64,MOQ
+product_bom,criticality,object,criticality
+product_bom,provenance_tag,object,provenance tag
+product_bom,source_or_assumption,object,source or assumption
+product_bom,low_base_high_range,object,low base high range
+quality_inspections,inspection,object,inspection
+quality_inspections,grn_line,object,grn line
+quality_inspections,inspection_date,object,inspection date
+quality_inspections,inspected_qty,int64,inspected qty
+quality_inspections,accept_qty,int64,accept qty
+quality_inspections,reject_qty,int64,reject qty
+quality_inspections,disposition,object,disposition
+quality_inspections,provenance,object,provenance
+quality_recovery,supplier,object,supplier
+quality_recovery,cases,int64,cases
+quality_recovery,closed_cases,int64,closed cases
+quality_recovery,mean_resolution_days,float64,mean resolution days
+quality_recovery,open_cases,int64,open cases
+requirements_bridge,month,object,month
+requirements_bridge,item,object,item
+requirements_bridge,good_bags,int64,good bags
+requirements_bridge,requirement,int64,requirement
+requirements_bridge,po_lines,int64,po lines
+requirements_bridge,basis,object,basis
+requirements_bridge,provenance,object,provenance
+rfq_events,rfq,object,rfq
+rfq_events,pr_line,object,pr line
+rfq_events,method,object,method
+rfq_events,issue_date,object,issue date
+rfq_events,close_date,object,close date
+rfq_events,bids_received,int64,bids received
+rfq_events,provenance,object,provenance
+scenario_results,scenario,object,scenario
+scenario_results,policy,object,policy
+scenario_results,scope_lines,int64,scope lines
+scenario_results,supplier_under_stress,object,supplier under stress
+scenario_results,procurement_cost,float64,procurement cost
+scenario_results,service_penalty,float64,service penalty
+scenario_results,leakage,float64,Unrecovered pretax quantity/discount mismatch PKR
+scenario_results,control_cost,float64,control cost
+scenario_results,total_cost,float64,total cost
+scenario_results,expected_otif,float64,expected otif
+scenario_results,alternate_share_target,float64,alternate share target
+shipments_asn,asn,object,asn
+shipments_asn,po_line,object,po line
+shipments_asn,ship_date,object,ship date
+shipments_asn,expected_arrival,object,expected arrival
+shipments_asn,advised_qty,int64,advised qty
+shipments_asn,origin_type,object,origin type
+shipments_asn,provenance,object,provenance
+sourcing_awards,award,object,award
+sourcing_awards,rfq,object,rfq
+sourcing_awards,bid,object,bid
+sourcing_awards,supplier,object,supplier
+sourcing_awards,award_date,object,award date
+sourcing_awards,award_basis,object,award basis
+sourcing_awards,provenance,object,provenance
+supplier_bids,bid,object,bid
+supplier_bids,rfq,object,rfq
+supplier_bids,supplier,object,supplier
+supplier_bids,bid_date,object,bid date
+supplier_bids,bid_currency,object,bid currency
+supplier_bids,quoted_native,float64,quoted native
+supplier_bids,fx_pkr,float64,fx pkr
+supplier_bids,quoted_pkr,float64,quoted pkr
+supplier_bids,valid_days,int64,valid days
+supplier_bids,provenance,object,provenance
+supplier_communications,communication,object,communication
+supplier_communications,ncr,object,ncr
+supplier_communications,channel,object,channel
+supplier_communications,sent,object,sent
+supplier_communications,response_date,object,response date
+supplier_communications,response_text,object,response text
+supplier_communications,provenance,object,provenance
+supplier_master,supplier,object,supplier
+supplier_master,alias,object,alias
+supplier_master,item,object,item
+supplier_master,origin,object,origin
+supplier_master,currency,object,currency
+supplier_master,qualified,bool,qualified
+supplier_master,tier,int64,tier
+supplier_master,terms_days,int64,terms days
+supplier_master,quality_profile,object,quality profile
+supplier_master,provenance,object,provenance
+supplier_scorecard,supplier,object,supplier
+supplier_scorecard,item,object,item
+supplier_scorecard,lines,int64,lines
+supplier_scorecard,committed,float64,committed
+supplier_scorecard,invoice_net,float64,invoice net
+supplier_scorecard,credits,float64,credits
+supplier_scorecard,paid,float64,paid
+supplier_scorecard,overdue,float64,overdue
+supplier_scorecard,eligible,int64,Promise reached by cut-off
+supplier_scorecard,otif_count,float64,otif count
+supplier_scorecard,ncr,int64,ncr
+supplier_scorecard,mismatch,int64,mismatch
+supplier_scorecard,leakage,float64,Unrecovered pretax quantity/discount mismatch PKR
+supplier_scorecard,pending_lines,int64,pending lines
+supplier_scorecard,negotiated,float64,negotiated
+supplier_scorecard,realised,float64,realised
+supplier_scorecard,lead_variance,float64,lead variance
+supplier_scorecard,cycle_days,float64,cycle days
+supplier_scorecard,bids,float64,bids
+supplier_scorecard,compliance,float64,compliance
+supplier_scorecard,otif,float64,Full accepted quantity by promise on due line; null if not due
+supplier_scorecard,share_of_item,float64,share of item
+supplier_scorecard,segment,object,segment
+three_way_match_exceptions,exception,object,exception
+three_way_match_exceptions,invoice_line,object,invoice line
+three_way_match_exceptions,po_line,object,po line
+three_way_match_exceptions,grn_line,object,grn line
+three_way_match_exceptions,qty_variance,int64,qty variance
+three_way_match_exceptions,discount_gap,float64,discount gap
+three_way_match_exceptions,exception_pkr,float64,exception pkr
+three_way_match_exceptions,reason,object,reason
+three_way_match_exceptions,provenance,object,provenance

@@ -1,0 +1,201 @@
+table,grain,key,field,data_type,definition_or_unit
+demand_daily,Calendar day × item-location,date + series,date,object,Date
+demand_daily,Calendar day × item-location,date + series,series,object,Item ID and stocking site separated by |
+demand_daily,Calendar day × item-location,date + series,item,object,Item
+demand_daily,Calendar day × item-location,date + series,site,object,Site
+demand_daily,Calendar day × item-location,date + series,gross_demand,int64,Gross demand
+demand_daily,Calendar day × item-location,date + series,fulfilled,int64,Fulfilled
+demand_daily,Calendar day × item-location,date + series,lost,int64,Unfilled units in series UOM
+demand_daily,Calendar day × item-location,date + series,returns_rejected,int64,Unsalable OPC bag returns excluded from stock
+demand_daily,Calendar day × item-location,date + series,promotion,int64,Promotion
+demand_daily,Calendar day × item-location,date + series,season,object,Season
+demand_daily,Calendar day × item-location,date + series,stockout,int64,1 when any gross demand is unfulfilled
+demand_daily,Calendar day × item-location,date + series,bom_version,object,Bom version
+demand_daily,Calendar day × item-location,date + series,provenance,object,Provenance
+inventory_daily,Calendar day × item-location,date + series,date,object,Date
+inventory_daily,Calendar day × item-location,date + series,series,object,Item ID and stocking site separated by |
+inventory_daily,Calendar day × item-location,date + series,opening,int64,Opening
+inventory_daily,Calendar day × item-location,date + series,receipts,int64,Receipts
+inventory_daily,Calendar day × item-location,date + series,issues,int64,Issues
+inventory_daily,Calendar day × item-location,date + series,adjustments,int64,Adjustments
+inventory_daily,Calendar day × item-location,date + series,closing,int64,Closing
+inventory_daily,Calendar day × item-location,date + series,on_order,int64,"Outstanding ordered quantity at close, in item UOM"
+inventory_daily,Calendar day × item-location,date + series,inventory_position,int64,Inventory position
+inventory_daily,Calendar day × item-location,date + series,allocated,int64,"Zero by model design, no preallocated inventory"
+inventory_daily,Calendar day × item-location,date + series,backorders,int64,"Zero by model design, unserved demand is lost"
+inventory_daily,Calendar day × item-location,date + series,ordered,int64,Ordered
+inventory_daily,Calendar day × item-location,date + series,aged_units,int64,FIFO units held ≥60 dealer days or ≥90 plant days
+inventory_daily,Calendar day × item-location,date + series,stock_value_pkr,float64,Stock value pkr
+inventory_daily,Calendar day × item-location,date + series,relevant_cost_pkr,float64,Relevant cost pkr
+inventory_daily,Calendar day × item-location,date + series,provenance,object,Provenance
+replenishment_orders,Order header,order_id,order_id,object,Order id
+replenishment_orders,Order header,order_id,pr_id,object,Pr id
+replenishment_orders,Order header,order_id,series,object,Item ID and stocking site separated by |
+replenishment_orders,Order header,order_id,supplier,object,Supplier
+replenishment_orders,Order header,order_id,order_date,object,Order date
+replenishment_orders,Order header,order_id,approval_date,object,Approval date
+replenishment_orders,Order header,order_id,ordered_qty,int64,Ordered qty
+replenishment_orders,Order header,order_id,expected_date,object,Expected date
+replenishment_orders,Order header,order_id,actual_receipt_date,object,Actual receipt date
+replenishment_orders,Order header,order_id,actual_lead_days,float64,Calendar days from order placement to final delivery
+replenishment_orders,Order header,order_id,partial,int64,Partial
+replenishment_orders,Order header,order_id,status,object,Status
+replenishment_orders,Order header,order_id,provenance,object,Provenance
+replenishment_receipts,Receipt leg,order_id + line,order_id,object,Order id
+replenishment_receipts,Receipt leg,order_id + line,line,int64,Line
+replenishment_receipts,Receipt leg,order_id + line,series,object,Item ID and stocking site separated by |
+replenishment_receipts,Receipt leg,order_id + line,receipt_date,object,Receipt date
+replenishment_receipts,Receipt leg,order_id + line,quantity,int64,Quantity
+replenishment_receipts,Receipt leg,order_id + line,provenance,object,Provenance
+sites_and_locations,Item-location stocking point,series,series,object,Item ID and stocking site separated by |
+sites_and_locations,Item-location stocking point,series,item,object,Item
+sites_and_locations,Item-location stocking point,series,site,object,Site
+sites_and_locations,Item-location stocking point,series,region,object,Region
+sites_and_locations,Item-location stocking point,series,bin,object,Bin
+sites_and_locations,Item-location stocking point,series,capacity,int64,Capacity
+sites_and_locations,Item-location stocking point,series,uom,object,Uom
+sites_and_locations,Item-location stocking point,series,provenance,object,Provenance
+costs_and_policy,Item-location policy and unit costs,series,series,object,Item ID and stocking site separated by |
+costs_and_policy,Item-location policy and unit costs,series,item,object,Item
+costs_and_policy,Item-location policy and unit costs,series,site,object,Site
+costs_and_policy,Item-location policy and unit costs,series,region,object,Region
+costs_and_policy,Item-location policy and unit costs,series,uom,object,Uom
+costs_and_policy,Item-location policy and unit costs,series,unit,float64,PKR per item UOM
+costs_and_policy,Item-location policy and unit costs,series,mean,float64,Mean
+costs_and_policy,Item-location policy and unit costs,series,capacity,int64,Capacity
+costs_and_policy,Item-location policy and unit costs,series,multiple,int64,Order lot increment in item UOM
+costs_and_policy,Item-location policy and unit costs,series,moq,int64,Minimum order quantity in item UOM
+costs_and_policy,Item-location policy and unit costs,series,lead,int64,Nominal calendar lead time
+costs_and_policy,Item-location policy and unit costs,series,order_cost,int64,Order cost
+costs_and_policy,Item-location policy and unit costs,series,shortage,float64,Modeled penalty per unfulfilled unit in PKR
+costs_and_policy,Item-location policy and unit costs,series,hold_rate,float64,Annual holding rate as a share of unit value
+costs_and_policy,Item-location policy and unit costs,series,storage_rate,float64,Annual storage cost as a share of unit value
+costs_and_policy,Item-location policy and unit costs,series,current_rop,int64,Current rop
+costs_and_policy,Item-location policy and unit costs,series,lot,int64,Order lot in item UOM
+costs_and_policy,Item-location policy and unit costs,series,current_review,object,Current review
+costs_and_policy,Item-location policy and unit costs,series,supplier,object,Supplier
+costs_and_policy,Item-location policy and unit costs,series,provenance,object,Provenance
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,series,object,Item ID and stocking site separated by |
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,supplier,object,Supplier
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,item,object,Item
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,promised_lead_days,int64,Promised lead days
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,eligible,int64,Eligible
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,actual_mean_days,float64,Actual mean days
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,actual_sd_days,float64,Actual sd days
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,on_time,float64,On time
+suppliers_and_lead_times,Supplier and item-location KPI roll-up,series,provenance,object,Provenance
+exceptions,Exception event per item-location day,date + series + event,date,object,Date
+exceptions,Exception event per item-location day,date + series + event,series,object,Item ID and stocking site separated by |
+exceptions,Exception event per item-location day,date + series + event,event,object,Event
+exceptions,Exception event per item-location day,date + series + event,proxy_cause,object,Proxy cause
+exceptions,Exception event per item-location day,date + series + event,units,int64,Units
+exceptions,Exception event per item-location day,date + series + event,provenance,object,Provenance
+production_plan,"Calendar day, plant model",date,date,object,Date
+production_plan,"Calendar day, plant model",date,good_bags,int64,Prior-day dealer replenishment orders released into the plant requirement plan
+production_plan,"Calendar day, plant model",date,parent_sku,object,Parent sku
+production_plan,"Calendar day, plant model",date,bom_version,float64,Bom version
+production_plan,"Calendar day, plant model",date,provenance,object,Provenance
+product_and_bom,BOM line,bom_id + version + component_id,bom_id,object,Bom id
+product_and_bom,BOM line,bom_id + version + component_id,version,float64,Version
+product_and_bom,BOM line,bom_id + version + component_id,effective_from,object,Effective from
+product_and_bom,BOM line,bom_id + version + component_id,parent_sku,object,Parent sku
+product_and_bom,BOM line,bom_id + version + component_id,component_id,object,Component id
+product_and_bom,BOM line,bom_id + version + component_id,component_name,object,Component name
+product_and_bom,BOM line,bom_id + version + component_id,level,int64,Level
+product_and_bom,BOM line,bom_id + version + component_id,component_type,object,Component type
+product_and_bom,BOM line,bom_id + version + component_id,quantity_per_parent,float64,Quantity per parent
+product_and_bom,BOM line,bom_id + version + component_id,parent_output_uom,object,Parent output uom
+product_and_bom,BOM line,bom_id + version + component_id,component_uom,object,Component uom
+product_and_bom,BOM line,bom_id + version + component_id,conversion_factor,int64,Conversion factor
+product_and_bom,BOM line,bom_id + version + component_id,gross_usage,float64,Gross usage
+product_and_bom,BOM line,bom_id + version + component_id,handling_loss_percent,float64,Handling loss percent
+product_and_bom,BOM line,bom_id + version + component_id,net_requirement,float64,Net requirement
+product_and_bom,BOM line,bom_id + version + component_id,sourcing_type,object,Sourcing type
+product_and_bom,BOM line,bom_id + version + component_id,lead_time_days,int64,Lead time days
+product_and_bom,BOM line,bom_id + version + component_id,unit_cost_PKR,float64,Unit cost pkr
+product_and_bom,BOM line,bom_id + version + component_id,MOQ,int64,Moq
+product_and_bom,BOM line,bom_id + version + component_id,criticality,object,Criticality
+product_and_bom,BOM line,bom_id + version + component_id,provenance_tag,object,Provenance tag
+product_and_bom,BOM line,bom_id + version + component_id,source_or_assumption,object,Source or assumption
+product_and_bom,BOM line,bom_id + version + component_id,low_base_high_range,object,Low base high range
+product_and_bom,BOM line,bom_id + version + component_id,output_sku,object,Output sku
+product_and_bom,BOM line,bom_id + version + component_id,provenance,object,Provenance
+policy_parameters,Item-location training statistics,series,series,object,Item ID and stocking site separated by |
+policy_parameters,Item-location training statistics,series,mean_daily,float64,Mean daily
+policy_parameters,Item-location training statistics,series,sd_daily,float64,Sd daily
+policy_parameters,Item-location training statistics,series,actual_lead_mean,float64,Actual lead mean
+policy_parameters,Item-location training statistics,series,actual_lead_sd,float64,Actual lead sd
+policy_parameters,Item-location training statistics,series,training_receipts,int64,Training receipts
+policy_parameters,Item-location training statistics,series,service_target,float64,Cycle-service planning target for ROP quantile
+policy_parameters,Item-location training statistics,series,z,float64,Normal quantile for target cycle service
+policy_parameters,Item-location training statistics,series,dlt,float64,Mean demand during lead time
+policy_parameters,Item-location training statistics,series,dlt_sd,float64,Standard deviation of demand during lead time
+policy_parameters,Item-location training statistics,series,safety_stock,float64,Safety stock
+policy_parameters,Item-location training statistics,series,raw_rop,float64,Unconstrained trigger before capacity cap
+policy_parameters,Item-location training statistics,series,rop,int64,Rop
+policy_parameters,Item-location training statistics,series,annual_demand,float64,Annual demand
+policy_parameters,Item-location training statistics,series,annual_holding_per_unit,float64,Annual holding per unit
+policy_parameters,Item-location training statistics,series,eoq,float64,Eoq
+policy_parameters,Item-location training statistics,series,lot,int64,Order lot in item UOM
+policy_parameters,Item-location training statistics,series,method,object,Method
+policy_parameters,Item-location training statistics,series,provenance,object,Provenance
+position_snapshot,Item-location at closing date,series,series,object,Item ID and stocking site separated by |
+position_snapshot,Item-location at closing date,series,item,object,Item
+position_snapshot,Item-location at closing date,series,site,object,Site
+position_snapshot,Item-location at closing date,series,region,object,Region
+position_snapshot,Item-location at closing date,series,uom,object,Uom
+position_snapshot,Item-location at closing date,series,closing,int64,Closing
+position_snapshot,Item-location at closing date,series,on_order,int64,"Outstanding ordered quantity at close, in item UOM"
+position_snapshot,Item-location at closing date,series,position,int64,Position
+position_snapshot,Item-location at closing date,series,aged,int64,Aged
+position_snapshot,Item-location at closing date,series,current_rop,int64,Current rop
+position_snapshot,Item-location at closing date,series,recommended_rop,int64,Recommended rop
+position_snapshot,Item-location at closing date,series,lot,int64,Order lot in item UOM
+position_snapshot,Item-location at closing date,series,alert,bool,Alert
+position_snapshot,Item-location at closing date,series,above_rop_plus_lot,int64,Above rop plus lot
+position_snapshot,Item-location at closing date,series,capacity_used,float64,Capacity used
+position_snapshot,Item-location at closing date,series,training_cv,float64,Training cv
+position_snapshot,Item-location at closing date,series,consumption_pkr,float64,Consumption pkr
+position_snapshot,Item-location at closing date,series,XYZ,object,Xyz
+position_snapshot,Item-location at closing date,series,days_supply,float64,Days supply
+position_snapshot,Item-location at closing date,series,stock_value_pkr,float64,Stock value pkr
+position_snapshot,Item-location at closing date,series,ABC,object,Abc
+position_snapshot,Item-location at closing date,series,provenance,object,Provenance
+scenario_results,Scenario × policy × item-location,scenario + policy + series,scenario,object,Scenario
+scenario_results,Scenario × policy × item-location,scenario + policy + series,policy,object,Policy
+scenario_results,Scenario × policy × item-location,scenario + policy + series,series,object,Item ID and stocking site separated by |
+scenario_results,Scenario × policy × item-location,scenario + policy + series,item,object,Item
+scenario_results,Scenario × policy × item-location,scenario + policy + series,region,object,Region
+scenario_results,Scenario × policy × item-location,scenario + policy + series,scope,object,Scope
+scenario_results,Scenario × policy × item-location,scenario + policy + series,demand_units,int64,Demand units
+scenario_results,Scenario × policy × item-location,scenario + policy + series,fulfilled_units,int64,Fulfilled units
+scenario_results,Scenario × policy × item-location,scenario + policy + series,lost_units,int64,Lost units
+scenario_results,Scenario × policy × item-location,scenario + policy + series,stockout_days,int64,Stockout days
+scenario_results,Scenario × policy × item-location,scenario + policy + series,used_days,int64,Used days
+scenario_results,Scenario × policy × item-location,scenario + policy + series,order_count,int64,Order count
+scenario_results,Scenario × policy × item-location,scenario + policy + series,avg_inventory_pkr,float64,Avg inventory pkr
+scenario_results,Scenario × policy × item-location,scenario + policy + series,usage_value_pkr,float64,Usage value pkr
+scenario_results,Scenario × policy × item-location,scenario + policy + series,shortage_exposure_pkr,float64,Shortage exposure pkr
+scenario_results,Scenario × policy × item-location,scenario + policy + series,relevant_cost_pkr,float64,Relevant cost pkr
+scenario_results,Scenario × policy × item-location,scenario + policy + series,rop,int64,Rop
+scenario_results,Scenario × policy × item-location,scenario + policy + series,lot,int64,Order lot in item UOM
+scenario_results,Scenario × policy × item-location,scenario + policy + series,provenance,object,Provenance
+monthly_dashboard,Month × policy × item-location,month + policy + series,month,object,Month
+monthly_dashboard,Month × policy × item-location,month + policy + series,policy,object,Policy
+monthly_dashboard,Month × policy × item-location,month + policy + series,series,object,Item ID and stocking site separated by |
+monthly_dashboard,Month × policy × item-location,month + policy + series,item,object,Item
+monthly_dashboard,Month × policy × item-location,month + policy + series,region,object,Region
+monthly_dashboard,Month × policy × item-location,month + policy + series,demand_value,float64,Demand value
+monthly_dashboard,Month × policy × item-location,month + policy + series,fulfilled_value,float64,Fulfilled value
+monthly_dashboard,Month × policy × item-location,month + policy + series,stockouts,int64,Series-days with any unfilled requirement
+monthly_dashboard,Month × policy × item-location,month + policy + series,avg_inventory_pkr,float64,Avg inventory pkr
+monthly_dashboard,Month × policy × item-location,month + policy + series,day_count,int64,Day count
+monthly_dashboard,Month × policy × item-location,month + policy + series,cost,float64,Cost
+monthly_dashboard,Month × policy × item-location,month + policy + series,pending_supply_stockouts,int64,Stockout series-days with outstanding on-order supply
+monthly_dashboard,Month × policy × item-location,month + policy + series,provenance,object,Provenance
+production_material_risk,Day × policy × component,date + policy + component,date,object,Date
+production_material_risk,Day × policy × component,date + policy + component,policy,object,Policy
+production_material_risk,Day × policy × component,date + policy + component,component,object,Component
+production_material_risk,Day × policy × component,date + policy + component,unfilled_component_units,int64,Unfilled component units
+production_material_risk,Day × policy × component,date + policy + component,uom,object,Uom
+production_material_risk,Day × policy × component,date + policy + component,provenance,object,Provenance

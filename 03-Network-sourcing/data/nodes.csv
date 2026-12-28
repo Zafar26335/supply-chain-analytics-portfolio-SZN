@@ -1,0 +1,22 @@
+node,name,kind,lat,lon,monthly_capacity_t,status,provenance
+KHI,Karachi plant,Plant,25.018,67.305,6650,Primary plant,REAL site identity; ASSUMED geocode and capacity
+PZU,Pezu plant,Plant,32.3,70.78,2700,Contingency supply,REAL site identity; ASSUMED geocode and capacity
+PORT,Karachi Port,Port,24.804,66.975,0,Context only; export terminal outside model,REAL site identity; ASSUMED geocode and capacity
+KWT,Karachi West DC,DC,24.925,66.983,2950,Existing-style assumed,ASSUMED modeled location
+HYD,Hyderabad DC,DC,25.396,68.365,3400,Existing-style assumed,ASSUMED modeled location
+KOR,Korangi DC,DC,24.835,67.159,3100,Candidate assumed,ASSUMED modeled location
+JAM,Jamshoro DC,DC,25.428,68.266,3850,Candidate assumed,ASSUMED modeled location
+THT,Thatta DC,DC,24.746,67.924,2450,Candidate assumed,ASSUMED modeled location
+BDN,Badin DC,DC,24.656,68.837,2300,Candidate assumed,ASSUMED modeled location
+KE,Karachi East,Demand zone,24.909,67.107,0,Illustrative area centroid,ASSUMED modeled location
+KW,Karachi West,Demand zone,24.947,66.976,0,Illustrative area centroid,ASSUMED modeled location
+KS,Karachi South,Demand zone,24.845,67.024,0,Illustrative area centroid,ASSUMED modeled location
+KC,Karachi Central,Demand zone,24.963,67.065,0,Illustrative area centroid,ASSUMED modeled location
+KO,Korangi,Demand zone,24.826,67.121,0,Illustrative area centroid,ASSUMED modeled location
+MA,Malir,Demand zone,24.895,67.209,0,Illustrative area centroid,ASSUMED modeled location
+HY,Hyderabad,Demand zone,25.394,68.372,0,Illustrative area centroid,ASSUMED modeled location
+JA,Jamshoro,Demand zone,25.429,68.267,0,Illustrative area centroid,ASSUMED modeled location
+TH,Thatta,Demand zone,24.747,67.925,0,Illustrative area centroid,ASSUMED modeled location
+BA,Badin,Demand zone,24.656,68.839,0,Illustrative area centroid,ASSUMED modeled location
+TA,Tando Allahyar,Demand zone,25.461,68.714,0,Illustrative area centroid,ASSUMED modeled location
+MT,Matiari,Demand zone,25.596,68.447,0,Illustrative area centroid,ASSUMED modeled location

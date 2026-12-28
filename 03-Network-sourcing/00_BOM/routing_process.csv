@@ -1,0 +1,8 @@
+step,operation,input,output,equipment_id
+10,Quarry and crush,LIME; CLAY; IRON,Sized minerals,CRUSHER
+20,Proportion and grind raw meal,Sized minerals,Dry raw meal,RAW-MILL
+30,"Preheat, calcine and sinter",Dry raw meal; FUEL,CLINKER; calcination mass loss,KILN
+40,Cool and store,CLINKER,Cooled clinker,COOLER
+50,Finish-grind and store,CLINKER; GYPSUM,Bulk OPC,FINISH-MILL
+60,"Pack, weigh and palletise",Bulk OPC; BAG,OPC50,PACKER
+70,Store and dispatch FIFO,OPC50,Dealer territory shipments,DISPATCH

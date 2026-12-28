@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucky Cement | Inventory analytics</title>
+<style>
+:root{font:16px system-ui;color:#102e3c;background:#f3f7f8}body{margin:0}header,main{max-width:1150px;margin:auto;padding:25px}header{background:#102e3c;color:white;max-width:none;padding-left:max(25px,calc((100vw - 1150px)/2))}h1{font-size:clamp(28px,4vw,48px);margin:8px 0}header p{margin:6px 0;color:#d2e3e7}article{background:white;border-radius:12px;padding:20px;margin:16px 0;overflow:auto}nav{display:flex;gap:8px;flex-wrap:wrap}button,select{font:inherit;padding:9px;border:1px solid #b7c9cd;border-radius:6px;background:white;color:#102e3c}button[aria-pressed=true]{background:#007f78;color:white}label{display:inline-flex;flex-direction:column;gap:4px;margin:12px 12px 0 0;font-size:.9rem}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}section div{padding:13px;background:#e7f3f2;border-radius:8px}strong{display:block;font-size:1.5rem;color:#00665e}table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}td,th{padding:8px;border-bottom:1px solid #dbe7e9}th{background:#edf4f5}svg{width:100%;height:auto;max-height:270px}.legend{font-size:.9rem;color:#4a6270}small{color:#4a6270}
+.story{border-left:4px solid #007f78}.story h2{margin:0 0 8px}.story p{margin:8px 0}.story p:last-child{font-weight:650}.bars{display:grid;gap:10px}.bar{display:grid;grid-template-columns:minmax(145px,1fr) 2fr minmax(100px,1fr);gap:10px;align-items:center;font-size:.9rem}.track{height:12px;background:#edf4f5;border-radius:3px}.track span{display:block;height:100%;border-radius:3px}@media(max-width:540px){.bar{grid-template-columns:minmax(105px,1fr) 1fr minmax(82px,1fr)}}
+.track{position:relative;display:flex}.track i{display:block;height:100%}.track .marker{position:absolute;width:3px;top:-3px;height:18px;background:#C66336}
+</style>
+<header><p>LUCKY CEMENT · PORTFOLIO MILESTONE 2</p><h1>Inventory management analytics</h1><p>Ordinary Portland Cement · 50 kg · Karachi/Sindh</p><p>Illustrative model built from public information and synthetic data. Not company internal data.</p></header>
+<main><nav aria-label="Dashboard roles"><button data-role="inventory">Inventory Manager</button><button data-role="operations">COO</button><button data-role="executive">CEO</button></nav>
+<label>Region<select id="region"><option value="">All regions</option></select></label><label>Item<select id="item"><option value="">All items</option></select></label><label>Scenario<select id="scenario"></select></label>
+<article class="story" aria-live="polite"><h2 id="storyTitle"></h2><p id="storyEvidence"></p><p id="storyDecision"></p></article><section id="cards" aria-live="polite"></section><article><h2 id="focus"></h2><p id="action"></p><div id="chart"></div></article><article><h2 id="detailTitle"></h2><div id="details"></div></article><small>Snapshot as of 30 September 2026. Policy evaluation period 1 October 2025 to 30 September 2026.</small></main>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id);
+const sum=(rows,key)=>rows.reduce((a,r)=>a+(r[key]||0),0);
+const n=x=>new Intl.NumberFormat("en",{maximumFractionDigits:0}).format(x);
+const pct=x=>Number.isFinite(x)?(100*x).toFixed(1)+"%":"—";
+const money=x=>"PKR "+(x/1e6).toFixed(2)+"m";
+const uniq=xs=>[...new Set(xs)];
+let role="inventory";
+for(const [id,values] of [["region",data.position.map(x=>x.region)],["item",data.position.map(x=>x.item)],["scenario",data.scenario.map(x=>x.scenario)]]){
+ for(const v of uniq(values))el(id).add(new Option(v,v));
+ el(id).addEventListener("change",render);
+}
+el("item").value="OPC50";
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{role=b.dataset.role;render()}));
+const tab=(head,rows)=>"<table><thead><tr>"+head.map(x=>"<th scope='col'>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(r=>"<tr>"+r.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+function render(){
+ document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.role===role));
+ el("scenario").disabled=role!=="executive";
+ const match=x=>(!el("region").value||el("region").value===x.region)&&(!el("item").value||el("item").value===x.item);
+ const pos=data.position.filter(match);const keys=new Set(pos.map(x=>x.series));
+ const select=(scenario,policy)=>data.scenario.filter(x=>match(x)&&x.scenario===scenario&&x.policy===policy);
+ const scenario=role==="executive"?el("scenario").value:"Base";
+ const b=select(scenario,"Baseline"),p=select(scenario,"Proposed");
+ const dealer=x=>x.item==="OPC50";
+ const fill=rows=>sum(rows.filter(dealer),"fulfilled_units")/sum(rows.filter(dealer),"demand_units");
+ const cards=(rows)=>el("cards").innerHTML=rows.map(([name,value])=>"<div>"+name+"<strong>"+value+"</strong></div>").join("");
+ if(!pos.length){for(const id of ["storyTitle","storyEvidence","storyDecision"])el(id).textContent="";cards([]);el("focus").textContent="No item-location series match";el("action").textContent="Change the region or item filter.";el("chart").innerHTML="";el("details").innerHTML="";el("detailTitle").textContent="";return}
+ const trends=data.trend.filter(match);
+ const months=uniq(trends.map(x=>x.month)).sort();
+ function trend(key,how,label){
+  const groups=["Baseline","Proposed"].map(a=>months.map(m=>how(trends.filter(r=>r.policy===a&&r.month===m),key)));
+  const all=groups.flat().filter(Number.isFinite);
+  if(!all.length)return "<p>No observations for this view.</p>";
+  let min=Math.min(...all),max=Math.max(...all); if(max===min){min-=1;max+=1}
+  const paths=groups.map((g,j)=>'<polyline fill="none" stroke-width="4" stroke="'+["#687d87","#007f78"][j]+'" points="'+g.map((v,i)=>(45+i*710/(months.length-1))+","+(141-112*(v-min)/(max-min))).join(" ")+'"/>');
+  return '<p class="legend">'+label+' · Baseline (gray), proposed (teal)</p><svg role="img" aria-label="'+label+'" viewBox="0 0 800 183"><path d="M45 29V141H755" fill="none" stroke="#a8bcc0"/>'+paths.join("")+'<text x="48" y="23">'+n(max)+'</text><text x="48" y="135">'+n(min)+'</text><text x="45" y="165">'+months[0]+'</text><text x="689" y="165">'+months.at(-1)+'</text></svg>';
+ }
+ const story=(title,evidence,decision)=>{
+  el("storyTitle").textContent=title;
+  el("storyEvidence").textContent=evidence;
+  el("storyDecision").textContent=decision;
+ };
+ const top=(group,key)=>[...group].sort((a,b)=>b[key]-a[key])[0];
+ const direction=x=>(x>=0?"+":"−")+money(Math.abs(x));
+ function bars(rows,unit){
+  const scale=Math.max(1,...rows.map(r=>Math.abs(r[1])));
+  return '<div class="bars">'+rows.map(([label,value,color])=>'<div class="bar"><span>'+label+'</span><span class="track"><span style="width:'+100*Math.abs(value)/scale+'%;background:'+color+'"></span></span><b>'+unit(value)+'</b></div>').join("")+'</div>';
+ }
+ function stockComposition(rows){
+  const scale=Math.max(...rows.map(x=>Math.max(x.position,x.recommended_rop)),1);
+  return '<h3>On hand and on order versus the trigger</h3><p class="legend">Gray is on hand, teal is on order, orange marks the reorder point. See the table below for quantities.</p><div class="bars">'+rows.map(x=>'<div class="bar"><span>'+x.series+'</span><span class="track" role="img" aria-label="'+n(x.closing)+' on hand, '+n(x.on_order)+' on order, ROP '+n(x.recommended_rop)+'"><i style="width:'+100*x.closing/scale+'%;background:#687d87"></i><i style="width:'+100*x.on_order/scale+'%;background:#007f78"></i><i class="marker" style="left:'+100*x.recommended_rop/scale+'%"></i></span><b>'+n(x.position)+' / '+n(x.recommended_rop)+' '+x.uom+'</b></div>').join("")+'</div>';
+ }
+ function serviceTradeoff(){
+  if(!p.some(dealer))return "";
+  const points=["90%","95%","98%"].map(target=>{
+   const rows=select("Service "+target,"Proposed").filter(dealer);
+   return {target,fill:100*fill(rows),stock:sum(rows,"avg_inventory_pkr")/1e6};
+  });
+  const left=Math.min(...points.map(x=>x.stock)),right=Math.max(...points.map(x=>x.stock));
+  const low=Math.min(...points.map(x=>x.fill)),high=Math.max(...points.map(x=>x.fill));
+  const xp=x=>left===right?400:110+580*(x-left)/(right-left);
+  const yp=y=>low===high?113:149-93*(y-low)/(high-low);
+  const path=points.map(x=>xp(x.stock)+","+yp(x.fill)).join(" ");
+  return '<h3>Service gained per increase in stock</h3><p class="legend">Three service design targets, with actual simulated fill and average depot stock.</p><svg role="img" aria-label="Modeled dealer fill versus average inventory in PKR million" viewBox="0 0 800 212"><path d="M70 33V164H743" fill="none" stroke="#a8bcc0"/><polyline fill="none" stroke="#007f78" stroke-width="3" points="'+path+'"/>'+points.map((x,i)=>'<circle cx="'+xp(x.stock)+'" cy="'+yp(x.fill)+'" r="5" fill="#007f78"/><text x="'+xp(x.stock)+'" y="'+(yp(x.fill)+(i===1?26:-13))+'" text-anchor="middle" font-size="15">'+x.target+' target · '+x.fill.toFixed(2)+'% fill</text><text x="'+xp(x.stock)+'" y="'+(184+(left===right?i*12:0))+'" text-anchor="middle" font-size="13">PKR '+x.stock.toFixed(2)+'m</text>').join("")+'</svg>';
+ }
+ if(role==="inventory"){
+  const queue=pos.filter(x=>x.alert).sort((a,b)=>Number(a.on_order>0)-Number(b.on_order>0)||(a.position-a.recommended_rop)/Math.max(a.recommended_rop,1)-(b.position-b.recommended_rop)/Math.max(b.recommended_rop,1));
+  const uncovered=queue.filter(x=>x.on_order===0);
+  const pending=queue.length-uncovered.length;
+  const first=uncovered[0]??queue[0];
+  story(queue.length?queue.length+" item-location positions need review":"All selected positions are above reorder point",
+    queue.length?uncovered.length+" have no inbound stock. "+pending+" already have supply on order but remain at or below the trigger.":"Check aging and excess while monitoring inbound deliveries.",
+    first?"Start with "+first.series+". "+(first.on_order?"Confirm the next receipt before adding supply.":"Check space and minimum order size before placing an order."):"Keep monitoring demand and receipt timing.");
+  cards([["Uncovered alerts",n(uncovered.length)],["Alerts with inbound supply",n(pending)],["Closing inventory value",money(sum(pos,"stock_value_pkr"))]]);
+  el("focus").textContent="Replenishment priority";
+  el("action").textContent="Ranked by inbound coverage, then by percentage below the trigger. Percentages allow comparison across item units.";
+  el("chart").innerHTML=queue.length?bars(queue.map(x=>[x.series,100*(x.recommended_rop-x.position)/Math.max(x.recommended_rop,1),x.on_order?'#007f78':'#C66336']),x=>x.toFixed(1)+"% below")+(queue.every(x=>x.uom===queue[0].uom)?stockComposition(queue):""):"<p>No alerts in this selection.</p>";
+  el("detailTitle").textContent="Stock position and proposed order settings";
+  el("details").innerHTML=tab(["Item / site","Class","Closing","On order","Position","Current ROP","Proposed ROP","Gap to ROP","Lot","Aged","Excess","Action"],[...queue,...pos.filter(x=>!x.alert)].map(x=>[x.series+" ("+x.uom+")",x.ABC+"/"+x.XYZ,n(x.closing),n(x.on_order),n(x.position),n(x.current_rop),n(x.recommended_rop),n(x.position-x.recommended_rop),n(x.lot),n(x.aged),n(x.above_rop_plus_lot),x.alert?(x.on_order?"Confirm receipt":"Review order"):"Monitor"]));
+ }else if(role==="operations"){
+  const dealerB=b.filter(dealer),dealerP=p.filter(dealer);
+  const regions=uniq(dealerP.map(x=>x.region)).map(region=>({region,stockout_days:sum(dealerP.filter(x=>x.region===region),"stockout_days")}));
+  const worst=top(regions,"stockout_days");
+  const plant=data.risks.filter(x=>x.policy==="Proposed"&&keys.has(x.component+"|KHI-PLANT"));
+  const riskDays=uniq(plant.map(x=>x.date)).length;
+  const baseRiskDays=uniq(data.risks.filter(x=>x.policy==="Baseline"&&keys.has(x.component+"|KHI-PLANT")).map(x=>x.date)).length;
+  const riskChange=n(baseRiskDays)+" → "+n(riskDays);
+  const baseDays=sum(dealerB,"stockout_days"),proposedDays=sum(dealerP,"stockout_days");
+  story(dealerP.length?"Daily review changes dealer stockout exposure":"Check plant material exposure before releasing production",
+    dealerP.length?"Stockout series-days move from "+n(baseDays)+" to "+n(proposedDays)+". "+(worst?.stockout_days?worst.region+" has the most remaining ("+n(worst.stockout_days)+").":"No dealer stockouts remain in this selection."):"Flagged material-risk dates move from "+n(baseRiskDays)+" to "+n(riskDays)+" for the selected inputs. These flag possible interruptions.",
+    dealerP.length?"Investigate remaining stockouts and compare them with overdue receipts. Use All items to add the plant exposure view.":"Review dates with unfilled component demand and confirm available material.");
+  const stressed=select("Supplier disruption","Proposed");
+  cards(dealerP.length?[["Dealer fill, baseline → proposed",pct(fill(b))+" → "+pct(fill(p))],["Proposed fill under supplier disruption",pct(fill(stressed))],["Plant risk dates, baseline → proposed",riskChange]]:[["Stockout series-days, baseline → proposed",n(sum(b,"stockout_days"))+" → "+n(sum(p,"stockout_days"))],["Material-risk dates, baseline → proposed",riskChange]]);
+  el("focus").textContent="How the stockout pattern changes over time";
+  el("action").textContent="Compare the monthly pattern with remaining dealer stockouts by region. Plant shortages are indicators of material exposure.";
+  el("chart").innerHTML=trend("stockouts",sum,"Stockout series-days")+
+   (regions.some(x=>x.stockout_days)?'<h3>Where dealer stockouts remain</h3>'+bars(regions.filter(x=>x.stockout_days).sort((a,b)=>b.stockout_days-a.stockout_days).map(x=>[x.region,x.stockout_days,'#C66336']),n):'');
+  el("detailTitle").textContent="Baseline exception indicators and receipt reliability";
+  const ex=data.exceptions.filter(x=>keys.has(x.series)&&x.event==="stockout");
+  const causes=uniq(ex.map(x=>x.proxy_cause)).map(s=>[s,n(sum(ex.filter(x=>x.proxy_cause===s),"size"))]);
+  el("details").innerHTML=tab(["Baseline stockout indicator, holdout","Series-days"],causes)+tab(["Series","Full receipts, full history","On-time full receipts","Mean actual lead days"],data.suppliers.filter(x=>keys.has(x.series)).map(x=>[x.series,n(x.eligible),x.on_time===null?"—":pct(x.on_time),x.actual_mean_days===null?"—":x.actual_mean_days.toFixed(1)]));
+ }else{
+  const stock=sum(p,"avg_inventory_pkr")-sum(b,"avg_inventory_pkr");
+  const cost=sum(p,"relevant_cost_pkr")-sum(b,"relevant_cost_pkr");
+  const penalty=sum(p,"shortage_exposure_pkr")-sum(b,"shortage_exposure_pkr");
+  const lost=sum(b,"lost_units")-sum(p,"lost_units");
+  const breakEven=pos.every(dealer)&&lost>0&&(cost-penalty)>0?(cost-penalty)/lost:null;
+  const turns=sum(p,"usage_value_pkr")/sum(p,"avg_inventory_pkr");
+  story("Decide how much cash to commit under "+scenario,
+   "The proposed policy changes average stock by "+direction(stock)+" and annual relevant cost by "+direction(cost)+". "+(breakEven?"The modeled cost advantage breaks even at about PKR "+n(breakEven)+" per lost bag.":"Review the modeled shortage penalties and other operating costs below."),
+   "Set an inventory-value cap before the pilot. Compare the 90%, 95% and 98% service design targets and verify the cost of an unfilled order.");
+  cards([["Service, baseline → proposed",pct(fill(b))+" → "+pct(fill(p))],["Average stock change",direction(stock)],["Cost change",direction(cost)],["Proposed inventory turns",Number.isFinite(turns)?turns.toFixed(1)+"×":"—"]]);
+  el("focus").textContent="What drives the cost change";
+  el("action").textContent="These bars show the change from the baseline for the selected scenario. Shortage penalties are modeled exposure.";
+  el("chart").innerHTML=bars([["Shortage penalties",penalty,'#007f78'],["Other relevant costs",cost-penalty,'#C66336'],["Net relevant cost",cost,'#102e3c']],direction)+
+    serviceTradeoff()+'<h3>Base-case monthly context</h3>'+trend("cost",(rows,k)=>sum(rows,k)/1e6,"Monthly relevant cost, PKR million");
+  el("detailTitle").textContent="Compare the service and cash trade-off across scenarios";
+  el("details").innerHTML=tab(["Scenario","Baseline dealer fill","Proposed dealer fill","Proposed avg. stock","Change in avg. stock","Change in relevant cost"],uniq(data.scenario.map(x=>x.scenario)).map(s=>{const x=select(s,"Baseline"),y=select(s,"Proposed");return [s,pct(fill(x)),pct(fill(y)),money(sum(y,"avg_inventory_pkr")),direction(sum(y,"avg_inventory_pkr")-sum(x,"avg_inventory_pkr")),direction(sum(y,"relevant_cost_pkr")-sum(x,"relevant_cost_pkr"))]}));
+ }
+}
+render();
+</script></html>

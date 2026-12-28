@@ -1,0 +1,109 @@
+lane,origin,destination,mode,road_km,hours,feasible,service_limit_h,distance_basis,provenance
+KHI-KE,KHI,KE,Direct,29.7,4.57,1,30.0,Estimated great-circle × circuity,ASSUMED
+KHI-KW,KHI,KW,Direct,43.3,4.83,1,30.0,Estimated great-circle × circuity,ASSUMED
+KHI-KS,KHI,KS,Direct,43.5,4.84,1,30.0,Estimated great-circle × circuity,ASSUMED
+KHI-KC,KHI,KC,Direct,31.7,4.61,1,30.0,Estimated great-circle × circuity,ASSUMED
+KHI-KO,KHI,KO,Direct,35.9,4.69,1,30.0,Estimated great-circle × circuity,ASSUMED
+KHI-MA,KHI,MA,Direct,21.3,4.41,1,30.0,Estimated great-circle × circuity,ASSUMED
+KHI-HY,KHI,HY,Direct,146.3,6.81,1,48.0,Estimated great-circle × circuity,ASSUMED
+KHI-JA,KHI,JA,Direct,135.9,6.61,1,48.0,Estimated great-circle × circuity,ASSUMED
+KHI-TH,KHI,TH,Direct,88.2,5.7,1,48.0,Estimated great-circle × circuity,ASSUMED
+KHI-BA,KHI,BA,Direct,203.1,7.91,1,48.0,Estimated great-circle × circuity,ASSUMED
+KHI-TA,KHI,TA,Direct,190.5,7.66,1,48.0,Estimated great-circle × circuity,ASSUMED
+KHI-MT,KHI,MT,Direct,167.1,7.21,1,48.0,Estimated great-circle × circuity,ASSUMED
+PZU-KE,PZU,KE,Direct,1210.2,27.27,1,30.0,Estimated great-circle × circuity,ASSUMED
+PZU-KW,PZU,KW,Direct,1212.0,27.31,1,30.0,Estimated great-circle × circuity,ASSUMED
+PZU-KS,PZU,KS,Direct,1223.5,27.53,1,30.0,Estimated great-circle × circuity,ASSUMED
+PZU-KC,PZU,KC,Direct,1205.0,27.17,1,30.0,Estimated great-circle × circuity,ASSUMED
+PZU-KO,PZU,KO,Direct,1221.0,27.48,1,30.0,Estimated great-circle × circuity,ASSUMED
+PZU-MA,PZU,MA,Direct,1206.9,27.21,1,30.0,Estimated great-circle × circuity,ASSUMED
+PZU-HY,PZU,HY,Direct,1083.8,24.84,1,48.0,Estimated great-circle × circuity,ASSUMED
+PZU-JA,PZU,JA,Direct,1082.9,24.83,1,48.0,Estimated great-circle × circuity,ASSUMED
+PZU-TH,PZU,TH,Direct,1194.5,26.97,1,48.0,Estimated great-circle × circuity,ASSUMED
+PZU-BA,PZU,BA,Direct,1175.6,26.61,1,48.0,Estimated great-circle × circuity,ASSUMED
+PZU-TA,PZU,TA,Direct,1061.9,24.42,1,48.0,Estimated great-circle × circuity,ASSUMED
+PZU-MT,PZU,MT,Direct,1051.9,24.23,1,48.0,Estimated great-circle × circuity,ASSUMED
+KHI-KWT,KHI,KWT,Linehaul,43.3,9.83,1,,Estimated great-circle × circuity,ASSUMED
+KHI-HYD,KHI,HYD,Linehaul,145.6,11.8,1,,Estimated great-circle × circuity,ASSUMED
+KHI-KOR,KHI,KOR,Linehaul,31.9,9.61,1,,Estimated great-circle × circuity,ASSUMED
+KHI-JAM,KHI,JAM,Linehaul,135.7,11.61,1,,Estimated great-circle × circuity,ASSUMED
+KHI-THT,KHI,THT,Linehaul,88.1,10.69,1,,Estimated great-circle × circuity,ASSUMED
+KHI-BDN,KHI,BDN,Linehaul,202.9,12.9,1,,Estimated great-circle × circuity,ASSUMED
+PZU-KWT,PZU,KWT,Linehaul,1214.6,32.36,1,,Estimated great-circle × circuity,ASSUMED
+PZU-HYD,PZU,HYD,Linehaul,1083.8,29.84,1,,Estimated great-circle × circuity,ASSUMED
+PZU-KOR,PZU,KOR,Linehaul,1217.8,32.42,1,,Estimated great-circle × circuity,ASSUMED
+PZU-JAM,PZU,JAM,Linehaul,1083.1,29.83,1,,Estimated great-circle × circuity,ASSUMED
+PZU-THT,PZU,THT,Linehaul,1194.7,31.98,1,,Estimated great-circle × circuity,ASSUMED
+PZU-BDN,PZU,BDN,Linehaul,1175.7,31.61,1,,Estimated great-circle × circuity,ASSUMED
+KWT-KE,KWT,KE,Final mile,16.0,4.36,1,30.0,Estimated great-circle × circuity,ASSUMED
+KWT-KW,KWT,KW,Final mile,8.0,4.18,1,30.0,Estimated great-circle × circuity,ASSUMED
+KWT-KS,KWT,KS,Final mile,12.5,4.28,1,30.0,Estimated great-circle × circuity,ASSUMED
+KWT-KC,KWT,KC,Final mile,11.8,4.27,1,30.0,Estimated great-circle × circuity,ASSUMED
+KWT-KO,KWT,KO,Final mile,22.5,4.51,1,30.0,Estimated great-circle × circuity,ASSUMED
+KWT-MA,KWT,MA,Final mile,29.3,4.67,1,30.0,Estimated great-circle × circuity,ASSUMED
+KWT-HY,KWT,HY,Final mile,189.5,8.31,1,48.0,Estimated great-circle × circuity,ASSUMED
+KWT-JA,KWT,JA,Final mile,178.9,8.07,1,48.0,Estimated great-circle × circuity,ASSUMED
+KWT-TH,KWT,TH,Final mile,123.3,6.8,1,48.0,Estimated great-circle × circuity,ASSUMED
+KWT-BA,KWT,BA,Final mile,241.0,9.48,1,48.0,Estimated great-circle × circuity,ASSUMED
+KWT-TA,KWT,TA,Final mile,233.8,9.31,1,48.0,Estimated great-circle × circuity,ASSUMED
+KWT-MT,KWT,MT,Final mile,209.6,8.76,1,48.0,Estimated great-circle × circuity,ASSUMED
+HYD-KE,HYD,KE,Final mile,174.9,7.97,1,30.0,Estimated great-circle × circuity,ASSUMED
+HYD-KW,HYD,KW,Final mile,188.5,8.28,1,30.0,Estimated great-circle × circuity,ASSUMED
+HYD-KS,HYD,KS,Final mile,188.3,8.28,1,30.0,Estimated great-circle × circuity,ASSUMED
+HYD-KC,HYD,KC,Final mile,177.0,8.02,1,30.0,Estimated great-circle × circuity,ASSUMED
+HYD-KO,HYD,KO,Final mile,178.3,8.05,1,30.0,Estimated great-circle × circuity,ASSUMED
+HYD-MA,HYD,MA,Final mile,163.8,7.72,1,30.0,Estimated great-circle × circuity,ASSUMED
+HYD-HY,HYD,HY,Final mile,8.0,4.18,1,48.0,Estimated great-circle × circuity,ASSUMED
+HYD-JA,HYD,JA,Final mile,13.3,4.3,1,48.0,Estimated great-circle × circuity,ASSUMED
+HYD-TH,HYD,TH,Final mile,107.6,6.45,1,48.0,Estimated great-circle × circuity,ASSUMED
+HYD-BA,HYD,BA,Final mile,120.8,6.75,1,48.0,Estimated great-circle × circuity,ASSUMED
+HYD-TA,HYD,TA,Final mile,45.4,5.03,1,48.0,Estimated great-circle × circuity,ASSUMED
+HYD-MT,HYD,MT,Final mile,30.1,4.68,1,48.0,Estimated great-circle × circuity,ASSUMED
+KOR-KE,KOR,KE,Final mile,12.4,4.28,1,30.0,Estimated great-circle × circuity,ASSUMED
+KOR-KW,KOR,KW,Final mile,28.3,4.64,1,30.0,Estimated great-circle × circuity,ASSUMED
+KOR-KS,KOR,KS,Final mile,17.4,4.4,1,30.0,Estimated great-circle × circuity,ASSUMED
+KOR-KC,KOR,KC,Final mile,21.7,4.49,1,30.0,Estimated great-circle × circuity,ASSUMED
+KOR-KO,KOR,KO,Final mile,8.0,4.18,1,30.0,Estimated great-circle × circuity,ASSUMED
+KOR-MA,KOR,MA,Final mile,10.6,4.24,1,30.0,Estimated great-circle × circuity,ASSUMED
+KOR-HY,KOR,HY,Final mile,174.0,7.95,1,48.0,Estimated great-circle × circuity,ASSUMED
+KOR-JA,KOR,JA,Final mile,164.6,7.74,1,48.0,Estimated great-circle × circuity,ASSUMED
+KOR-TH,KOR,TH,Final mile,99.0,6.25,1,48.0,Estimated great-circle × circuity,ASSUMED
+KOR-BA,KOR,BA,Final mile,216.9,8.93,1,48.0,Estimated great-circle × circuity,ASSUMED
+KOR-TA,KOR,TA,Final mile,217.5,8.94,1,48.0,Estimated great-circle × circuity,ASSUMED
+KOR-MT,KOR,MT,Final mile,196.5,8.47,1,48.0,Estimated great-circle × circuity,ASSUMED
+JAM-KE,JAM,KE,Final mile,165.3,7.76,1,30.0,Estimated great-circle × circuity,ASSUMED
+JAM-KW,JAM,KW,Final mile,178.3,8.05,1,30.0,Estimated great-circle × circuity,ASSUMED
+JAM-KS,JAM,KS,Final mile,178.9,8.07,1,30.0,Estimated great-circle × circuity,ASSUMED
+JAM-KC,JAM,KC,Final mile,166.9,7.79,1,30.0,Estimated great-circle × circuity,ASSUMED
+JAM-KO,JAM,KO,Final mile,169.3,7.85,1,30.0,Estimated great-circle × circuity,ASSUMED
+JAM-MA,JAM,MA,Final mile,154.7,7.52,1,30.0,Estimated great-circle × circuity,ASSUMED
+JAM-HY,JAM,HY,Final mile,14.3,4.33,1,48.0,Estimated great-circle × circuity,ASSUMED
+JAM-JA,JAM,JA,Final mile,8.0,4.18,1,48.0,Estimated great-circle × circuity,ASSUMED
+JAM-TH,JAM,TH,Final mile,105.6,6.4,1,48.0,Estimated great-circle × circuity,ASSUMED
+JAM-BA,JAM,BA,Final mile,131.4,6.99,1,48.0,Estimated great-circle × circuity,ASSUMED
+JAM-TA,JAM,TA,Final mile,57.3,5.3,1,48.0,Estimated great-circle × circuity,ASSUMED
+JAM-MT,JAM,MT,Final mile,33.1,4.75,1,48.0,Estimated great-circle × circuity,ASSUMED
+THT-KE,THT,KE,Final mile,107.2,6.44,1,30.0,Estimated great-circle × circuity,ASSUMED
+THT-KW,THT,KW,Final mile,124.8,6.84,1,30.0,Estimated great-circle × circuity,ASSUMED
+THT-KS,THT,KS,Final mile,116.2,6.64,1,30.0,Estimated great-circle × circuity,ASSUMED
+THT-KC,THT,KC,Final mile,114.3,6.6,1,30.0,Estimated great-circle × circuity,ASSUMED
+THT-KO,THT,KO,Final mile,103.6,6.35,1,30.0,Estimated great-circle × circuity,ASSUMED
+THT-MA,THT,MA,Final mile,94.0,6.14,1,30.0,Estimated great-circle × circuity,ASSUMED
+THT-HY,THT,HY,Final mile,108.0,6.45,1,48.0,Estimated great-circle × circuity,ASSUMED
+THT-JA,THT,JA,Final mile,106.0,6.41,1,48.0,Estimated great-circle × circuity,ASSUMED
+THT-TH,THT,TH,Final mile,8.0,4.18,1,48.0,Estimated great-circle × circuity,ASSUMED
+THT-BA,THT,BA,Final mile,118.1,6.68,1,48.0,Estimated great-circle × circuity,ASSUMED
+THT-TA,THT,TA,Final mile,142.8,7.25,1,48.0,Estimated great-circle × circuity,ASSUMED
+THT-MT,THT,MT,Final mile,137.4,7.12,1,48.0,Estimated great-circle × circuity,ASSUMED
+BDN-KE,BDN,KE,Final mile,224.7,9.11,1,30.0,Estimated great-circle × circuity,ASSUMED
+BDN-KW,BDN,KW,Final mile,242.1,9.5,1,30.0,Estimated great-circle × circuity,ASSUMED
+BDN-KS,BDN,KS,Final mile,234.0,9.32,1,30.0,Estimated great-circle × circuity,ASSUMED
+BDN-KC,BDN,KC,Final mile,231.2,9.25,1,30.0,Estimated great-circle × circuity,ASSUMED
+BDN-KO,BDN,KO,Final mile,221.4,9.03,1,30.0,Estimated great-circle × circuity,ASSUMED
+BDN-MA,BDN,MA,Final mile,211.5,8.81,1,30.0,Estimated great-circle × circuity,ASSUMED
+BDN-HY,BDN,HY,Final mile,120.0,6.73,1,48.0,Estimated great-circle × circuity,ASSUMED
+BDN-JA,BDN,JA,Final mile,131.3,6.98,1,48.0,Estimated great-circle × circuity,ASSUMED
+BDN-TH,BDN,TH,Final mile,117.7,6.68,1,48.0,Estimated great-circle × circuity,ASSUMED
+BDN-BA,BDN,BA,Final mile,8.0,4.18,1,48.0,Estimated great-circle × circuity,ASSUMED
+BDN-TA,BDN,TA,Final mile,114.8,6.61,1,48.0,Estimated great-circle × circuity,ASSUMED
+BDN-MT,BDN,MT,Final mile,141.8,7.22,1,48.0,Estimated great-circle × circuity,ASSUMED

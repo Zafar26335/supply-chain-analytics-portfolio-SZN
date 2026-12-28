@@ -1,0 +1,18 @@
+test,result
+po_lines → pr_lines,PASS
+pr_lines → pr_headers,PASS
+supplier_bids → rfq_events,PASS
+sourcing_awards → supplier_bids,PASS
+po_lines → sourcing_awards,PASS
+grn_lines → po_lines,PASS
+invoice_lines → grn_lines,PASS
+payment_allocations → invoice_headers,PASS
+ncr_cases → quality_inspections,PASS
+Invoice net reconciles,PASS
+Cash paid reconciles,PASS
+Net credits reconciles,PASS
+Accepted quantity reconciles,PASS
+PO release volume equals monthly BOM and maintenance requirements,PASS
+"10,000 unique lines and receipt balance",PASS
+Payments before cutoff,PASS
+Three way exceptions exceed tolerance,PASS

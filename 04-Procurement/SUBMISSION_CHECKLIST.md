@@ -3,7 +3,7 @@
 | Deliverable | Where to review it |
 |---|---|
 | Recommendation and scenario economics | [Management memo](docs/Management_Recommendation.pdf) · [Scenario comparison](data/scenario_results.csv) |
-| Dashboard views for Procurement, COO and CEO | [Interactive dashboard](dashboards/Procurement_Dashboards.html) · [PDF previews](dashboards/Dashboard_Previews.pdf) |
+| Dashboard views for Procurement, COO and CEO | [Open dashboard](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/04-Procurement/dashboards/Procurement_Dashboards.html) · [PDF previews](dashboards/Dashboard_Previews.pdf) |
 | Auditable model and import steps | [Excel workbook](workbook/Lucky_Cement_M4_Procurement.xlsx) · [Power Query refresh](workbook/Refresh.md) |
 | Product definition and material requirements | [BOM review](00_BOM/Review.md) · [Requirements for 1,000 bags](00_BOM/requirements_1000.csv) |
 | Evidence, assumptions and limitations | [Evidence and assumptions](docs/Evidence_and_Assumptions.md) |

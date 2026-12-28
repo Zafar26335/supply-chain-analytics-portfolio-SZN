@@ -6,7 +6,7 @@ A three-year synthetic inventory model covering 24 OPC stocking points and 8 pla
 | Open | Contents |
 |---|---|
 | [Management recommendation](docs/Management_Recommendation.pdf) | Decision, cost and working-capital trade-off, sensitivity |
-| [Interactive dashboards](dashboards/Inventory_Dashboards.html) | Download and open in a web browser to filter by role, region, item and scenario |
+| [Open dashboard](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/02-Inventory/dashboards/Inventory_Dashboards.html) | Filter by role, region, item and scenario |
 | [Excel analysis](workbook/Lucky_Cement_M2_Inventory.xlsx) | Formulas, policy reconciliation, scenarios, imported report tables |
 | [Approved BOM workbook](00_BOM/Lucky_Cement_BOM_v1.0.xlsx) | Version 1.0, explosion for 1,000 bags, routing, equipment and sourcing |
 | [Evidence and assumptions](00_BOM/Review.md) | Public evidence, process and input boundaries |

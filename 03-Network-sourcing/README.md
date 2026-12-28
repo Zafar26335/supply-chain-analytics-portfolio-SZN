@@ -8,7 +8,7 @@ MGT-353 · Portfolio Milestone 3 · Ordinary Portland Cement, 50 kg · Karachi/S
 | Open | Contents |
 |---|---|
 | [Management recommendation](docs/Management_Recommendation.pdf) | Decision, case economics, break-even considerations and rollout gate |
-| [Interactive dashboards](dashboards/Distribution_Dashboards.html) | Download from GitHub or extract ZIP and open in a browser. Uses no external services. |
+| [Open dashboard](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/03-Network-sourcing/dashboards/Distribution_Dashboards.html) | Explore lane performance, capacity and redesign scenarios. |
 | [Excel analysis](workbook/Lucky_Cement_M3_Distribution.xlsx) | Scenario and cost reconciliation, capacity tables, worked Solver model and import audit |
 | [Power Query and Solver](workbook/Power_Query_and_Solver.md) | Desktop setup and verification instructions |
 | [Public evidence and assumptions](docs/Evidence_and_Assumptions.md) · [Network map](docs/Network_Map.png) | Company evidence, candidate sites and model boundaries |

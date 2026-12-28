@@ -7,7 +7,7 @@ Syed Zafar Naveed · MGT-353 · Portfolio Milestone 4 · OPC 50 kg · Karachi
 |---|---|
 | [Management recommendation](docs/Management_Recommendation.pdf) | Decision economics, risk, break-even and validation before deployment |
 | [Excel workbook](workbook/Lucky_Cement_M4_Procurement.xlsx) | 10,000-line purchasing audit, monthly spend, supplier scorecards, NCRs, exceptions and scenario reconciliation |
-| [Interactive dashboards](dashboards/Procurement_Dashboards.html) · [PDF previews](dashboards/Dashboard_Previews.pdf) | Download and open the HTML in a browser to use role, item, year and scenario filters |
+| [Open dashboard](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/04-Procurement/dashboards/Procurement_Dashboards.html) · [PDF previews](dashboards/Dashboard_Previews.pdf) | Filter by role, item, year and scenario |
 | [BOM and approval](00_BOM/Review.md) · [Assumptions](docs/Evidence_and_Assumptions.md) | Product scope, earlier approval and information provenance |
 | [KPI and relationship guide](docs/KPIs_and_Model.md) · [Field dictionary](docs/data_dictionary.csv) | Grain, definitions, exclusions and scenario design |
 | [Validation](docs/validation.csv) · [Independent checks](docs/Independent_Checks.md) · [AI log](docs/AI_Use_Log.md) | Executed controls and reconciliation |

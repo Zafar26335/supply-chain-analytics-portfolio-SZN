@@ -1,0 +1,17 @@
+# Data
+
+- [costs and policy](costs_and_policy.csv)
+- [demand daily](demand_daily.csv)
+- [exceptions](exceptions.csv)
+- [inventory daily](inventory_daily.csv)
+- [monthly dashboard](monthly_dashboard.csv)
+- [policy parameters](policy_parameters.csv)
+- [position snapshot](position_snapshot.csv)
+- [product and bom](product_and_bom.csv)
+- [production material risk](production_material_risk.csv)
+- [production plan](production_plan.csv)
+- [replenishment orders](replenishment_orders.csv)
+- [replenishment receipts](replenishment_receipts.csv)
+- [scenario results](scenario_results.csv)
+- [sites and locations](sites_and_locations.csv)
+- [suppliers and lead times](suppliers_and_lead_times.csv)

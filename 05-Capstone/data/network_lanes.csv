@@ -1,0 +1,5 @@
+plant,market,share,km,cost,mode,co2
+Karachi,South domestic,0.36,180,15,Road,0.09
+Karachi,Sea export – port,0.2,45,18,Road to port,0.09
+Pezu,North domestic,0.38,250,14,Road,0.09
+Pezu,Regional export / alternative,0.06,370,15,Road,0.09

@@ -1,0 +1,221 @@
+fy,field,sheet,cell,value
+2022,local_kt,Operating Schedules,C30,7288.0
+2022,export_kt,Operating Schedules,C36,1792.0
+2022,dispatch_kt,Operating Schedules,C38,9080.0
+2022,production_kt,Operating Schedules,C116,8284.0
+2022,capacity_kt,Operating Schedules,C117,
+2022,industry_kt,Operating Schedules,C19,52895.0
+2022,revenue_kpkr,IS,C10,81093525.0
+2022,cogs_signed_kpkr,IS,C11,-58541684.0
+2022,gross_profit_kpkr,IS,C12,22551841.0
+2022,distribution_signed_kpkr,IS,C13,-4764574.0
+2022,pat_kpkr,IS,C23,15298618.0
+2022,stores_kpkr,Operating Schedules,C240,11206843.0
+2022,stock_kpkr,Operating Schedules,C241,7171364.0
+2022,receivables_kpkr,Operating Schedules,C242,3522931.0
+2022,payables_kpkr,Operating Schedules,C245,23191483.0
+2022,working_capital_kpkr,Operating Schedules,C255,3688510.0
+2022,fuel_power_kpkr,Operating Schedules,C82,44020800.0
+2022,raw_kpkr,Operating Schedules,C80,3717639.0
+2022,packing_kpkr,Operating Schedules,C81,4789033.0
+2022,spares_used_kpkr,Operating Schedules,C83,2166461.0
+2022,variable_cost_kpkr,Operating Schedules,C109,52786561.0
+2022,fx_pkr_usd,Assumptions,C11,177.55
+2023,local_kt,Operating Schedules,D30,6203.0
+2023,export_kt,Operating Schedules,D36,1170.0
+2023,dispatch_kt,Operating Schedules,D38,7373.0
+2023,production_kt,Operating Schedules,D116,7059.899
+2023,capacity_kt,Operating Schedules,D117,
+2023,industry_kt,Operating Schedules,D19,44584.0
+2023,revenue_kpkr,IS,D10,95832147.0
+2023,cogs_signed_kpkr,IS,D11,-69771469.0
+2023,gross_profit_kpkr,IS,D12,26060678.0
+2023,distribution_signed_kpkr,IS,D13,-5326894.0
+2023,pat_kpkr,IS,D23,13725814.0
+2023,stores_kpkr,Operating Schedules,D240,14084018.0
+2023,stock_kpkr,Operating Schedules,D241,6048507.0
+2023,receivables_kpkr,Operating Schedules,D242,5089667.0
+2023,payables_kpkr,Operating Schedules,D245,29918702.0
+2023,working_capital_kpkr,Operating Schedules,D255,2255080.0
+2023,fuel_power_kpkr,Operating Schedules,D82,47273474.0
+2023,raw_kpkr,Operating Schedules,D80,3936525.0
+2023,packing_kpkr,Operating Schedules,D81,5148950.0
+2023,spares_used_kpkr,Operating Schedules,D83,2087830.0
+2023,variable_cost_kpkr,Operating Schedules,D109,56793820.0
+2023,fx_pkr_usd,Assumptions,D11,222.92
+2024,local_kt,Operating Schedules,E30,6266.26
+2024,export_kt,Operating Schedules,E36,2199.0
+2024,dispatch_kt,Operating Schedules,E38,8465.26
+2024,production_kt,Operating Schedules,E116,7476.465
+2024,capacity_kt,Operating Schedules,E117,15300.0
+2024,industry_kt,Operating Schedules,E19,45296.0
+2024,revenue_kpkr,IS,E10,115324942.0
+2024,cogs_signed_kpkr,IS,E11,-76520370.0
+2024,gross_profit_kpkr,IS,E12,38804572.0
+2024,distribution_signed_kpkr,IS,E13,-7773885.0
+2024,pat_kpkr,IS,E23,28106539.0
+2024,stores_kpkr,Operating Schedules,E240,14591821.0
+2024,stock_kpkr,Operating Schedules,E241,8505426.0
+2024,receivables_kpkr,Operating Schedules,E242,6932479.0
+2024,payables_kpkr,Operating Schedules,E245,30006625.0
+2024,working_capital_kpkr,Operating Schedules,E255,4537111.0
+2024,fuel_power_kpkr,Operating Schedules,E82,52958060.0
+2024,raw_kpkr,Operating Schedules,E80,5534490.0
+2024,packing_kpkr,Operating Schedules,E81,5984407.0
+2024,spares_used_kpkr,Operating Schedules,E83,3133951.0
+2024,variable_cost_kpkr,Operating Schedules,E109,65073426.0
+2024,fx_pkr_usd,Assumptions,E11,296.0
+2025,local_kt,Operating Schedules,F30,5918.0
+2025,export_kt,Operating Schedules,F36,3372.0
+2025,dispatch_kt,Operating Schedules,F38,9290.0
+2025,production_kt,Operating Schedules,F116,7162.977
+2025,capacity_kt,Operating Schedules,F117,15300.0
+2025,industry_kt,Operating Schedules,F19,47150.0
+2025,revenue_kpkr,IS,F10,124511744.0
+2025,cogs_signed_kpkr,IS,F11,-81827060.0
+2025,gross_profit_kpkr,IS,F12,42684684.0
+2025,distribution_signed_kpkr,IS,F13,-8972815.0
+2025,pat_kpkr,IS,F23,33092162.0
+2025,stores_kpkr,Operating Schedules,F240,19895130.0
+2025,stock_kpkr,Operating Schedules,F241,4774577.0
+2025,receivables_kpkr,Operating Schedules,F242,6353194.0
+2025,payables_kpkr,Operating Schedules,F245,27300919.0
+2025,working_capital_kpkr,Operating Schedules,F255,7100675.0
+2025,fuel_power_kpkr,Operating Schedules,F82,49944354.0
+2025,raw_kpkr,Operating Schedules,F80,6185378.0
+2025,packing_kpkr,Operating Schedules,F81,5238476.0
+2025,spares_used_kpkr,Operating Schedules,F83,3100782.0
+2025,variable_cost_kpkr,Operating Schedules,F109,62124940.0
+2025,fx_pkr_usd,Assumptions,F11,285.0
+2026,local_kt,Operating Schedules,G30,6517.0
+2026,export_kt,Operating Schedules,G36,3096.0
+2026,dispatch_kt,Operating Schedules,G38,9613.0
+2026,production_kt,Operating Schedules,G116,7755.0
+2026,capacity_kt,Operating Schedules,G117,15600.0
+2026,industry_kt,Operating Schedules,G19,50473.0
+2026,revenue_kpkr,IS,G10,136527017.0
+2026,cogs_signed_kpkr,IS,G11,-85356494.0
+2026,gross_profit_kpkr,IS,G12,51170523.0
+2026,distribution_signed_kpkr,IS,G13,-8987914.0
+2026,pat_kpkr,IS,G23,46629367.0
+2026,stores_kpkr,Operating Schedules,G240,11612060.0
+2026,stock_kpkr,Operating Schedules,G241,5340155.0
+2026,receivables_kpkr,Operating Schedules,G242,6932669.0
+2026,payables_kpkr,Operating Schedules,G245,30370085.0
+2026,working_capital_kpkr,Operating Schedules,G255,-2482269.0
+2026,fuel_power_kpkr,Operating Schedules,G82,55025764.0
+2026,raw_kpkr,Operating Schedules,G80,6875213.0
+2026,packing_kpkr,Operating Schedules,G81,5822269.0
+2026,spares_used_kpkr,Operating Schedules,G83,3342136.0
+2026,variable_cost_kpkr,Operating Schedules,G109,68415770.0
+2026,fx_pkr_usd,Assumptions,G11,285.0
+2027,local_kt,Operating Schedules,H30,6767.352513581416
+2027,export_kt,Operating Schedules,H36,2381.411891101601
+2027,dispatch_kt,Operating Schedules,H38,9148.764404683017
+2027,production_kt,Operating Schedules,H116,9117.826554039166
+2027,capacity_kt,Operating Schedules,H117,
+2027,industry_kt,Operating Schedules,H19,50278.76905638761
+2027,revenue_kpkr,IS,H10,152109072.50144392
+2027,cogs_signed_kpkr,IS,H11,-105566751.68000206
+2027,gross_profit_kpkr,IS,H12,46542320.82144186
+2027,distribution_signed_kpkr,IS,H13,-9724173.652933469
+2027,pat_kpkr,IS,H23,31862345.61651758
+2027,stores_kpkr,Operating Schedules,H240,20346629.158622175
+2027,stock_kpkr,Operating Schedules,H241,9322809.593513055
+2027,receivables_kpkr,Operating Schedules,H242,7868112.440597435
+2027,payables_kpkr,Operating Schedules,H245,40276276.085797995
+2027,working_capital_kpkr,Operating Schedules,H255,3552150.1125696674
+2027,fuel_power_kpkr,Operating Schedules,H82,
+2027,raw_kpkr,Operating Schedules,H80,
+2027,packing_kpkr,Operating Schedules,H81,
+2027,spares_used_kpkr,Operating Schedules,H83,
+2027,variable_cost_kpkr,Operating Schedules,H109,87195691.40843369
+2027,fx_pkr_usd,Assumptions,H11,295.0
+2028,local_kt,Operating Schedules,I30,7100.70238309969
+2028,export_kt,Operating Schedules,I36,2643.8518474569582
+2028,dispatch_kt,Operating Schedules,I38,9744.554230556649
+2028,production_kt,Operating Schedules,I116,9671.563389124172
+2028,capacity_kt,Operating Schedules,I117,
+2028,industry_kt,Operating Schedules,I19,53027.57757308887
+2028,revenue_kpkr,IS,I10,170948258.38642794
+2028,cogs_signed_kpkr,IS,I11,-118256468.31026216
+2028,gross_profit_kpkr,IS,I12,52691790.07616578
+2028,distribution_signed_kpkr,IS,I13,-11105470.76812567
+2028,pat_kpkr,IS,I23,34438319.386051536
+2028,stores_kpkr,Operating Schedules,I240,22760880.02079923
+2028,stock_kpkr,Operating Schedules,I241,9608545.049635172
+2028,receivables_kpkr,Operating Schedules,I242,9100894.754756175
+2028,payables_kpkr,Operating Schedules,I245,44649387.08755464
+2028,working_capital_kpkr,Operating Schedules,I255,3271678.2049847096
+2028,fuel_power_kpkr,Operating Schedules,I82,
+2028,raw_kpkr,Operating Schedules,I80,
+2028,packing_kpkr,Operating Schedules,I81,
+2028,spares_used_kpkr,Operating Schedules,I83,
+2028,variable_cost_kpkr,Operating Schedules,I109,98595611.87420635
+2028,fx_pkr_usd,Assumptions,I11,310.0
+2029,local_kt,Operating Schedules,J30,7454.317126788845
+2029,export_kt,Operating Schedules,J36,3109.1795131607823
+2029,dispatch_kt,Operating Schedules,J38,10563.496639949626
+2029,production_kt,Operating Schedules,J116,10439.223561203344
+2029,capacity_kt,Operating Schedules,J117,
+2029,industry_kt,Operating Schedules,J19,56125.96445882407
+2029,revenue_kpkr,IS,J10,192372491.90429422
+2029,cogs_signed_kpkr,IS,J11,-134578495.1782371
+2029,gross_profit_kpkr,IS,J12,57793996.72605711
+2029,distribution_signed_kpkr,IS,J13,-12858097.090299025
+2029,pat_kpkr,IS,J23,35540741.60638414
+2029,stores_kpkr,Operating Schedules,J240,25734841.27392648
+2029,stock_kpkr,Operating Schedules,J241,10824306.759195367
+2029,receivables_kpkr,Operating Schedules,J242,10280047.688461341
+2029,payables_kpkr,Operating Schedules,J245,49599729.38372099
+2029,working_capital_kpkr,Operating Schedules,J255,4184082.066178538
+2029,fuel_power_kpkr,Operating Schedules,J82,
+2029,raw_kpkr,Operating Schedules,J80,
+2029,packing_kpkr,Operating Schedules,J81,
+2029,spares_used_kpkr,Operating Schedules,J83,
+2029,variable_cost_kpkr,Operating Schedules,J109,113338826.06654674
+2029,fx_pkr_usd,Assumptions,J11,320.0
+2030,local_kt,Operating Schedules,K30,7711.639349153547
+2030,export_kt,Operating Schedules,K36,3340.348100328772
+2030,dispatch_kt,Operating Schedules,K38,11051.98744948232
+2030,production_kt,Operating Schedules,K116,10874.935178801348
+2030,capacity_kt,Operating Schedules,K117,
+2030,industry_kt,Operating Schedules,K19,58788.219204809335
+2030,revenue_kpkr,IS,K10,209821229.88864213
+2030,cogs_signed_kpkr,IS,K11,-148571234.48020807
+2030,gross_profit_kpkr,IS,K12,61249995.40843406
+2030,distribution_signed_kpkr,IS,K13,-14000487.945773683
+2030,pat_kpkr,IS,K23,32782418.9909805
+2030,stores_kpkr,Operating Schedules,K240,28410939.316591434
+2030,stock_kpkr,Operating Schedules,K241,11027851.19317938
+2030,receivables_kpkr,Operating Schedules,K242,10925483.099715788
+2030,payables_kpkr,Operating Schedules,K245,54024166.99781077
+2030,working_capital_kpkr,Operating Schedules,K255,3802235.2628683895
+2030,fuel_power_kpkr,Operating Schedules,K82,
+2030,raw_kpkr,Operating Schedules,K80,
+2030,packing_kpkr,Operating Schedules,K81,
+2030,spares_used_kpkr,Operating Schedules,K83,
+2030,variable_cost_kpkr,Operating Schedules,K109,125743862.4774798
+2030,fx_pkr_usd,Assumptions,K11,320.0
+2031,local_kt,Operating Schedules,L30,8077.009981745074
+2031,export_kt,Operating Schedules,L36,3300.3505274779236
+2031,dispatch_kt,Operating Schedules,L38,11377.360509222997
+2031,production_kt,Operating Schedules,L116,11146.88723243856
+2031,capacity_kt,Operating Schedules,L117,
+2031,industry_kt,Operating Schedules,L19,61041.217660000686
+2031,revenue_kpkr,IS,L10,231081698.28266314
+2031,cogs_signed_kpkr,IS,L11,-161758271.1503484
+2031,gross_profit_kpkr,IS,L12,69323427.13231474
+2031,distribution_signed_kpkr,IS,L13,-15172396.916321173
+2031,pat_kpkr,IS,L23,30317859.88433462
+2031,stores_kpkr,Operating Schedules,L240,29253337.563202206
+2031,stock_kpkr,Operating Schedules,L241,12520300.512611786
+2031,receivables_kpkr,Operating Schedules,L242,12080847.824711146
+2031,payables_kpkr,Operating Schedules,L245,59789297.96570619
+2031,working_capital_kpkr,Operating Schedules,L255,2574156.4438310266
+2031,fuel_power_kpkr,Operating Schedules,L82,
+2031,raw_kpkr,Operating Schedules,L80,
+2031,packing_kpkr,Operating Schedules,L81,
+2031,spares_used_kpkr,Operating Schedules,L83,
+2031,variable_cost_kpkr,Operating Schedules,L109,137266112.69427043
+2031,fx_pkr_usd,Assumptions,L11,320.0

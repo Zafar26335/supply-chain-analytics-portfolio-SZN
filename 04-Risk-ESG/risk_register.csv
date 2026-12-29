@@ -1,0 +1,7 @@
+risk,indicator or trigger,modeled consequence or exposure,proposed owner,response,evidence
+Karachi plant outage,75% modeled loss of Karachi capacity,MILP serves 57.34% of modeled monthly demand,Distribution lead,Prioritise scarce capacity and reallocate lanes,M3 plan summary
+Late inbound deliveries,Seven additional lead days,Stockout threats rise from 1 to 6,Procurement lead,Confirm arrivals before releasing purchase requisitions,Capstone decision brief
+Excess stock,10% reduction target,ROP-constrained release of PKR 171.57m,Inventory lead,Release only stock above reorder point,Capstone decision brief
+Forecast bias,Tracking signal falls below -4,-4.12 on 12-week holdout,Demand planning,Review weekly dispatch release against actual demand,M1 validation note
+Road emissions,Loaded tonne-km per served tonne increases,Higher modeled emissions intensity,Transport and sustainability leads,"Check routes, load factors and carrier fuel logs",M3 plan flows and capstone network lanes
+Invoice mismatch,Receipt and invoice quantity or discount diverge,Residual leakage creates avoidable cost,Accounts payable,Review exception before payment,M4 three-way match exceptions

@@ -1,0 +1,7 @@
+metric,grain,calculation,unit,interpretation
+High-risk POs,Open PO as of 16 Dec 2026,Count predicted delay probabilities at or above 0.60,POs,Prioritise follow-up alongside material criticality
+Stockout threats,Material and plant,Count series with negative projected stock before replenishment horizon,series,Confirm receipts for affected inputs
+Replenishment proposal,Material and plant,Positive part of reorder point less stock and eligible expected receipts times unit price,PKR,Purchase proposal in the selected scenario
+Uncovered quantity exposure,Material and plant,Sum simulated unserved quantity times unit purchase price,PKR,Purchase-value proxy
+Cash release,Material and plant,Units removable above reorder point under reduction target times unit price,PKR,Working capital estimate
+Transport emissions,Road lane,Tonnes times km times assumed kg CO2 per tonne-km divided by 1000,tonnes CO2,Road transport scenario only

@@ -1,0 +1,19 @@
+id,name,region,reliability,quality,terms,discount
+S01,Supplier 01,Imported,0.699,0.968,60,0.02
+S02,Supplier 02,Domestic,0.862,0.961,60,0.02
+S03,Supplier 03,Domestic,0.674,0.969,30,0.02
+S04,Supplier 04,Imported,0.665,0.965,30,0.005
+S05,Supplier 05,Domestic,0.813,0.96,30,0.02
+S06,Supplier 06,Domestic,0.664,0.978,60,0.01
+S07,Supplier 07,Imported,0.916,0.955,45,0.01
+S08,Supplier 08,Domestic,0.879,0.993,45,0.02
+S09,Supplier 09,Domestic,0.874,0.998,30,0.01
+S10,Supplier 10,Imported,0.651,0.96,45,0.005
+S11,Supplier 11,Domestic,0.803,0.97,45,0.02
+S12,Supplier 12,Domestic,0.787,0.987,60,0.0
+S13,Supplier 13,Imported,0.819,0.951,30,0.02
+S14,Supplier 14,Domestic,0.859,0.965,45,0.0
+S15,Supplier 15,Domestic,0.931,0.951,45,0.01
+S16,Supplier 16,Imported,0.856,0.998,45,0.01
+S17,Supplier 17,Domestic,0.782,0.976,45,0.01
+S18,Supplier 18,Domestic,0.881,0.995,30,0.02

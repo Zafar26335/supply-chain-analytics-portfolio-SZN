@@ -7,7 +7,7 @@ The Excel workbook contains the `InventoryFact` and `DataFolder` query definitio
 **To load through Excel:**
 
 1. Extract the ZIP and open the workbook in desktop Excel.
-2. In Power Query, set the `DataFolder` parameter to the absolute path of the extracted `data` folder, with no trailing slash. If your Excel edition does not list the embedded queries, create that Text parameter and paste `InventoryFact.pq` into a blank query named `InventoryFact`.
+2. In Power Query, set the `DataFolder` parameter to the absolute path of the extracted `01_Data` folder, with no trailing slash. If your Excel edition does not list the embedded queries, create that Text parameter and paste `InventoryFact.pq` into a blank query named `InventoryFact`.
 3. Load the query to a new worksheet table. Expect 35,072 rows. The query fails on duplicate keys or missing stock/site matches.
 4. Save the refreshed workbook.
 

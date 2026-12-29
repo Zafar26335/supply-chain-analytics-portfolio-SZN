@@ -21,7 +21,7 @@ Try the seven-day supplier delay. Compare the materials facing shortages, the pu
 | [3 · Distribution network](03-Network-Sourcing/) | Should the company reallocate deliveries or invest in new distribution sites? | [Open dashboard](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/03-Network-Sourcing/03_Dashboards/Distribution_Dashboards.html) | [Workbook](03-Network-Sourcing/02_Analysis/Lucky_Cement_M3_Distribution.xlsx) | [Memo](03-Network-Sourcing/04_Reports/Management_Recommendation.pdf) |
 | [4 · Procurement](Portfolio_Milestone_4-Procurement_and_Sourcing_Management_Analytics/) | When does a second fuel source justify its cost? | [Open dashboard](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/Portfolio_Milestone_4-Procurement_and_Sourcing_Management_Analytics/03_Dashboards/Procurement_Dashboards.html) | [Workbook](Portfolio_Milestone_4-Procurement_and_Sourcing_Management_Analytics/02_Analysis/Lucky_Cement_M4_Procurement.xlsx) | [Memo](Portfolio_Milestone_4-Procurement_and_Sourcing_Management_Analytics/04_Reports/Management_Recommendation.pdf) |
 
-Select **Open dashboard** to launch the interactive view in your browser. The inventory, distribution and procurement folders also include dashboard images for viewing directly on GitHub.
+Select **Open dashboard** to launch the interactive view. If the viewer displays an external-content notice, select **Open the page**. The inventory, distribution and procurement folders also include dashboard images for viewing directly on GitHub.
 
 ## What the models suggest
 

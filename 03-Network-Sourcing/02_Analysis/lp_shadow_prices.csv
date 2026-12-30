@@ -1,0 +1,11 @@
+constraint,upper_bound,slack,pkr_cost_change_per_extra_rhs_unit
+KHI effective tonnes,6493.68421,0.0,-5523.02
+PZU effective tonnes,2700.0,1653.58004,-0.0
+KWT throughput tonnes,2950.0,2006.1131,-0.0
+KWT storage tonnes,290.0,56.73637,-0.0
+HYD throughput tonnes,3400.0,2123.78273,-0.0
+HYD storage tonnes,340.0,0.0,-1815.254
+Direct truck equivalents,190.0,0.0,-782.4784
+Linehaul truck equivalents,170.0,104.70282,-0.0
+Final mile truck equivalents,420.0,234.99132,-0.0
+Negative Karachi direct minimum,-600.0,4720.0,-0.0

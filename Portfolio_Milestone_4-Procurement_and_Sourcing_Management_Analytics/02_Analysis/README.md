@@ -12,3 +12,15 @@
 - [model](model.py)
 - [package](package.py)
 - [report](report.py)
+
+[Open invoice ageing at 30 September 2026](ap_ageing_detail.csv)
+
+[Service-penalty sensitivity and decision reversal](sensitivity_reversal.csv)
+
+[Spend by category](spend_by_category.csv)
+
+[Monthly spend trends](monthly_spend_trends.csv)
+
+[Sourcing cycle](sourcing_cycle.csv)
+
+[Sourcing methods and bid participation](sourcing_methods.csv)

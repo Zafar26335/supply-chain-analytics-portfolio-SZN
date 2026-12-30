@@ -11,3 +11,7 @@
 - [model](model.py)
 - [package](package.py)
 - [publish](publish.py)
+
+[Top five network sensitivities](top_five_network_sensitivities.csv)
+
+[Base LP shadow prices](lp_shadow_prices.csv) · [Reproduce the calculation](base_lp_marginals.py). Each marginal is the local monthly cost change per additional unit of the indicated upper bound with the footprint fixed. A positive increase in the last row’s negative bound relaxes the direct minimum.

@@ -41,3 +41,5 @@ The model uses one representative month from the final 12 months and multiplies 
 Portfolio repository: [supply-chain-analytics-portfolio-SZN](https://github.com/Zafar26335/supply-chain-analytics-portfolio-SZN). The package is arranged for `03-Network-Sourcing`.
 
 Illustrative model built from public information and synthetic data. Not company internal data.
+
+[Submission checklist](SUBMISSION_CHECKLIST.md)

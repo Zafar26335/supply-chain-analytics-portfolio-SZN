@@ -1,0 +1,35 @@
+scenario,service_penalty_rate,savings_pkr,break_even_rate,lower_cost_choice
+Base,0.0000,-4722574.8195,0.0309,Baseline
+Base,0.0300,-137575.7541,0.0309,Baseline
+Base,0.0309,0.0000,0.0309,Indifferent
+Base,0.0600,4447423.3113,0.0309,Dual source + controls
+Base,0.0900,9032422.3768,0.0309,Dual source + controls
+Base,0.1200,13617421.4422,0.0309,Dual source + controls
+Defect rate doubles,0.0000,-4722574.8195,0.0303,Baseline
+Defect rate doubles,0.0300,-43035.3324,0.0303,Baseline
+Defect rate doubles,0.0303,0.0000,0.0303,Indifferent
+Defect rate doubles,0.0600,4636504.1548,0.0303,Dual source + controls
+Defect rate doubles,0.0900,9316043.6420,0.0303,Dual source + controls
+Defect rate doubles,0.1200,13995583.1292,0.0303,Dual source + controls
+FX +15%,0.0000,30768071.3919,-0.2013,Dual source + controls
+FX +15%,0.0300,35353070.4573,-0.2013,Dual source + controls
+FX +15%,0.0600,39938069.5227,-0.2013,Dual source + controls
+FX +15%,0.0900,44523068.5882,-0.2013,Dual source + controls
+FX +15%,0.1200,49108067.6536,-0.2013,Dual source + controls
+Material cost +12%,0.0000,23669942.1496,-0.1549,Dual source + controls
+Material cost +12%,0.0300,28254941.2150,-0.1549,Dual source + controls
+Material cost +12%,0.0600,32839940.2805,-0.1549,Dual source + controls
+Material cost +12%,0.0900,37424939.3459,-0.1549,Dual source + controls
+Material cost +12%,0.1200,42009938.4113,-0.1549,Dual source + controls
+Promised lead +25%,0.0000,-4722574.8195,0.0212,Baseline
+Promised lead +25%,0.0212,0.0000,0.0212,Indifferent
+Promised lead +25%,0.0300,1949666.6682,0.0212,Dual source + controls
+Promised lead +25%,0.0600,8621908.1559,0.0212,Dual source + controls
+Promised lead +25%,0.0900,15294149.6437,0.0212,Dual source + controls
+Promised lead +25%,0.1200,21966391.1314,0.0212,Dual source + controls
+Supplier failure,0.0000,-4722574.8195,0.0212,Baseline
+Supplier failure,0.0212,0.0000,0.0212,Indifferent
+Supplier failure,0.0300,1949666.6682,0.0212,Dual source + controls
+Supplier failure,0.0600,8621908.1559,0.0212,Dual source + controls
+Supplier failure,0.0900,15294149.6437,0.0212,Dual source + controls
+Supplier failure,0.1200,21966391.1314,0.0212,Dual source + controls

@@ -8,7 +8,7 @@ A standalone Pakistan cement decision-support prototype to connect demand, inven
 
 ## Explore the digital twin
 
-[Open the control tower](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/05-Capstone/index.html) · [Management decision brief](docs/decision_brief.md)
+[Open the operations control room](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/05-Capstone/control-room/index.html) · [Explore the digital twin](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/05-Capstone/index.html) · [Management decision brief](docs/decision_brief.md)
 
 ![Industrial digital twin preview](preview.png)
 

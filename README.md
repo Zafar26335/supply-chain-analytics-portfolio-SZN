@@ -8,7 +8,7 @@ This portfolio follows 50 kg bags of Ordinary Portland Cement from demand planni
 
 ## Integrated capstone
 
-[Open the Lucky Cement control tower](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/05-Capstone/index.html) · [Capstone data and decision brief](05-Capstone/) · [Risk and ESG](04-Risk-ESG/)
+[Open the operations control room](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/05-Capstone/control-room/index.html) · [Explore the industrial digital twin](https://raw.githack.com/Zafar26335/supply-chain-analytics-portfolio-SZN/main/05-Capstone/index.html) · [Capstone data and decision brief](05-Capstone/) · [Risk and ESG](04-Risk-ESG/)
 
 Try the seven-day supplier delay. Compare the materials facing shortages, the purchase orders to expedite and the estimated replenishment budget.
 
